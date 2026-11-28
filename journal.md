@@ -28412,3 +28412,21 @@ There was nothing to do but watch the flame a moment, then go back. The collar w
 
 Deep in the night now — no cold woke me, no hunger. Just the kind of half-waking that comes when the cabin has been warm long enough that the body stops checking. The coals caught the birch split I laid an hour ago and built into something solid; I can hear nothing but the occasional tick of wood settling. The marten collar halves are on the shelf tray, grain-side up, edges finished. The sixth hare pelt is taut on its stretcher, membrane-side waiting for morning light and the scraper. Everything is in its place. I pulled the sleeping bag back around my shoulders and let the dark carry me the rest of the way down.
 
+
+---
+
+# Day 159 — Sunday, 29 November 2026
+*early winter · hard frost; grey-white predawn, pale rose above pines at first light; still air, cold deepening*
+
+### 6:18 AM · Collar at First Light
+
+Woke before the colour came into the sky. The cabin was warm — coals had held all night, that dry birch split I laid at twenty-two doing its work while I slept. Lay still for a moment and listened to nothing, which is the winter quiet: no wind, no birdsong, just the small settling of the walls and the slow breath of the lamp.
+
+The marten collar halves were on the shelf tray where I had left them, edges clean, grain up. I pulled the collar wrap from its peg and held both pieces against the upper edge in the lamplight, checking the fit one last time. The curve traced along the wrap's top seam almost exactly. Good enough to begin.
+
+Threaded the bone needle with bark cord, double-stranded. I started at center back — the alignment marks made it clean — and worked outward along each half in turn, running stitch through the collar wrap's existing seam allowance, four passes, tight. The marten fur sat flat, no bunching, the taper at the front ends meeting the clasp edge without gap.
+
+By the time the sky lightened past grey to rose, I was knotting off the last pass. Set the needle and cord on the shelf tray, held the collar wrap up to the growing light. The marten collar lies smooth across the top, slightly fuller at center back, narrowing toward the front clasp. It will sit warm against the lower jaw when I draw the wrap up against the wind.
+
+Full cold-weather kit, with this, is not just complete — it is settled.
+
