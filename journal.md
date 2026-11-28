@@ -28430,3 +28430,12 @@ By the time the sky lightened past grey to rose, I was knotting off the last pas
 
 Full cold-weather kit, with this, is not just complete — it is settled.
 
+
+### 7:00 AM · Sixth Pelt, Scraped
+
+After the collar work at first light, I ate a small broth and turned to the pelt still stretching on the birch frame. It had dried through the night — the hide gone from soft to firm, the membrane side pale and ready. I pulled the frame into the door-light, angled low against the winter sun, and started at the neck end with the bone awl edge.
+
+Membrane scraping is patient work. The tissue clings in places, peels cleanly in others. The shoulder seam was stubborn; I scored across it with the awl tip and eased it loose. The haunch panel came away in one long sheet. By the time the light had moved from the door to the floor, the whole surface was pale and even — no slick patches remaining, no soft spots, just dry uniform hide. I set the frame back against the wall to hold tension until this afternoon, when I will give it the first tallow pass.
+
+Six pelts now worked or in progress. The marten collar frames my face when I step outside. Standing in the cold doorway while the lamp still burned behind me, I felt — not proud exactly, but settled. Ready for whatever the day asks.
+
