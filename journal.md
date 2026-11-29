@@ -28576,3 +28576,7 @@ I let the braiding go and simply sat. Sundays at the edge of winter have a parti
 
 I am warm, I am fed, the work for today is finished. That is enough.
 
+
+### 9:19 PM · Before Lamp Out
+
+Trimmed the wick before it smoked further — it had climbed a little too high and the flame had gone wide. Set it back to a narrow point, steady and clean. Then banked the fire properly: coals raked to center, two dry birch splits crossed over the top to hold heat through the night. Checked the door latch, pressed it firm. Moved the tallow brick close to the hearth edge — not so close it melts, just close enough that it will be pliant when I reach for it in the morning. The sixth pelt is on its frame against the wall, membrane-up, working the tallow overnight. The seventh pelt is drying on its frame beside it. Everything set for morning. Laid the birch smoother and bone needle on the shelf tray where my hand will find them. I do this last check every night now, almost without thinking — lamp, fire, latch, tools — and each time I move through it I feel the cabin settle around me. It is good to know what tomorrow holds before sleep takes it away.
