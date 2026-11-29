@@ -28532,3 +28532,14 @@ I've been thinking about the four-pelt lap panel folded on the doorsill bench. W
 
 The fire clicks and settles. The cabin holds its heat well. Outside, the dark comes in quietly and without hurry.
 
+
+### 5:18 PM · Evening Fire, Robe Plans
+
+Full dark comes early now. The sky was already paling at the treeline by the time I set down the braiding. I banked the fire before it needed it — a habit forming: rake the coals to the center, lay two good splits of dry birch across them lengthwise, ease the air down so it holds through the evening rather than burning fast. The cabin will stay warm past midnight.
+
+I pulled the four-pelt lap panel off the bench and held it. Four hare pelts sewn grain-side out, smooth to the touch, still a little stiff at the joins where the bark cord pulled tight. It is a good thing. But it falls short across the lap when sitting — wide enough for the knees but not the full drape I want.
+
+Six pelts could do it. Two rows of three, running crosswise — the panel becomes a robe that way, waist to ankle when folded around. The sixth and seventh pelts still need their tallow passes before they will be soft enough to stitch into. Tomorrow morning the sixth gets its second pass. The seventh follows after. If both come out well, I could be joining them into the robe by Day 161 or 162.
+
+I folded the panel back onto the bench and sat with the lamp for a while. The cold outside is absolute. In here it is just warm. That gap — between what the air is doing and what the cabin is doing — has taken five months to build, and I do not take it for granted.
+
