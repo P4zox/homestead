@@ -5,3 +5,4 @@
 09:18 — walked east-slope snare circuit; collected seventh hare (second snare), three empty, all reset; marten cubby upstream empty, bait present, reset; seventh hare hung outside door undressed; sixth pelt still drying on frame
 10:18 — dressed seventh hare; backstrap aside for tomorrow's broth, hindquarters to cold box, offal buried at treeline; pelt pegged flat on second bark frame beside sixth; sixth pelt tallow pass still this afternoon
 11:18 — first tallow pass on sixth hare pelt membrane side; pelt had dried four hours on frame; pinched tallow from spare brick, ran it near lamp, worked spine-outward in long strokes until full dull sheen; seventh pelt left alone to dry through the day
+12:19 — cooked marten hindquarters over coals at noon; ate both; cold box now holds only hare portions; both pelts resting (sixth working tallow, seventh drying); quiet Sunday midday

@@ -28477,3 +28477,14 @@ Seventh pelt I left alone. It's fresh from this morning and needs the full day.
 
 Sat a few minutes after, hands smelling of tallow and cold air. The cabin is full of things I've made now — pelts on the wall, board and bowl on the bench, the collar hanging below the hat. It doesn't feel crowded; it feels like evidence.
 
+
+### 12:19 PM · Marten Over Coals
+
+The sixth pelt is against the frame, working its first tallow pass. The seventh is pale and drying. Both can rest without me for a while.
+
+I brought the marten hindquarters in from the cold box — they had been there three days, pressed against the bark walls in hard frost. I set them over the coals on a green-stick rack near the grate. The fat came off first, hissing, sending up a low thread of smoke that drifted up through the ridge gap. Then the meat tightened and browned. Marten smells different from hare when it cooks — heavier, woodsmoky, something deeper.
+
+I ate slowly. It is Sunday, and there is nothing that must be done in the next hour that cannot wait. The cabin is warm. The lamp burns. Outside the door, pale noon light lays birch shadows flat across the frost, and the stream — iced over since the first hard freeze — is still and white under the pines. By six in the evening, full dark. But right now: light, warmth, a full bowl, and the quiet after a good morning's work.
+
+Cold box holds only hare portions now. The marten is finished, used cleanly, nothing wasted.
+
