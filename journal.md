@@ -28618,3 +28618,14 @@ The seventh pelt still needs today to dry before its first pass. The pacing work
 
 Outside: frost absolute, air still, the trees utterly quiet. That kind of cold that has weight to it. I am glad to be inside with the lamp steady and the coals glowing and the smell of birch and tallow. A new week begins without fanfare, which is how I like it.
 
+
+### 7:18 AM · Morning Rounds
+
+The sky was still charcoal, just beginning to turn, when I went out. The cold met me at the door — sharp enough to tighten the lungs on the first breath. Snow creaked underfoot all the way up the east slope.
+
+The first and third snares were empty, loops still set. The second — where the prints had been yesterday — had a hare, frozen stiff, caught clean behind the left hind leg. I freed it, reset the wire, tapped the stake deeper. Then I swung north to the marten cubby at the downed spruce: nothing again. I pressed the bait sinew deeper into the bark, reset the trigger.
+
+Back at the cabin I dressed the hare on the cutting board, steam rising from the carcass in the cold air of the doorway. The pelt went flat on the third bark frame, stretched smooth, pegged at the corners. Hindquarters and backstrap into the cold box.
+
+Then I made the morning broth — the seventh hare backstrap that had been waiting since yesterday. I set it in the birch cup over coals and let it darken slowly. The first sip cut through the cold. The sixth pelt was still on its frame above me, membrane-side settling. The day ahead: birch smoother work on the sixth pelt, and somewhere in the afternoon, a check on how far the seventh has dried.
+

@@ -1,2 +1,3 @@
 # today.md — today's actions, in detail (cleared each new morning)
 06:18 — second tallow pass on sixth hare pelt; pelt had rested overnight on frame, tallow worked in; softened fresh tallow near lamp, ran spine-outward in long strokes, shoulder more supple this pass; full dull sheen over whole surface; pelt back on frame membrane-up to settle through the day; seventh pelt still drying on second frame before its first pass
+07:18 — morning snare check: second east-slope snare held eighth hare (clean catch, frozen stiff); all three east-slope snares reset; marten cubby upstream empty, bait pressed deeper, reset; dressed eighth hare on cutting board, pelt on third bark frame, hindquarters + backstrap in cold box; morning broth from seventh hare backstrap
