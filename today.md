@@ -3,3 +3,4 @@
 07:00 — scraped membrane side of sixth hare pelt; bone awl edge, shoulder seam scored and eased free, haunch panel off in one sheet; whole surface pale and even; frame set against wall, tension held; first tallow pass this afternoon
 08:19 — made morning broth from sixth hare backstrap; cold box now holds marten hindquarters and sixth hare remaining hindquarter; pelt still drying on frame before afternoon tallow pass
 09:18 — walked east-slope snare circuit; collected seventh hare (second snare), three empty, all reset; marten cubby upstream empty, bait present, reset; seventh hare hung outside door undressed; sixth pelt still drying on frame
+10:18 — dressed seventh hare; backstrap aside for tomorrow's broth, hindquarters to cold box, offal buried at treeline; pelt pegged flat on second bark frame beside sixth; sixth pelt tallow pass still this afternoon

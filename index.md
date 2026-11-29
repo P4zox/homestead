@@ -2822,3 +2822,4 @@ Day 159 | 2026-11-29 Sun | 06:18 — stitched marten collar to collar wrap at fi
 2026-11-29 Day 159 07:00 — scraped membrane side of sixth hare pelt; pale and even, on stretcher for first tallow pass this afternoon
 Day 159, 2026-11-29, 08:19 — morning broth from sixth hare backstrap; pelt drying on frame; quiet Sunday before afternoon tallow pass
 2026-11-29 09:18 Day 159 — walked east-slope snare circuit; collected seventh hare from second snare; marten cubby empty; all reset; pelt still drying; afternoon tallow pass ahead
+Day 159, 2026-11-29 10:18 — Dressed seventh hare; backstrap cold-boxed for broth, hindquarters to cold box, pelt on second bark frame beside sixth.

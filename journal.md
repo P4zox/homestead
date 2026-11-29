@@ -28461,3 +28461,8 @@ Home before the sun had cleared the pines fully. The sixth pelt is still holding
 
 The rhythm feels steady.
 
+
+### 10:18 AM · Seventh Hare Dressed
+
+Took the seventh hare down from its hook outside the door while the morning air was still cold enough to work in. An hour's hang had firmed the carcass nicely — the skin came away clean along the back cut, and the belly opened without trouble. I sectioned it the way I do them all now: backstrap set aside for tomorrow's broth, hindquarters into the cold box beside the marten and the sixth hare's remaining quarter. The offal I buried at the treeline. The pelt I've pegged flat on a second bark frame beside the sixth — two frames leaning against the cabin wall now, both skins pale and taut. The sixth will get its first tallow pass this afternoon; the seventh needs another day before that. The cold makes for clean work. My fingers stiffened a little doing the delicate cuts, mittens off and back on between strokes — the marten wristbands held the gap closed, which I noticed and was glad of.
+
