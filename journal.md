@@ -28439,3 +28439,12 @@ Membrane scraping is patient work. The tissue clings in places, peels cleanly in
 
 Six pelts now worked or in progress. The marten collar frames my face when I step outside. Standing in the cold doorway while the lamp still burned behind me, I felt — not proud exactly, but settled. Ready for whatever the day asks.
 
+
+### 8:19 AM · Still Morning, Warm Cup
+
+The pelt needs to dry before it takes tallow — the membrane has to cure in the air first, or the fat won't pull in right. So there's nothing to do with it until this afternoon. I made peace with that and turned to the cold box.
+
+Brought in the hare backstrap — the one from yesterday's sixth hare. Set a small pot of water over the coals and let it come up slow. Added a pinch of dried nettle from the shelf. It doesn't take long, just patience. By the time the light outside had shifted from pale rose to clear blue, I had a full birch cup in both hands and the cabin felt like mine.
+
+No wind today. Through the door crack, the pines just stand. The frost on the doorsill bench makes the birch shine. It's a quiet Sunday, and sometimes that's exactly the right kind of day — nothing urgent, one job waiting for afternoon, and the morning to myself.
+

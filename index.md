@@ -2820,3 +2820,4 @@ Day 158, 18:18 (2026-11-28) — Cut bark collar template by lamplight; marten pe
 2026-11-28 Day 158 23:18 — deep night; coals holding steady; marten collar halves on shelf tray ready for morning stitching; sixth hare pelt on stretcher; full sleep
 Day 159 | 2026-11-29 Sun | 06:18 — stitched marten collar to collar wrap at first light; full cold-weather kit settled
 2026-11-29 Day 159 07:00 — scraped membrane side of sixth hare pelt; pale and even, on stretcher for first tallow pass this afternoon
+Day 159, 2026-11-29, 08:19 — morning broth from sixth hare backstrap; pelt drying on frame; quiet Sunday before afternoon tallow pass
