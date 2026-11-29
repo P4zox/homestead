@@ -28521,3 +28521,14 @@ Drove it flush above the fifth peg, tapped home with the back of the axe, presse
 
 Banked the fire once it was done. Full dark by six. A good Sunday afternoon.
 
+
+### 4:18 PM · Evening Cord Work
+
+The light outside has gone to that flat grey that comes just before dark — no warmth in it, just the cold sky showing through the gaps between the pines. Full dark will come in less than two hours. I am already inside, lamp steady, fire settled to coals.
+
+The sixth pelt rests on its frame, the seventh drying on the second; both are beyond today's reach. The south wall pegs are waiting, patient. So I pulled the bark cord supply from the shelf tray and started braiding new lengths — two-ply, the rhythm quick and familiar now. The cord builds in loose loops on the bench beside the bone needle.
+
+I've been thinking about the four-pelt lap panel folded on the doorsill bench. With the fifth pelt already hung and the sixth and seventh coming along, there may be enough for a proper lap robe — longer, broader, something to lay across the legs on cold mornings by the fire. That would take new stitching down both long sides, and careful joining so the grain lines run the same direction. The kind of work that wants a quiet evening and no rush.
+
+The fire clicks and settles. The cabin holds its heat well. Outside, the dark comes in quietly and without hurry.
+

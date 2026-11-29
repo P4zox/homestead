@@ -9,3 +9,4 @@
 13:18 — pulled sixth pelt off frame; worked membrane side over birch smoother two full passes, pressing spine-outward; shoulder section yielded after sustained working; tallow moving deep; pelt set back on frame membrane-up for overnight rest; second tallow pass tomorrow morning
 14:18 — walked afternoon snare circuit before dark; east-slope snares all empty (second snare had fresh prints, hare circled but didn't take); marten cubby upstream empty, bait pressed deeper; all snares reset; home well before dark; pelts resting undisturbed
 15:18 — shaped and drove sixth south wall peg; birch knot from woodstore stack, bark stripped clean, taper carved with knife, driven flush above fifth peg; ready for sixth hare pelt when second tallow pass is done tomorrow
+16:18 — evening inside by lamplight; braided additional bark cord lengths (two-ply); thinking through expanding the four-pelt lap panel into a fuller lap robe once sixth and seventh pelts are ready
