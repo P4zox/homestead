@@ -16,3 +16,4 @@
 20:19 — sat by lamplight with the lap panel across knees; held bark cord without braiding; rested quietly as fire settled to coals; lamp steady, pelts on their frames undisturbed, full dark outside, cabin warm and still.
 21:19 — trimmed lamp wick to narrow steady flame; banked fire (coals raked center, two dry birch splits crossed over); door latch checked and pressed firm; tallow brick moved close to hearth edge to soften overnight; birch smoother and bone needle laid on shelf tray for morning; sixth pelt on frame membrane-up, seventh drying; cabin settled for sleep.
 22:18 — lay in sleeping bag by near-spent lamp; quiet reflection on the day's work; thinking ahead to six-pelt lap robe; fire at coals, pelts resting on frames, cabin warm and settled; sleep at last hour.
+23:18 — lamp burned out quietly while lying still; fire at deep coals; sleep came on thoughts of the six-pelt lap robe almost within reach; end of Day 159.

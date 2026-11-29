@@ -28593,3 +28593,12 @@ The fire is coals now. The lamp is nearly gone. It is Sunday, late November. Out
 
 I will sleep.
 
+
+### 11:18 PM · Lamp Spent, Sleep
+
+The lamp is out — it must have guttered sometime in this last hour while I lay still, and I did not notice when. The fire is deep coals now, slow and certain, and the cabin holds what warmth it built all day. Through the wall I can hear nothing: no wind, no branch-snap, only the absolute quiet of a hard-frost night.
+
+I have been thinking about the lap robe. Two rows of three pelts, the layout scored on that bark scrap and sitting on the shelf tray. The sixth pelt is on its frame, working tallow overnight; the seventh drying on the second frame. Tomorrow morning the second tallow pass on the sixth, and the seventh needs a day before its first. Two more mornings of work, maybe three, and I will have enough to stitch.
+
+It is a good thing to fall asleep planning something you are almost ready for. The six-pelt robe, the wall of pegs filling slowly, the cold-weather kit complete and hanging where I can reach it in the dark. This was a full day. Tomorrow will be its own.
+
