@@ -28488,3 +28488,14 @@ I ate slowly. It is Sunday, and there is nothing that must be done in the next h
 
 Cold box holds only hare portions now. The marten is finished, used cleanly, nothing wasted.
 
+
+### 1:18 PM · Working the Tallow In
+
+Two hours since the first pass. The tallow has stopped looking wet — dull and set across the whole surface, no slick left. I pulled the frame away from the wall, unpegged the pelt, and draped it over the birch smoother balanced across my knee.
+
+The movement is slow: pull, hold, release, shift the pelt a hand-width, pull again. Where the tallow has soaked in, the membrane begins to yield — stiff at first, then with real give. The shoulder section takes longest; that is always the last place to soften. I work the whole surface twice, pressing the smoother edge along each section with my weight behind it.
+
+It will not be truly soft today. That takes another pass, more breaking down, another day at minimum. But something has opened in the fiber now that was not there this morning. The hide is no longer fighting. By first light tomorrow it will be ready for the second tallow pass and another round of working.
+
+The fire ticks quietly in the dark corner of the cabin. Outside, the light is already angling low and yellow — it never climbs high this time of year. I set the pelt back on the frame, membrane side up, to rest through the afternoon. I will check the snares before the light goes.
+

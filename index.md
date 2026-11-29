@@ -2825,3 +2825,4 @@ Day 159, 2026-11-29, 08:19 — morning broth from sixth hare backstrap; pelt dry
 Day 159, 2026-11-29 10:18 — Dressed seventh hare; backstrap cold-boxed for broth, hindquarters to cold box, pelt on second bark frame beside sixth.
 2026-11-29 11:18 — Day 159 — applied first tallow pass to sixth hare pelt membrane side; full dull sheen, working in; seventh pelt drying through the day
 Day 159 | 2026-11-29 | 12:19 PM | Marten Over Coals — cooked marten hindquarters at noon; both pelts resting; quiet Sunday rest
+2026-11-29 Day 159 13:18 — worked first tallow pass into sixth hare pelt over birch smoother; fiber yielding; pelt back on frame for overnight rest
