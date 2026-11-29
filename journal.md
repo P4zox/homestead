@@ -28512,3 +28512,12 @@ The walk itself was worth it. The stream is fully iced over; I could hear nothin
 
 I was home before three. The pelts are resting where I left them, the fire is low but faithful. Tomorrow the sixth pelt gets its second tallow pass, and the seventh will be ready for its first. Tonight is for staying in and letting the dark work around the edges of the door.
 
+
+### 3:18 PM · Sixth Peg Carved
+
+Afternoon light going flat well before the hour was out — the sun already behind the pines, pale blue thinning to grey at the edges. I had just enough time before the lamp became necessary, so I pulled a birch knot from the woodstore stack: good density, straight grain, same grade as the ones already driven into the south wall. Stripped the bark ring with the bone awl, peeled it back clean to white wood, then worked the taper with the knife — wider at the shoulder to catch a cord loop, narrowing to a blunt point. The shape comes easy now; I have made five of these already.
+
+Drove it flush above the fifth peg, tapped home with the back of the axe, pressed level against the logs by feel. It sits tight. The sixth hare pelt is still a day away — second tallow pass in the morning, smoother work, then grain-side finish — but the peg is ready when it is. I like getting ahead of myself by one small thing. The south wall looks like a real pelt rack now. Five hanging, one waiting, one more to follow after that.
+
+Banked the fire once it was done. Full dark by six. A good Sunday afternoon.
+
