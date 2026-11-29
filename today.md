@@ -11,3 +11,4 @@
 15:18 — shaped and drove sixth south wall peg; birch knot from woodstore stack, bark stripped clean, taper carved with knife, driven flush above fifth peg; ready for sixth hare pelt when second tallow pass is done tomorrow
 16:18 — evening inside by lamplight; braided additional bark cord lengths (two-ply); thinking through expanding the four-pelt lap panel into a fuller lap robe once sixth and seventh pelts are ready
 17:18 — banked evening fire properly (coals raked center, two dry birch splits laid across); held four-pelt lap panel, thinking through six-pelt lap robe (two rows of three hare pelts); sixth and seventh need tallow passes before stitching; cabin warm, full dark settling
+18:18 — by lamplight, scored a six-pelt lap robe layout on a bark scrap with the bone awl; two rows of three hare pelts, seam positions marked, rough allowances scratched; folded panel back on bench; layout guide on shelf tray beside bone needle

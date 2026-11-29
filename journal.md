@@ -28543,3 +28543,14 @@ Six pelts could do it. Two rows of three, running crosswise — the panel become
 
 I folded the panel back onto the bench and sat with the lamp for a while. The cold outside is absolute. In here it is just warm. That gap — between what the air is doing and what the cabin is doing — has taken five months to build, and I do not take it for granted.
 
+
+### 6:18 PM · Robe Layout, Lamp
+
+The cabin holds the warmth of the banked fire and I do not need to tend it again until morning. Outside: full dark, still air, cold absolute. In here: lamplight, the smell of tallow and birch, the quiet hiss of pitch settling in the coals.
+
+I pulled the four-pelt panel from the doorsill bench and laid it across my knees. Four pelts, four seams, grain-side out — it already covers lap and thighs. With sixth and seventh added, the robe would reach below the knees. Two rows of three feels right: the stitching will mirror the panel's seams, top to hem, a clean grid of six hare pelts.
+
+I took a bark scrap from the shelf and scored the layout with my bone awl — two rows of three, seam positions marked, a rough seam allowance scratched at each edge. It is not a precise plan, only a shape to hold in mind while I work. When both pelts have finished their tallow passes I will know better how they will lie against each other.
+
+The lamp burns low but steady. I am not tired yet; I am only quiet, which feels like the right way to end a full day.
+
