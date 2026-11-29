@@ -28563,3 +28563,16 @@ Small thing. Easy to miss for weeks and then one evening the lamp flame tilts ju
 
 Back by the lamp now. The fire is steady, the draught is stopped, and the whole room is still. Tomorrow morning: second tallow pass on the sixth pelt, then start working the seventh pelt once it has dried fully. The lap robe is not far off. I can feel the shape of it taking form.
 
+
+### 8:19 PM · Full Dark, Warm Within
+
+The lamp is burning low and steady. Outside — nothing now; full dark has been settled for two hours and the cold has drawn itself tight against the walls, but inside the fire is at coals and the bark roof holds its silence over everything.
+
+I sat with the lap panel folded across my knees for a while, turning the bark cord over in my fingers without quite braiding it. The day ran long in a good way. The moss gap at the doorsill is packed tight again — just one of those small things you find when you go looking by lamplight, a finger of cold trying to come in through where the floor meets the base logs. Gone now. Easy to fix when you catch it early.
+
+Somewhere on its frame the sixth pelt is settling into the tallow. By tomorrow morning the shoulder will have gone soft all the way through. The seventh pelt is just drying — no touching it yet. Two pelts, six south wall pegs, a layout scored in bark. The robe is there in outline already.
+
+I let the braiding go and simply sat. Sundays at the edge of winter have a particular weight to them — not heavy, just dense. The whole short day feels counted. The fire ticks once and settles. The lamp flame barely moves.
+
+I am warm, I am fed, the work for today is finished. That is enough.
+
