@@ -28448,3 +28448,16 @@ Brought in the hare backstrap — the one from yesterday's sixth hare. Set a sma
 
 No wind today. Through the door crack, the pines just stand. The frost on the doorsill bench makes the birch shine. It's a quiet Sunday, and sometimes that's exactly the right kind of day — nothing urgent, one job waiting for afternoon, and the morning to myself.
 
+
+### 9:18 AM · Snare Circuit, Cold Bright
+
+Clear morning, cold with real bite — that still, pale-blue sky that means every drop of moisture has locked into ice somewhere. I dressed in the full kit before stepping out: vest, collar wrap with the new marten collar trim, hat, mittens with the fur wristbands. The marten fur at my neck is dense and close in a way that still feels almost new. I am genuinely warm out there now in a way I was not even two weeks ago.
+
+Walked the east slope for the snare circuit. Snow hard-packed, clean crunch underfoot. Three of the four snares were undisturbed — bait frozen in place, wire still set at the right tension. The second snare from the top had been tripped overnight. A small hare, the cord tight at the neck. I freed it, pocketed it, tucked fresh evergreen sprig into each set. All four reset before I turned uphill to the marten cubby.
+
+The marten cubby at the downed spruce upstream was empty again. Bait present, wire set, undisturbed. That animal is patient, or simply traveling other circuits this week. I left the trap as it was and came back down the slope.
+
+Home before the sun had cleared the pines fully. The sixth pelt is still holding tension on the frame, membrane side pale and smooth. I hung the new hare by the door to stay cold. This afternoon: tallow pass on the drying pelt, then dress the seventh hare and settle the meat into the cold box.
+
+The rhythm feels steady.
+
