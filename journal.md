@@ -28580,3 +28580,16 @@ I am warm, I am fed, the work for today is finished. That is enough.
 ### 9:19 PM · Before Lamp Out
 
 Trimmed the wick before it smoked further — it had climbed a little too high and the flame had gone wide. Set it back to a narrow point, steady and clean. Then banked the fire properly: coals raked to center, two dry birch splits crossed over the top to hold heat through the night. Checked the door latch, pressed it firm. Moved the tallow brick close to the hearth edge — not so close it melts, just close enough that it will be pliant when I reach for it in the morning. The sixth pelt is on its frame against the wall, membrane-up, working the tallow overnight. The seventh pelt is drying on its frame beside it. Everything set for morning. Laid the birch smoother and bone needle on the shelf tray where my hand will find them. I do this last check every night now, almost without thinking — lamp, fire, latch, tools — and each time I move through it I feel the cabin settle around me. It is good to know what tomorrow holds before sleep takes it away.
+
+### 10:18 PM · Lamplight, Nearly Gone
+
+It is the last hour before sleep, and the lamp is very low — just enough to see the shapes of things: the frames where the two pelts rest, the bark shelf holding its tools, the birch smoother laid out for morning. I am in my sleeping bag, back against the split-plank floor, letting the warmth of the banked fire do its work.
+
+Today was full without being hard. I stitched the marten collar at first light, scraped a pelt, walked the snares twice, shaped a peg for the sixth hare, braided cord, scored a robe layout on bark, sealed a gap in the floor moss where the frost had pulled packing loose. Each small thing done and settled in its place. The cold box holds hare portions for the week. The sixth pelt is working tallow overnight, membrane-up on its frame; the seventh is drying on the second frame, quiet and undisturbed.
+
+I am thinking, lightly, about the lap robe. Six pelts, two rows of three. A week away still, maybe more — the sixth and seventh need their tallow passes, and the stitching will take an evening or two. But I can see it already: grain-side smooth, pelts aligned at the seams, edges running clean. Something to work toward when the dark comes early and there is nowhere to go.
+
+The fire is coals now. The lamp is nearly gone. It is Sunday, late November. Outside it is still and very cold, the sky probably holding stars.
+
+I will sleep.
+

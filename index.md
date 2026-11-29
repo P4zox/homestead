@@ -2834,3 +2834,4 @@ Day 159, 17:18 — banked evening fire; held the four-pelt lap panel and thought
 2026-11-29 19:18 Day 159 — Checked cabin floor perimeter near doorsill; found and filled one finger-width moss gap at near-left corner where frost had pulled packing; floor draught stopped.
 2026-11-29 Day 159 20:19 — Sat by lamplight with the lap panel folded in lap; nothing braided, just rested; fire at coals, pelts on frames, doorsill gap patched and holding.
 2026-11-29 21:19 Day 159 — trimmed lamp wick, banked fire for night, set tallow brick near hearth, tools laid out for morning; sixth pelt on frame overnight, seventh drying; cabin settled for sleep
+2026-11-29 22:18 — Day 159 — quiet pre-sleep reflection; lamp low, fire banked to coals, sixth pelt working tallow overnight, seventh drying; thinking ahead to the lap robe; slept
