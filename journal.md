@@ -28466,3 +28466,14 @@ The rhythm feels steady.
 
 Took the seventh hare down from its hook outside the door while the morning air was still cold enough to work in. An hour's hang had firmed the carcass nicely — the skin came away clean along the back cut, and the belly opened without trouble. I sectioned it the way I do them all now: backstrap set aside for tomorrow's broth, hindquarters into the cold box beside the marten and the sixth hare's remaining quarter. The offal I buried at the treeline. The pelt I've pegged flat on a second bark frame beside the sixth — two frames leaning against the cabin wall now, both skins pale and taut. The sixth will get its first tallow pass this afternoon; the seventh needs another day before that. The cold makes for clean work. My fingers stiffened a little doing the delicate cuts, mittens off and back on between strokes — the marten wristbands held the gap closed, which I noticed and was glad of.
 
+
+### 11:18 AM · First Coat, Sixth Pelt
+
+By mid-morning the cabin had warmed through and the sixth pelt had been on its frame for four hours in the still cold air. I held the edge near the shoulder — no dampness left at the center, which surprised me a little; the cold keeps moisture out as much as it slows things. Good enough.
+
+I pinched a small corner of tallow from the spare brick and held it near the lamp flame until it ran, then worked it into the membrane side starting at the shoulder. The pelt drank it in quickly at first — those thin places around the shoulder seam — then slowed once the surface was fed. I worked spine-outward in long strokes, the same way I do the grain side, until the whole membrane surface had a dull sheen. No hard rubbing, just steady pressure and even coverage.
+
+Seventh pelt I left alone. It's fresh from this morning and needs the full day.
+
+Sat a few minutes after, hands smelling of tallow and cold air. The cabin is full of things I've made now — pelts on the wall, board and bowl on the bench, the collar hanging below the hat. It doesn't feel crowded; it feels like evidence.
+
