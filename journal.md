@@ -28602,3 +28602,19 @@ I have been thinking about the lap robe. Two rows of three pelts, the layout sco
 
 It is a good thing to fall asleep planning something you are almost ready for. The six-pelt robe, the wall of pegs filling slowly, the cold-weather kit complete and hanging where I can reach it in the dark. This was a full day. Tomorrow will be its own.
 
+
+---
+
+# Day 160 — Monday, 30 November 2026
+*early winter · hard frost; still air; pale grey at dawn, first colour above the pines as light arrives*
+
+### 6:18 AM · Second Tallow Pass
+
+The cabin had held a small core of coals through the night — good banking. I coaxed them up with a few dry birch slivers, then dressed: vest, collar wrap with its new marten collar, both mittens. The cold does not get inside the kit anymore.
+
+The sixth pelt had been on its frame since yesterday evening, membrane-up, tallow working into the fiber overnight. When I lifted it off this morning, the surface had that faintly taut, faintly shiny look that means the first pass went in cleanly. I softened a small piece of tallow near the lamp and worked spine-outward again — long deliberate strokes, full surface, nothing rushed. The shoulder moved more freely than yesterday; the fiber had already begun to open under the smoother. When every part held a dull even sheen and nothing felt stiff at the edges, I set it back on the frame, membrane-up, to let the second pass settle through the day.
+
+The seventh pelt still needs today to dry before its first pass. The pacing works out naturally: sixth pelt rests today, smoother work later; seventh pelt dries and waits its turn. Two pelts, two tasks, one after the other at their own rate.
+
+Outside: frost absolute, air still, the trees utterly quiet. That kind of cold that has weight to it. I am glad to be inside with the lamp steady and the coals glowing and the smell of birch and tallow. A new week begins without fanfare, which is how I like it.
+

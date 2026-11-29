@@ -2836,3 +2836,4 @@ Day 159, 17:18 — banked evening fire; held the four-pelt lap panel and thought
 2026-11-29 21:19 Day 159 — trimmed lamp wick, banked fire for night, set tallow brick near hearth, tools laid out for morning; sixth pelt on frame overnight, seventh drying; cabin settled for sleep
 2026-11-29 22:18 — Day 159 — quiet pre-sleep reflection; lamp low, fire banked to coals, sixth pelt working tallow overnight, seventh drying; thinking ahead to the lap robe; slept
 Day 159, 23:18 — lamp guttered out, fire at deep coals, sleep came; sixth pelt on frame tallow overnight, seventh drying; second tallow pass and lap robe stitching next
+2026-11-30 · Day 160 · 06:18 · Second Tallow Pass — second tallow pass on sixth hare pelt; new Monday; hard frost; seventh pelt still drying
