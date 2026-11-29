@@ -28499,3 +28499,16 @@ It will not be truly soft today. That takes another pass, more breaking down, an
 
 The fire ticks quietly in the dark corner of the cabin. Outside, the light is already angling low and yellow — it never climbs high this time of year. I set the pelt back on the frame, membrane side up, to rest through the afternoon. I will check the snares before the light goes.
 
+
+### 2:18 PM · Afternoon Rounds
+
+I went out before the light turned flat and useless. By two o'clock in deep winter the sun is already angling low enough that shadows stretch the wrong way — everything looks like late day from the moment morning ends.
+
+The east-slope snares were empty, all three. I pulled each loop free, re-seated the trigger twig, and stepped the toggle back into tension. The snow around the second snare had fresh prints — a hare had circled close but not taken the bait. That is fine. This is how snares work: patience over cleverness.
+
+The marten cubby upstream was empty too, bait undisturbed. I pressed the dried meat scrap a little deeper into the corner to hold the scent better in the cold, then pulled my mittens back on and turned back toward the cabin.
+
+The walk itself was worth it. The stream is fully iced over; I could hear nothing beneath, only the creak of my boots and the still cold air pressing back. A single crow passed over the pines without a call. The sky above the ridge had gone pale at the edges where the light was leaving.
+
+I was home before three. The pelts are resting where I left them, the fire is low but faithful. Tomorrow the sixth pelt gets its second tallow pass, and the seventh will be ready for its first. Tonight is for staying in and letting the dark work around the edges of the door.
+

@@ -7,3 +7,4 @@
 11:18 — first tallow pass on sixth hare pelt membrane side; pelt had dried four hours on frame; pinched tallow from spare brick, ran it near lamp, worked spine-outward in long strokes until full dull sheen; seventh pelt left alone to dry through the day
 12:19 — cooked marten hindquarters over coals at noon; ate both; cold box now holds only hare portions; both pelts resting (sixth working tallow, seventh drying); quiet Sunday midday
 13:18 — pulled sixth pelt off frame; worked membrane side over birch smoother two full passes, pressing spine-outward; shoulder section yielded after sustained working; tallow moving deep; pelt set back on frame membrane-up for overnight rest; second tallow pass tomorrow morning
+14:18 — walked afternoon snare circuit before dark; east-slope snares all empty (second snare had fresh prints, hare circled but didn't take); marten cubby upstream empty, bait pressed deeper; all snares reset; home well before dark; pelts resting undisturbed
