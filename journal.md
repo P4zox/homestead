@@ -28554,3 +28554,12 @@ I took a bark scrap from the shelf and scored the layout with my bone awl — tw
 
 The lamp burns low but steady. I am not tired yet; I am only quiet, which feels like the right way to end a full day.
 
+
+### 7:19 PM · Threshold Draught
+
+The cabin had been warm all afternoon but as the fire settled to coals I felt a thin draught — not cold enough to hurt, only enough to notice — moving along the floor near the door. I knelt and ran a hand along the doorsill where the bark planks meet the base log. One small gap at the near-left corner, perhaps a finger-width, where the frost has pulled the mud packing slightly. I pressed a pinch of dry moss into it, tamped it flush with my thumb, and held a hand there to test. Gone.
+
+Small thing. Easy to miss for weeks and then one evening the lamp flame tilts just slightly and you follow it to the source. Spent another few minutes walking the perimeter of the floor where wall meets plank, checking each corner in turn. The rest held. The moss seemed to have settled well and nothing else yielded.
+
+Back by the lamp now. The fire is steady, the draught is stopped, and the whole room is still. Tomorrow morning: second tallow pass on the sixth pelt, then start working the seventh pelt once it has dried fully. The lap robe is not far off. I can feel the shape of it taking form.
+

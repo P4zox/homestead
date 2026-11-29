@@ -2831,3 +2831,4 @@ Day 159, 2026-11-29, 14:18 — afternoon snare circuit; east-slope and marten cu
 Day 159, 16:18 (2026-11-29) — evening inside; braided bark cord by lamplight; thinking ahead to extending the four-pelt lap panel into a fuller lap robe
 Day 159, 17:18 — banked evening fire; held the four-pelt lap panel and thought through the six-pelt lap robe layout (two rows of three); tallow passes needed first on sixth and seventh pelts; cabin warm and quiet
 2026-11-29 18:18 — Day 159: scored lap robe layout on bark scrap by lamplight; planned two rows of three hare pelts for six-pelt robe; evening quiet inside, fire banked
+2026-11-29 19:18 Day 159 — Checked cabin floor perimeter near doorsill; found and filled one finger-width moss gap at near-left corner where frost had pulled packing; floor draught stopped.
