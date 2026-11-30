@@ -28642,3 +28642,12 @@ I stood back at maybe eight paces and looked at the whole thing. Log-walled, bar
 
 There is something about standing outside your own shelter in the cold and seeing it be solid. I did not build it knowing what I was doing — I built it learning as I went. And it held. It is holding right now.
 
+
+### 9:00 AM · Tracing the Seams
+
+The fire is settled now — a big birch log from last night still giving heat, the lamp burning steady beside me. I took the bark lap robe layout guide down from the shelf tray and spread it across my knees. Six panels: two rows of three, seam positions scored, rough allowances at the edges. I have been carrying this design in my head since I scratched it out by lamplight two nights ago, but seeing it in full daylight gives it a different weight.
+
+The six-pelt robe will be the warmest thing I have made — large enough to drape over both legs when sitting, long enough to tuck under. Pelts six and seven need their grain-side conditioning first; pelt eight needs through tomorrow before its first pass. But the stitching order I can settle now: horizontal seams first to join each row of three, then one long vertical seam down the center. All grain sides face out, membrane sides in; the nap runs head-to-tail on each pelt and all in the same direction, so the robe sheds moisture as one surface.
+
+I traced each seam with the bone awl tip — not cutting, just pressing a crease into the bark so I will know exactly where the needle goes when the time comes. It took the better part of an hour, working slow and careful. The scratching of awl on bark was the only sound in the cabin besides the fire and the wind moving past the eaves.
+
