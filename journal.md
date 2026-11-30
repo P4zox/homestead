@@ -28805,3 +28805,13 @@ Softened a little tallow near the lamp and worked it in with both thumbs — not
 
 The eighth pelt holds on its third frame through today. By tomorrow morning — both fresh, both ready, all six complete already waiting on the south wall. The robe is close.
 
+### 7:19 AM · Morning Snare Run
+
+Stepped out before the frost had softened at all — still air, everything white at the edges, sky pale rose above the treeline and deepening to blue overhead. I pulled my collar close and walked the east-slope snare line.
+
+First snare empty. Reset, bait deepened into the scrape. Second snare held a hare, clean and still fresh from sometime in the night. I freed the cord and dressed it quickly out there in the cold, hands working from muscle memory, breath coming in small white clouds. Reset all three before coming back up the slope.
+
+The ninth hare now. Portions into the cold box beside what remained of the eighth. The pelt I pinned to the doorsill for the moment, stiff from the cold, waiting for a fresh bark frame — a fourth one to build once the mid-morning pelt work is done. Both second and third frames are occupied: the seventh pelt still membrane-up and settling into tallow, the eighth pelt drying through today before its first pass.
+
+Back inside with warmth returning to my fingers. Food is ahead of me for the next few days at least, and the work is clear. The robe comes together one pelt at a time.
+
