@@ -28691,3 +28691,16 @@ Then down toward the stream, though I did not go all the way. I could hear nothi
 
 Back inside before the light began to drop. Sixth pelt still resting on the frame, grain-side-up, pale and even. Evening pass by lamplight will finish it.
 
+
+### 2:18 PM · Keeping the Knife
+
+The sixth pelt is resting on the frame, grain-side-up, and I will not touch it until lamplight. The cabin is warm enough. I found myself at the doorsill with the knife in my hand, testing the edge with my thumb — it was clearly time.
+
+I keep the flat river stone on the bottom shelf. It has a smooth face from use, a slight hollow in the center where the blade has passed so many times. I set it near the lamp for enough light to see the angle, poured a little water from the birch cup to float the grit, and worked the blade in long even passes, bevel flat to the stone.
+
+It is satisfying work. The sound of the knife on the stone is specific — a dry whisper when the angle is right. I did the full blade on each side, then moved to the tip, which always takes more care. By the end I could shave the back of my hand without catching. That is what I want.
+
+A sharp knife is not an accomplishment you show anyone. It just means tomorrow's work goes easier.
+
+I oiled the blade with a touch of tallow from the lamp ledge, wiped it clean, laid it back on the shelf. The pelt rests. The afternoon is still.
+
