@@ -2854,3 +2854,4 @@ Day 160, 20:18 — evening: laid five complete pelts in robe order by lamplight 
 2026-11-30 Day 160 21:18 — braided last cord lengths by lamplight, banked coals, settled toward sleep; robe in two days
 Day 160, 2026-11-30, 22:19 — night settles in; lamp at lowest burn, coals banked, sleeping bag warm; reflected quietly before sleep; robe stitching two days away
 2026-11-30 23:18 Day 160 — Night Holds Still — lamp gone dark, coals banked under ash, sleeping bag warm; end of Day 160; lap robe stitching begins Day 162
+Day 161 (2026-12-01, Tue 06:18) — First membrane-side pass on seventh hare pelt; first tallow worked in; pelt on second frame settling; eighth pelt holds through today; lap robe stitching Day 162.

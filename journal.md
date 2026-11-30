@@ -28789,3 +28789,19 @@ I let my eyes close.
 ### 11:18 PM · Night Holds Still
 
 By now the lamp has gone dark on its own — I let the wick burn to nothing before I slept. The coals lie deep under ash, steady and untended. The sleeping bag is warm around me; the cabin holds the heat close. Outside the frost is absolute. The pines stand black and silent against a sky full of stars, and the stream is locked in ice somewhere below the slope. There is nothing left to do tonight. The pelts hang patient on their pegs, the robe layout guide sits on the shelf tray, and Day 162 is already settled in my mind: stitch the robe, begin the warmth of it. All of that waits. Sleep has the last of this day.
+
+---
+
+# Day 161 — Tuesday, 1 December 2026
+*early winter · hard frost, still air; pale rose above pines at first light*
+
+### 6:18 AM · First Light Pass
+
+Rose before full light. Coals still breathing under ash. Dressed and unpegged the seventh hare pelt from its second bark frame — it had dried two full days, cold-stiff and pale on the membrane side, firm under both hands.
+
+Brought it to the doorsill bench. First membrane-side pass: short angled strokes from spine outward with the knife edge, careful at the belly where the hide runs thin. The cold stiffness came out gradually, each stroke catching a thin layer of the outer membrane, the white underneath clean and even. By the time grey-rose light touched the door, I had covered the spine twice and worked both flanks down to the hem.
+
+Softened a little tallow near the lamp and worked it in with both thumbs — not deep yet, just enough to hold the fibers open. Re-pegged the pelt membrane-up on the second frame, tilted toward the lamp's warmth.
+
+The eighth pelt holds on its third frame through today. By tomorrow morning — both fresh, both ready, all six complete already waiting on the south wall. The robe is close.
+
