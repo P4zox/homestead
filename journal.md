@@ -28678,3 +28678,16 @@ The birch smoother has a good weight in the hand by now. I worked from the spine
 
 I re-pegged it and left it grain-side up to rest through the afternoon. One more pass with the smoother this evening by lamplight, and the sixth pelt should be ready to hang beside the fifth by morning.
 
+
+### 1:18 PM · Pale Afternoon Round
+
+The afternoon light is thin and low already, sliding southward along the pines before it even reaches full height. I pulled on the full kit — vest, collar wrap with the marten collar, mittens — and stepped outside just past the doorsill bench. Cold met me clean, the air still, the frost absolute underfoot.
+
+I walked the perimeter slowly. The woodstore looks good under the eave: eave-high rows, the top course pale against the bark roof, dry birch and pine stacked sound. I pressed a few pieces with a mitten to feel their weight, solid and light the way dry wood goes. No sag in the lean-to frame, no frost heave at the base posts. Good.
+
+Along the east bench the garden is a frozen shelf. I crouched to look at the mulch — leaf and bark, undisturbed, holding what it needs to hold. The garlic and nettle are under there somewhere, dormant and patient. The sorrel too. I smoothed one corner of the mulch that wind had thinned and pressed it back down with both hands. Small thing.
+
+Then down toward the stream, though I did not go all the way. I could hear nothing — no water sound at all, just silence and the low creak of the pines. The ice holds. I stood there a moment and looked back up the slope at the cabin from maybe thirty paces. It sits well in the land now, the bark roof frosted, chimney smoke rising straight in the still air. Solid. I let myself be glad of it.
+
+Back inside before the light began to drop. Sixth pelt still resting on the frame, grain-side-up, pale and even. Evening pass by lamplight will finish it.
+
