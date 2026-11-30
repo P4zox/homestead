@@ -11,3 +11,4 @@
 15:18 — marten offcuts from bench shaped into two palm-width ear cover ovals; stitched to inside ear flaps of fur hat, membrane-to-membrane, running stitch five passes per side, bark cord; marten fur faces inward; hat now cold-sealed at ear flaps; offcuts fully used
 
 16:18 — final grain-side smoother pass on sixth hare pelt by lamplight; lit lamp early as grey light faded; spine-outward long strokes, shoulder yielded on first firm pass, flanks smooth quickly; full grain-side sheen from crown to hem; pegged grain-up on sixth peg overnight; sixth hare pelt COMPLETE
+17:18 — evening supper: brought eighth hare hindquarter from cold box, set to simmer in birch cup over coals; lamp steady; sitting near lamp while broth comes clear; full dark by 18:00

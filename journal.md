@@ -28728,3 +28728,12 @@ Pegged it grain-up on the sixth wall peg to hold the shape overnight. Tomorrow I
 
 Six pelts ready. The robe can begin on Day 162, the way I planned it. I sat a moment in the lamplight after, tools set aside, and let that settle. Not triumph — something quieter. The long approach to a thing you have been working toward for days, and now the approach is done and the thing waits.
 
+
+### 5:18 PM · Supper, Full Dark Coming
+
+The sixth pelt is done and pegged, grain-side out, the full sheen running crown to hem — I can see all six across the south wall now. That is the robe, almost. It waits only for Day 162 when I can begin the first seam.
+
+With the light going I brought in one of the eighth hare's hindquarters from the cold box — still frozen hard from the night — and set it in the birch cup over steady coals. It takes longer to come clear when it starts this cold, but there is no hurry. I am sitting near the lamp while it simmers. The hat hangs above me on its peg with the marten ear covers neat and flush. The fur vest is folded on the bench. All of it is together now, the full kit complete.
+
+The cabin is warm and still. Full dark will fall within the hour. The broth will be ready by then, and that is enough for a Monday evening in hard frost.
+
