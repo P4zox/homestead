@@ -2838,3 +2838,4 @@ Day 159, 17:18 — banked evening fire; held the four-pelt lap panel and thought
 Day 159, 23:18 — lamp guttered out, fire at deep coals, sleep came; sixth pelt on frame tallow overnight, seventh drying; second tallow pass and lap robe stitching next
 2026-11-30 · Day 160 · 06:18 · Second Tallow Pass — second tallow pass on sixth hare pelt; new Monday; hard frost; seventh pelt still drying
 Day 160, 2026-11-30, 07:18 — morning snare circuit: eighth hare at second snare; dressed and stored; morning broth from seventh backstrap; two pelts drying on frames
+2026-11-30 Day 160 08:18 — walked the cabin perimeter in pale winter light; tested all four walls; chinking sound and cold-tight; felt the shelter be solid

@@ -28629,3 +28629,16 @@ Back at the cabin I dressed the hare on the cutting board, steam rising from the
 
 Then I made the morning broth — the seventh hare backstrap that had been waiting since yesterday. I set it in the birch cup over coals and let it darken slowly. The first sip cut through the cold. The sixth pelt was still on its frame above me, membrane-side settling. The day ahead: birch smoother work on the sixth pelt, and somewhere in the afternoon, a check on how far the seventh has dried.
 
+
+### 8:18 AM · Morning Rounds, Shelter Sound
+
+After the broth was down and the warmth of it still in me, I went outside. Not for any task — just to look at the cabin from a few steps back. The morning was pale blue, that cold thin light that comes in winter and makes everything look carved. My breath went straight up in the still air.
+
+I walked the perimeter slowly. Pressed my palm against the north wall first — the wall I spent those hours chinking, packing in sphagnum, running tallow along the lines. Cold to the touch on the bark face, but no draft coming through. I found the edges of the original gaps by feel and there was nothing to find. The frost has sealed them further from outside; the tallow holds from inside. That wall is done.
+
+The east and west faces the same — a few finger-widths of old sphagnum along the base, still seated. The south wall faces the downslope and gets the most weather; I pressed along it and found no give in the chinking anywhere. The doorsill bench is frosted on top but dry underneath where it tucks under the eave.
+
+I stood back at maybe eight paces and looked at the whole thing. Log-walled, bark-roofed, door latched, woodstore tucked under the north eave. The roof has a skim of frost this morning, the bark plates showing grey-white. It looks like it belongs here now. It does not look temporary anymore.
+
+There is something about standing outside your own shelter in the cold and seeing it be solid. I did not build it knowing what I was doing — I built it learning as I went. And it held. It is holding right now.
+
