@@ -12,3 +12,4 @@
 
 16:18 — final grain-side smoother pass on sixth hare pelt by lamplight; lit lamp early as grey light faded; spine-outward long strokes, shoulder yielded on first firm pass, flanks smooth quickly; full grain-side sheen from crown to hem; pegged grain-up on sixth peg overnight; sixth hare pelt COMPLETE
 17:18 — evening supper: brought eighth hare hindquarter from cold box, set to simmer in birch cup over coals; lamp steady; sitting near lamp while broth comes clear; full dark by 18:00
+18:18 — evening supper eaten: eighth hare hindquarter broth ready by lamplight; ate slowly in full dark; sixth pelt pegged grain-up complete on sixth wall peg; seventh pelt first pass tomorrow at first light; eighth pelt through Day 161; lap robe stitching begins Day 162

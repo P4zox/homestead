@@ -28737,3 +28737,12 @@ With the light going I brought in one of the eighth hare's hindquarters from the
 
 The cabin is warm and still. Full dark will fall within the hour. The broth will be ready by then, and that is enough for a Monday evening in hard frost.
 
+
+### 6:18 PM · Supper by Lamplight
+
+The broth came clear just as the last grey light gave out. I lifted the birch cup and held it awhile — it was hot through the bark, and the steam rose slow in the still cabin air. The hindquarter had given everything it had; the meat pulled clean from the bone, tender, and the broth tasted of something that had been alive and warm not long ago. I ate slowly, sitting near the lamp, and outside was absolutely dark and quiet. Full winter dark has a particular stillness — no wind, no bird, nothing. Just the creak of the cabin settling in the cold, and the small steady sound of the lamp.
+
+After, I sat a bit longer than I needed to. The sixth pelt is pegged grain-up on the wall, finished. Five more hang beside it, each one a morning's careful work compacted into a smooth soft panel. Sixth joined them tonight. Tomorrow the seventh pelt gets its first pass — I'll begin at first light, while the membrane side is fully settled. The eighth will need another day after that. By Day 162 I should have all six for the lap robe ready, and the stitching can begin in earnest.
+
+The robe feels close now. I can hold its shape in my mind — two rows of three, grain-side-out, nap running head-to-tail throughout, the bark cord coiled and waiting on the shelf. Sitting here in the lamp's circle, full dark pressing at every wall, I feel well-stocked. The cold is outside. It does not get in tonight.
+
