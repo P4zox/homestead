@@ -28717,3 +28717,14 @@ I pulled the hat on. The difference was immediate: a soft wall of warmth just wh
 
 Now the light is almost gone. The lamp is burning steady. When full dark settles I will turn to the sixth pelt — one evening pass by lamplight should finish it. Tomorrow the seventh gets its first grain-side pass. Day 162 the robe begins.
 
+
+### 4:18 PM · Sixth Pelt Done
+
+Afternoon settling into the quiet hour before dark. I lit the lamp early — the flame caught low and steady — and took the sixth pelt down from the frame. Grain-side up, cool and taut, the way I had left it after the midday pass. Set it across my knees and started the smoother at the spine, the same long strokes I know now by motion rather than thought.
+
+The shoulder needed one firm pass to open up. It resists a little each time, that panel — I think the hide was thicker there, and tallow takes longer to work in. But it yielded. By the time the last grey window light had faded out entirely, the whole surface held an even sheen, smooth and clean from crown to hem. I checked it once more by lamplight: no rough patches, no stiff edges, no place where the nap bunched. Even.
+
+Pegged it grain-up on the sixth wall peg to hold the shape overnight. Tomorrow I will hang it beside the others on its proper cord loop.
+
+Six pelts ready. The robe can begin on Day 162, the way I planned it. I sat a moment in the lamplight after, tools set aside, and let that settle. Not triumph — something quieter. The long approach to a thing you have been working toward for days, and now the approach is done and the thing waits.
+

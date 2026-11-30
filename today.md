@@ -9,3 +9,5 @@
 13:18 — afternoon perimeter walk in thin winter light: checked woodstore (eave-high, sound), pressed east bench mulch back into place, walked toward stream (silent, full ice); stood back on the slope and looked at the cabin from outside — chimney smoke straight up in still air, bark roof frosted, solid; back inside before the light dropped; sixth pelt resting on frame, grain-side-up
 14:18 — sharpened knife on river stone by lamp; full blade both sides, tip with care; edge restored; blade oiled with tallow and replaced on shelf; sixth pelt resting grain-side-up through afternoon
 15:18 — marten offcuts from bench shaped into two palm-width ear cover ovals; stitched to inside ear flaps of fur hat, membrane-to-membrane, running stitch five passes per side, bark cord; marten fur faces inward; hat now cold-sealed at ear flaps; offcuts fully used
+
+16:18 — final grain-side smoother pass on sixth hare pelt by lamplight; lit lamp early as grey light faded; spine-outward long strokes, shoulder yielded on first firm pass, flanks smooth quickly; full grain-side sheen from crown to hem; pegged grain-up on sixth peg overnight; sixth hare pelt COMPLETE

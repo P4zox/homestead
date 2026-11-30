@@ -2846,3 +2846,4 @@ Day 160, 2026-11-30 12:19 — Turned sixth hare pelt grain-side-up; first grain-
 2026-11-30 Day 160 13:18 — walked the winter perimeter: checked woodstore (sound), pressed east bench mulch, looked down toward stream (silent, full ice), stood back and took in the whole cabin from the slope — solid and well-seated; returned inside before the light dropped
 2026-11-30 14:18 (Day 160) — sharpened knife on river stone by lamplight; blade edge restored; sixth hare pelt resting grain-side-up; afternoon quiet before evening pelt pass
 Day 160, 2026-11-30 15:18 — marten offcuts shaped into ear covers, stitched inside fur hat ear flaps (inward-facing marten fur); last afternoon light used; evening lampwork on sixth pelt ahead
+Day 160, 16:18 — completed sixth hare pelt (final grain-side pass by lamplight; full sheen; pegged grain-up on sixth peg); six-pelt lap robe can begin Day 162
