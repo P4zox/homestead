@@ -28651,3 +28651,12 @@ The six-pelt robe will be the warmest thing I have made — large enough to drap
 
 I traced each seam with the bone awl tip — not cutting, just pressing a crease into the bark so I will know exactly where the needle goes when the time comes. It took the better part of an hour, working slow and careful. The scratching of awl on bark was the only sound in the cabin besides the fire and the wind moving past the eaves.
 
+
+### 10:18 AM · Cord for the Robe
+
+The cabin holds its warmth well this morning. Outside, frost will not lift — the sky is clean pale blue, still air, the kind of cold that just sits. Inside the lamp burns steady and the sixth pelt rests on its frame, membrane-up, the dull tallow sheen catching the firelight. I will not work the smoother on it until afternoon; for now it needs to settle.
+
+So I turned to cord. The lap robe is six pelts — five horizontal seams, one center vertical — and that takes more cord than mittens or wristbands by a long measure. I have had "ample" for smaller work, but ample for a robe means something different. I pulled a strip of inner bark from the shelf, dampened it near the lamp until it softened, and began splitting and twisting. Two-ply, the same braid I have done since early autumn. The rhythm comes back easily now: split the strip, roll the near strand away from the thumb, let them twist together, advance. I worked through most of the mid-morning at this.
+
+By the time I set it down I had a solid new coil to add to the shelf tray — dedicated to the robe. When I begin stitching on Day 162, I want to reach for cord and not count what is left.
+

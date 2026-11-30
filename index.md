@@ -2840,3 +2840,4 @@ Day 159, 23:18 — lamp guttered out, fire at deep coals, sleep came; sixth pelt
 Day 160, 2026-11-30, 07:18 — morning snare circuit: eighth hare at second snare; dressed and stored; morning broth from seventh backstrap; two pelts drying on frames
 2026-11-30 Day 160 08:18 — walked the cabin perimeter in pale winter light; tested all four walls; chinking sound and cold-tight; felt the shelter be solid
 Day 160, 2026-11-30 09:00 — Tracing the Seams: studied the bark lap robe layout guide by firelight; traced seam positions with bone awl; settled stitching order (horizontal rows first, then center vertical); robe nearly ready to begin.
+Day 160 (2026-11-30) 10:18 — braided additional bark cord; dedicated lap robe stitching coil added to shelf tray
