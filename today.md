@@ -16,3 +16,4 @@
 19:18 — evening by lamplight: reviewed bark lap robe layout guide; traced seam lines with fingertip; settled stitching order again (horizontal rows of three first, then center vertical seam); sat in warmth while frost held hard outside; six pelts two days from robe-stitching
 20:18 — laid five complete hare pelts in lap robe arrangement on floorboards by lamplight; saw the robe's full shape, edges aligned, nap head-to-tail; returned pelts to pegs; bed near; seventh pelt first pass tomorrow at first light
 21:18 — braided final cord lengths by lamplight; banked coals with ash cover; lamp at lowest burn; settled in sleeping bag; seventh pelt first pass tomorrow at first light
+22:19 — lay in sleeping bag by lowest lamplight; reflected on the full day's work; robe stitching two days away (Day 162); settled toward sleep

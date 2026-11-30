@@ -28772,3 +28772,16 @@ I had laid the five finished pelts on the floor an hour ago and held the robe in
 
 Tucked the cord coil back on the shelf tray. Lamp at its last safe burn. Everything is where it should be. The frost will be hard tonight — it is every night now — and I am not worried about it.
 
+
+### 10:19 PM · Night Settles In
+
+It is past ten at night, and the cabin has settled into its deepest quiet. The lamp burns at its lowest — just a thread of orange at the wick, enough to see the shadow of my own hand if I held it up. I did not reach out. I lay in the sleeping bag with my eyes open a moment, watching the low glow move almost not at all.
+
+The day's shape is clear to me now. Seventh pelt first pass at first light. Eighth pelt through tomorrow and the day after. By Day 162 all six will be ready, and the robe stitching begins. The layout guide sits on the shelf tray. I have enough cord. All of it is set.
+
+I think about laying the five pelts out on the floor this evening — arranged in the robe's shape, nap running head-to-tail, edges close but unstitched — and how finished it looked even before the needle has touched it. Two more days. I let that thought rest with me in the warmth.
+
+The frost is absolute outside. The coals are banked under their ash cover. I am not cold. I pulled the sleeping bag to my chin and listened: nothing. Pines. The small clicks of the wood settling. Everything is in order.
+
+I let my eyes close.
+
