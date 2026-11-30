@@ -28763,3 +28763,12 @@ The cabin was warm and still, lamp burning low and steady, full dark and hard fr
 It looked nearly complete even so. The edges align without crowding, the nap runs the same direction the full length of the robe, the center seam would fall roughly at the waist when it's worn. I could see the robe in them.
 
 I returned the pelts to their pegs and sat with the lamp a while. A small thing — just arranging and looking — but I wanted to know the shape of what's coming before I slept. Tomorrow at first light: seventh pelt first pass. Day 162: six pelts ready, stitching begins.
+
+### 9:18 PM · Robe in Two Days
+
+The lamp is burning on its lowest wick, the coals banked with a little ash cover, and the cabin holds its warmth. Before I settled I braided a few more lengths of bark cord — not because the coil on the shelf tray needed adding to, it is already ample for all six robe seams, but because my hands wanted something small and slow while my mind ran ahead. Seventh pelt, first pass at first light. Eighth pelt through tomorrow. Sixth pelt already complete on its peg, grain-side sheen catching the lamp flicker from across the room.
+
+I had laid the five finished pelts on the floor an hour ago and held the robe in my mind — edges aligned, nap head-to-tail, the two rows of three that the bark guide lays out. The shape was there before any seam was run. Two days. It is a strange thing to be this close to something that began as bare frozen hare on the east-slope snare.
+
+Tucked the cord coil back on the shelf tray. Lamp at its last safe burn. Everything is where it should be. The frost will be hard tonight — it is every night now — and I am not worried about it.
+
