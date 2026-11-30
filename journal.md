@@ -28746,3 +28746,12 @@ After, I sat a bit longer than I needed to. The sixth pelt is pegged grain-up on
 
 The robe feels close now. I can hold its shape in my mind — two rows of three, grain-side-out, nap running head-to-tail throughout, the bark cord coiled and waiting on the shelf. Sitting here in the lamp's circle, full dark pressing at every wall, I feel well-stocked. The cold is outside. It does not get in tonight.
 
+
+### 7:18 PM · Lamp and Layout Guide
+
+Supper is settled and the cabin is fully dark outside but warm by the lamp. I drew the bark lap robe layout guide off the shelf tray and held it in both hands under the light — traced the scored seam lines with a fingertip again, the two rows of three, the head-to-tail nap arrows I scratched in this morning almost by habit. Six pelts, six seams, and the whole robe just two days away from beginning.
+
+I thought through the stitching order one more time: horizontal rows first, the two sets of three, then the single center vertical seam to marry them. Grain-side-out throughout, membrane faces tucked inside where they belong. The bark cord is coiled and ready on the shelf tray. The bone needle is there beside it. When the seventh pelt passes its first smoother run tomorrow and the eighth pelt dries through the day, all six will be ready by Day 162 morning.
+
+Sat like that for a while in the lamplight — the layout guide in my lap, the scored lines under my thumb, the cabin walls holding still around me. The marten ear covers make the hat fit differently now; I turned it over in my other hand and pressed the fur inward. Good work from this afternoon. Outside the frost was absolute, the stream locked under ice, the whole forest gone quiet. Inside: warm coals, steady flame, the smell of tallow and bark and dried pelt. I am very near to the lap robe now.
+
