@@ -28704,3 +28704,16 @@ A sharp knife is not an accomplishment you show anyone. It just means tomorrow's
 
 I oiled the blade with a touch of tallow from the lamp ledge, wiped it clean, laid it back on the shelf. The pelt rests. The afternoon is still.
 
+
+### 3:18 PM · Last Good Light
+
+The pelt is resting. The knife is sharp and back on the shelf. Outside the light is going — it does not fall so much as thin, pale blue fading toward pewter, everything very quiet.
+
+I picked up the marten offcuts from the bench. Two good pieces — the flank patches saved when I dressed the collar halves weeks ago. I have been meaning to do something with them. Today, with nothing yet ready to begin and an hour of usable light left, I decided: ear covers for the hat.
+
+The fur hat fits well and pulls low, but on a wind-hard morning the exposed edge just above the ear lets in cold right at the gap. I shaped each offcut to a palm-width oval, running the bone awl along the curve and trimming close with the knife. Two clean pieces. I stitched each to the inside of the ear flap — membrane-to-membrane, running stitch, five passes on each side, bark cord from the spare coil. The marten fur faces inward now, against the skin.
+
+I pulled the hat on. The difference was immediate: a soft wall of warmth just where the cold always found me. A small improvement, but a real one.
+
+Now the light is almost gone. The lamp is burning steady. When full dark settles I will turn to the sixth pelt — one evening pass by lamplight should finish it. Tomorrow the seventh gets its first grain-side pass. Day 162 the robe begins.
+
