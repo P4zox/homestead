@@ -4,3 +4,4 @@
 08:18 — morning cabin inspection: walked all four walls, tested chinking on all faces; north wall cold-tight and sound; bark roof frosted over but solid; stood back from the cabin in pale morning light and took in the whole structure — it holds
 09:00 — studied the bark lap robe layout guide; traced seam positions with bone awl tip; settled stitching order: horizontal rows of three first, then center vertical seam; grain-side-out, membrane-in, nap head-to-tail throughout
 10:18 — braided additional bark cord for six-pelt lap robe; dampened inner bark strip near lamp, two-ply braid through mid-morning; solid new coil added to shelf tray, dedicated to robe stitching; cord supply ample for all seams on Day 162
+11:00 — midday meal: eighth hare backstrap from cold box, carved and simmered in birch cup over coals; clear hot broth; sixth pelt settling well on frame, membrane side dry and cool; will turn for smoother work this afternoon

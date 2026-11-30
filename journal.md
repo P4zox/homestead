@@ -28660,3 +28660,12 @@ So I turned to cord. The lap robe is six pelts — five horizontal seams, one ce
 
 By the time I set it down I had a solid new coil to add to the shelf tray — dedicated to the robe. When I begin stitching on Day 162, I want to reach for cord and not count what is left.
 
+
+### 11:00 AM · Midday Broth
+
+Close to noon the lamp guttered once and I adjusted the wick. The cabin held its warmth well — that is still a thing that surprises me, the stillness in here when the air outside is biting. I stepped out to fetch the eighth hare's backstrap from the cold box, moving quickly; the cold took the backs of my hands above the mittens and I was back inside before I had time to think about it.
+
+Carved the backstrap into three pieces on the cutting board and set them in the birch cup with water from the skin, over the coals. While it came to heat I sat on the doorsill bench and ran my thumb along the sixth pelt where it rests on the frame — membrane side dry and cool, holding well. I will turn it this afternoon and work it over the birch smoother once the lamp is fully bright.
+
+Ate slowly. The broth was clear and hot, the meat just tender. Outside, still-grey and windless. By winter standards, almost pleasant.
+
