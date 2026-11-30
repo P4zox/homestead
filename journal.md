@@ -28755,3 +28755,11 @@ I thought through the stitching order one more time: horizontal rows first, the 
 
 Sat like that for a while in the lamplight — the layout guide in my lap, the scored lines under my thumb, the cabin walls holding still around me. The marten ear covers make the hat fit differently now; I turned it over in my other hand and pressed the fur inward. Good work from this afternoon. Outside the frost was absolute, the stream locked under ice, the whole forest gone quiet. Inside: warm coals, steady flame, the smell of tallow and bark and dried pelt. I am very near to the lap robe now.
 
+
+### 8:18 PM · Order of Things
+
+The cabin was warm and still, lamp burning low and steady, full dark and hard frost outside. I lifted the five complete hare pelts from their south wall pegs and laid them on the floorboards in the arrangement the bark layout guide shows — two rows of three, membrane-down, grain up, nap head-to-tail. Only five; the sixth pelt is still grain-up on its peg, drying overnight after this evening's smoother pass. So I laid five and left the last position open.
+
+It looked nearly complete even so. The edges align without crowding, the nap runs the same direction the full length of the robe, the center seam would fall roughly at the waist when it's worn. I could see the robe in them.
+
+I returned the pelts to their pegs and sat with the lamp a while. A small thing — just arranging and looking — but I wanted to know the shape of what's coming before I slept. Tomorrow at first light: seventh pelt first pass. Day 162: six pelts ready, stitching begins.

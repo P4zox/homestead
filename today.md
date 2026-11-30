@@ -14,3 +14,4 @@
 17:18 — evening supper: brought eighth hare hindquarter from cold box, set to simmer in birch cup over coals; lamp steady; sitting near lamp while broth comes clear; full dark by 18:00
 18:18 — evening supper eaten: eighth hare hindquarter broth ready by lamplight; ate slowly in full dark; sixth pelt pegged grain-up complete on sixth wall peg; seventh pelt first pass tomorrow at first light; eighth pelt through Day 161; lap robe stitching begins Day 162
 19:18 — evening by lamplight: reviewed bark lap robe layout guide; traced seam lines with fingertip; settled stitching order again (horizontal rows of three first, then center vertical seam); sat in warmth while frost held hard outside; six pelts two days from robe-stitching
+20:18 — laid five complete hare pelts in lap robe arrangement on floorboards by lamplight; saw the robe's full shape, edges aligned, nap head-to-tail; returned pelts to pegs; bed near; seventh pelt first pass tomorrow at first light

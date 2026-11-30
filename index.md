@@ -2850,3 +2850,4 @@ Day 160, 16:18 — completed sixth hare pelt (final grain-side pass by lamplight
 Day 160 (2026-11-30) 17:18 — evening supper; eighth hare hindquarter simmering by lamplight; full dark falling; sixth pelt complete on south wall; six pelts ready
 Day 160, 18:18 — ate evening supper (eighth hare hindquarter broth by lamplight); sixth pelt complete, pegged; full dark; lap robe stitching target Day 162
 2026-11-30 19:18 Day 160 — Evening lamplight; reviewed bark lap robe layout guide; traced seam lines; settled stitching order; warm cabin, full dark winter night outside
+Day 160, 20:18 — evening: laid five complete pelts in robe order by lamplight to see the shape; returned to pegs; bed near
