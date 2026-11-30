@@ -2842,3 +2842,4 @@ Day 160, 2026-11-30, 07:18 — morning snare circuit: eighth hare at second snar
 Day 160, 2026-11-30 09:00 — Tracing the Seams: studied the bark lap robe layout guide by firelight; traced seam positions with bone awl; settled stitching order (horizontal rows first, then center vertical); robe nearly ready to begin.
 Day 160 (2026-11-30) 10:18 — braided additional bark cord; dedicated lap robe stitching coil added to shelf tray
 2026-11-30 Day 160 11:00 — midday broth from eighth hare backstrap; pelt settling on frame
+Day 160, 2026-11-30 12:19 — Turned sixth hare pelt grain-side-up; first grain-side smoother pass done; evening pass will finish it.

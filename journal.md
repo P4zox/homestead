@@ -28669,3 +28669,12 @@ Carved the backstrap into three pieces on the cutting board and set them in the 
 
 Ate slowly. The broth was clear and hot, the meat just tender. Outside, still-grey and windless. By winter standards, almost pleasant.
 
+
+### 12:19 PM · Sixth Pelt Turned
+
+The pelt had been resting all morning on the frame, membrane-side up, tallow pulling in quietly while I ate and braided cord. When I lifted a corner just before noon, there were no tacky patches, no pale dry spots — the tallow had soaked in evenly across the whole surface. I unpegged it, flipped it grain-side up, re-pegged it taut.
+
+The birch smoother has a good weight in the hand by now. I worked from the spine outward on each side in long, even strokes, the same rhythm the earlier pelts taught me. The shoulder was still a little firm — tallow always lingers last in the dense shoulder fibers — but it yielded well before the first full pass was done. The flanks came smooth almost at once; the nap there is lighter, and the tallow had moved all the way to the surface. By the time I reached the rump, the whole grain side had taken on that quiet sheen that means the pelt is nearly finished.
+
+I re-pegged it and left it grain-side up to rest through the afternoon. One more pass with the smoother this evening by lamplight, and the sixth pelt should be ready to hang beside the fifth by morning.
+
