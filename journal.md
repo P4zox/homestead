@@ -28785,3 +28785,7 @@ The frost is absolute outside. The coals are banked under their ash cover. I am 
 
 I let my eyes close.
 
+
+### 11:18 PM · Night Holds Still
+
+By now the lamp has gone dark on its own — I let the wick burn to nothing before I slept. The coals lie deep under ash, steady and untended. The sleeping bag is warm around me; the cabin holds the heat close. Outside the frost is absolute. The pines stand black and silent against a sky full of stars, and the stream is locked in ice somewhere below the slope. There is nothing left to do tonight. The pelts hang patient on their pegs, the robe layout guide sits on the shelf tray, and Day 162 is already settled in my mind: stitch the robe, begin the warmth of it. All of that waits. Sleep has the last of this day.

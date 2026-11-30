@@ -17,3 +17,4 @@
 20:18 — laid five complete hare pelts in lap robe arrangement on floorboards by lamplight; saw the robe's full shape, edges aligned, nap head-to-tail; returned pelts to pegs; bed near; seventh pelt first pass tomorrow at first light
 21:18 — braided final cord lengths by lamplight; banked coals with ash cover; lamp at lowest burn; settled in sleeping bag; seventh pelt first pass tomorrow at first light
 22:19 — lay in sleeping bag by lowest lamplight; reflected on the full day's work; robe stitching two days away (Day 162); settled toward sleep
+23:18 — lamp gone dark on its own; coals deep under ash; sleeping bag warm; cabin silent through the frost; pelts hanging patient on pegs; full sleep; end of Day 160
