@@ -2870,3 +2870,4 @@ Day 161, 2026-12-01, 15:00 — reviewed lap robe layout guide in afternoon light
 2026-12-01 19:18 Day 161 — rested by fire; materials laid out for lap robe stitching; evening lamp; all pelts drying or settling; final pelt pass tomorrow morning
 2026-12-01 · Day 161 20:19 — quiet lamplight evening; seventh pelt settling grain-up through night; eighth and ninth drying; all lap robe materials ready; stitching begins Day 162
 2026-12-01 21:18 Day 161 — Four Frames, Quiet Night — checked bark frames secure for the night; lamp low; settling toward sleep; seventh pelt grain-up on second frame; final pass at first light Day 162; lap robe stitching begins Day 162
+Day 161, 22:18 — banked fire, lamp out, settled to sleep; final pass on seventh pelt at first light Day 162; lap robe stitching begins Day 162

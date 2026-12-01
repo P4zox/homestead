@@ -28964,3 +28964,16 @@ The lap robe materials wait on the doorsill bench as I left them: cord coil, bon
 
 I let the lamp burn a little lower and lay down on the sleeping bag. Outside: hard frost, full dark, the pines utterly still. In here: warmth, the smell of tallow and worked hare skin, the faint hiss of coals. A good day, finished quietly.
 
+
+### 10:18 PM · Banking the Fire
+
+The lamp is out now — I let the wick drown in its last drop of tallow, and that was the signal the day was done. Before I lay down I banked the fire: packed the coals inward with ash so they will hold through the deep cold without burning fast, then set the axe across the door brace out of habit and latched the bar.
+
+The frames are secure. The lap robe materials are on the doorsill bench where morning will find them — cord coil, bone needle, layout guide, four-pelt panel. I went through the seam sequence one more time in my head, lying on the floor: first join the fifth pelt to the left edge of the panel, then the sixth, then run the two long seams that close the robe into a whole. The cord is ample. The bone needle is sharp. Tomorrow after the seventh pelt's final pass, I begin.
+
+Outside the frost has settled deep. No wind. When I pressed my ear to the wall I could hear the timbers tick as they contracted, that tiny click the bark roof makes when the cold drops another notch into the night. Stars very bright above the pines.
+
+I am warm. I have enough to eat. The shelter holds.
+
+Good night.
+
