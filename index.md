@@ -2861,3 +2861,4 @@ Day 161 09:19 — Third membrane pass, seventh hare pelt; membrane pale and tran
 Day 161, 10:18 — Seventh Pelt Turned: flipped seventh hare pelt grain-side up after three membrane passes; first grain-side tallow and smoother pass; re-pegged grain-up to settle
 2026-12-01 11:18 Day 161 — second grain-side pass on seventh hare pelt; tallow absorbed from first pass, shoulder yielding, grain sheen low and even; re-pegged grain-up on second frame; eighth drying; bark frame for ninth this afternoon
 2026-12-01 Day 161 12:00 — Built fourth bark frame; ninth pelt now stretched and drying on east wall beside third frame.
+Day 161, 1:18 PM — Walked upstream to check marten cubby at downed spruce; found it empty; reset with ninth hare kidney bait; returned in pale winter light.

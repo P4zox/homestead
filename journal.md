@@ -28867,3 +28867,14 @@ Seventh pelt settling grain-up on the second frame. Eighth still drying on the t
 
 Four frames on the wall. The pace holds.
 
+
+### 1:18 PM · Cold Cubby, Empty Spruce
+
+Midday came pale and blue, the low winter sun already past the ridge and not yet high enough to give real warmth. The pelts are drying. The seventh is settling grain-up on its frame, the eighth and ninth need their hours yet. Nothing pulls me to the bench — no seam to stitch, no pass to run. So I took the trail upstream to check the marten cubby I had set at the downed spruce.
+
+The walk is maybe twelve minutes in summer. Today it was longer — the frost has seized the bank, and I picked my way across stones slick with black ice where the stream bends. The spruce lies across the gully just the same, bark lifting at the shoulder, snow sitting undisturbed in the pocket of the deadfall. I could tell before I even reached the trigger: no tracks, no disturbance, nothing had been near it.
+
+Empty. I crouched there a moment in the cold. No marten today — not yesterday either. They are in their dens, or hunting somewhere I have not been. I reset the trigger, tucked fresh bait in the back — a bit of ninth hare kidney, still faintly cold from this morning — and re-laid the bark over the mouth. If anything crosses this stretch tonight, the set will be there.
+
+Walked back with cold in my face and nothing in my hands. Some days that is what an afternoon is: a check, a reset, a walk back. It is not nothing. The cubby stays tended. I know the trail. I learn the shape of a silent day.
+
