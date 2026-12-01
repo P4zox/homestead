@@ -28899,3 +28899,13 @@ I took the lap robe layout guide off the shelf tray. Six panels marked in bark w
 I sat with the guide in my lap and worked through the join sequence in the last good light. The sixth pelt on its peg is ready — grain side smooth, slight sheen. The seventh needs only its final pass tomorrow morning. If the shoulder settles tonight as the third grain-side pass left it, tomorrow's last stroke should close it into the same smooth state as the others.
 
 The cord coil is on the shelf tray beside the guide. I ran it through my hands once to check its lay — two-ply bark, tight and even. Ample. I set the guide back and stoked the fire before the last light went pale above the treeline.
+
+### 4:18 PM · Broth Before Dark
+
+The light drops early now — by four the sky over the pines is pale amber, the brief warmth of afternoon already spent. I pulled a hindquarter from the ninth hare out of the cold box, set it in the birch cup over the fire, and drew the door shut against the cold.
+
+The cabin holds. The lamp is steady on the shelf. The seventh pelt settles grain-up on its second frame, shoulder fully yielded after this afternoon's pass; the eighth and ninth hang on their frames along the east wall, still drying. The cord coil waits on the shelf tray. Everything is where it ought to be.
+
+The broth will be done before full dark. I've grown easy with these long winter evenings — the lamp takes over from the light and nothing is lost. Tomorrow I'll give the seventh pelt its final pass at first light, and by evening I should have seven complete pelts on the wall. The lap robe stitching can wait until they're all ready.
+
+There's no rush. The fire is good, the walls are snug, and supper is coming.
