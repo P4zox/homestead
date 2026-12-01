@@ -28843,3 +28843,12 @@ The first grain-side stroke ran clean. No drag. The hide already softening from 
 
 I pegged it grain-up on the second frame and left it in the lamp's warmth. Eighth pelt holds on the third frame until this afternoon. Bark frame for the ninth is still on the list.
 
+
+### 11:18 AM · Second Grain Pass
+
+The tallow from the first pass had a full hour to draw in. When I unpegged the seventh pelt, the grain no longer felt sealed — there was a slight give now, the surface beginning to yield. I worked the spine line first as usual, then fanned out in long strokes with the birch smoother, spine-outward toward the flanks. The shoulder, which had been the stiff patch this morning, opened most. By the time I reached the rump the whole grain side had a steady, low sheen — not finished, but moving. Re-pegged it grain-up on the second frame to hold the surface open.
+
+The eighth pelt is still drying on the third frame, right on schedule. The ninth hangs fresh on the doorsill, patience required. This afternoon I will cut and fold the bark frame for it. Tomorrow morning the seventh should be ready for its final pass.
+
+There is a satisfaction in this sequence — each pelt at a different stage, each needing something different from the same hands. I like the way the work layers.
+
