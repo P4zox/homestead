@@ -28988,3 +28988,21 @@ I am glad for tomorrow. The lap robe cord coil is on the doorsill bench. The lay
 
 I let the thought settle me and close my eyes.
 
+
+---
+
+# Day 162 — Wednesday, 2 December 2026
+*early winter · hard frost; grey first light, pale rose above pines, still air; pale blue sky by mid-morning*
+
+### 6:18 AM · Final Pass, First Light
+
+I woke before the light fully came and lay still for a moment, listening to the fire holding its slow heat under the ash. Outside: deep quiet, not even a breath of wind. I pulled on the fur vest and mittens, lifted the latch bar, and let the cold in.
+
+The seventh pelt had spent the night grain-up on the second bark frame, cooling to its final temper. I brought the frame to the doorsill bench in the pale first light — that grey-to-rose window before the sky goes blue — and ran my thumb down the spine once to feel it. The hide was cool and taut. The grain was already smooth from last night's third pass, but I could feel there was still a little more to give. I had the birch smoother and the tallow block ready.
+
+I took my time. Long strokes from crown to rump, fanning spine-outward. The shoulder that had always been the last to yield moved easily — everything I had put in over three days of passes had settled into the hide overnight, and what was left was just the finishing. By the time I reached the rump, I could feel the grain come fully alive under the smoother. I held the pelt up against the first pale light coming through the door, and it held a clean, even sheen from crown to hem.
+
+Done.
+
+I took it off the frame and pegged it on the south wall with the others. Seven complete pelts now — four joined into the panel lying folded on the doorsill bench, three hanging on the wall pegs above. The cord coil is there. The bone needle. The layout guide with its scored seam lines. Everything I have been building toward for the past weeks is on that bench, ready. The lap robe stitching begins today.
+

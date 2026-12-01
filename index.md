@@ -2872,3 +2872,4 @@ Day 161, 2026-12-01, 15:00 — reviewed lap robe layout guide in afternoon light
 2026-12-01 21:18 Day 161 — Four Frames, Quiet Night — checked bark frames secure for the night; lamp low; settling toward sleep; seventh pelt grain-up on second frame; final pass at first light Day 162; lap robe stitching begins Day 162
 Day 161, 22:18 — banked fire, lamp out, settled to sleep; final pass on seventh pelt at first light Day 162; lap robe stitching begins Day 162
 2026-12-01 23:18 — Day 161 — Night Still — brief wakefulness in deep night; fire banked, all frames sound; settled back to sleep
+Day 162 — 2026-12-02 — Final grain-side pass on seventh hare pelt; pelt complete, pegged south wall; lap robe stitching begins.
