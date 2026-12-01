@@ -28931,3 +28931,14 @@ There is a quiet satisfaction in laying tools out before sleep. It says: I know 
 
 The eighth and ninth pelts dry on their frames. Everything in its place. I will sleep well tonight.
 
+
+### 7:18 PM · Fire and Quiet
+
+Supper has settled and the fire is doing its work. I added two birch rounds before it went fully dark, and they have caught well — the cabin holds the warmth without effort now. The lamp burns low and steady. Outside there is nothing: hard frost, starless sky, the pines invisible against the dark.
+
+The lap robe materials sit arranged on the doorsill bench. Cord coil, bone needle, layout guide, four-pelt panel folded grain-side up. I set them out earlier by lamplight and I will leave them exactly there through the night. Tomorrow morning — final pass on the seventh pelt first, then the eighth and ninth move to their first membrane passes, and the stitching begins. Six seams in two rows of three. Looking at the layout guide I know the sequence: first and second seams join the top row, third and fourth the bottom, fifth and sixth bring the rows together at the center. It is not complicated. It only needed enough pelts, and I finally have them.
+
+I sit with my back against the cabin wall, hands near the fire. The seventh pelt hangs grain-up on the second frame, still and settling. The eighth and ninth are pale membrane shapes on the east wall. By morning they will be ready for their own work. Everything is in order.
+
+There is a satisfaction in a full day finished that I never tire of. Not triumph — just the small accounting: I did the thing, and now I can rest.
+
