@@ -2857,3 +2857,4 @@ Day 160, 2026-11-30, 22:19 — night settles in; lamp at lowest burn, coals bank
 Day 161 (2026-12-01, Tue 06:18) — First membrane-side pass on seventh hare pelt; first tallow worked in; pelt on second frame settling; eighth pelt holds through today; lap robe stitching Day 162.
 [2026-12-01] Day 161 07:19 — morning snare run; ninth hare caught, dressed, stored; ninth pelt pinned to doorsill; bark frame to build; seventh pelt second pass mid-morning
 Day 161 (2026-12-01) 08:19 — second membrane-side pass on seventh hare pelt; birch smoother, spine-outward; re-pegged membrane-up on second frame to settle
+Day 161 09:19 — Third membrane pass, seventh hare pelt; membrane pale and translucent at centre; re-pegged to settle; bark frame for ninth pelt this afternoon.

@@ -28824,3 +28824,14 @@ Re-pegged it membrane-up to finish settling. This afternoon I'll build the bark 
 
 Three pelts in various stages of readiness and the ninth waiting. The lap robe is one day away now.
 
+
+### 9:19 AM · Third Pass, Morning Light
+
+The seventh pelt had been hanging quiet on its frame for a little over an hour by the time I took it down again. The membrane was cool and matte under my fingers — the tallow from the second pass still working its way in, pale and even where it had touched the birch smoother's flat edge.
+
+I ran the third pass carefully: long strokes spine-outward, pressing the smoother with both thumbs angled low, working from crown down to rump in sections. The membrane is paling steadily — from the deep cream of yesterday to something closer to grey-white, almost translucent at the centre where the smoother pressed longest. It does not pull back when I stretch it. That is the sign worth watching for.
+
+Re-pegged it membrane-up on the second frame and hung it back in its place. The eighth is still drying beside it on the third frame, still holding moisture — another few hours yet. The ninth is pinned out on the doorsill, waiting for its frame. This afternoon I will split the bark and lash it. The ninth pelt needs to come off the doorsill pins before dark or it will stiffen on them.
+
+Everything moves in its proper order. The lap robe is one day away; it still feels like a large thing to begin.
+
