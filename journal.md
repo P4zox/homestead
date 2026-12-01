@@ -28953,3 +28953,14 @@ Tomorrow the lap robe stitching begins. Six seams, three pelts still to add — 
 
 I will sleep soon. First light and the seventh pelt's final pass come early.
 
+
+### 9:18 PM · Four Frames, Quiet Night
+
+The fire has been banked for hours, coals holding their warmth beneath a low bed of ash. The lamp burns at its steadiest now — past the first brightness of trimming, settled into a smooth, unhurried yellow. By its light I can see all four bark frames hanging from the east wall pegs: the seventh grain-up on the second frame, still and cooling toward its final temper; the eighth on the third, membrane pale and drying through the last of the evening; the ninth on the fourth, freshest of them all, its membrane still holding a little tension.
+
+I walked the frames slowly and checked each lashing — all sound, no slippage. The cold pulls at the cabin walls but nothing moves inside. I lifted the edge of the seventh pelt carefully; it lies grain-up and smooth, the shoulder that gave so much trouble these past two days now lying flat and even. By first light tomorrow it will be ready for one last pass.
+
+The lap robe materials wait on the doorsill bench as I left them: cord coil, bone needle in the bark shelf tray, the layout guide, the four-pelt panel folded grain side out. Tomorrow those come alive. Tonight they are simply ready, the way the cabin is ready, the way the stacked birch under the eave is ready.
+
+I let the lamp burn a little lower and lay down on the sleeping bag. Outside: hard frost, full dark, the pines utterly still. In here: warmth, the smell of tallow and worked hare skin, the faint hiss of coals. A good day, finished quietly.
+
