@@ -7,3 +7,4 @@
 11:18 — second grain-side pass on seventh hare pelt; tallow from first pass absorbed, grain yielding; long spine-outward strokes, shoulder easing; re-pegged grain-up on second frame; eighth drying on third frame through today; bark frame for ninth pelt this afternoon
 12:00 — built fourth bark frame (birch sapling, bent and lashed with bark cord); ninth pelt stretched membrane-up on fourth frame, hung east wall beside third; seventh settling grain-up on second frame; eighth drying on third through today; final pass on seventh tomorrow morning; lap robe stitching Day 162
 13:18 — walked upstream to marten cubby at downed spruce; found it empty, no tracks; reset trigger, re-baited with ninth hare kidney; returned; pelts still drying on frames
+14:19 — third grain-side pass on seventh hare pelt; long spine-outward strokes by lamplight; shoulder fully yielded, rump even matte; re-pegged grain-up on second frame to settle through evening; final pass tomorrow morning

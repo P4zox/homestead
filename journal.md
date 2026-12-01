@@ -28878,3 +28878,14 @@ Empty. I crouched there a moment in the cold. No marten today — not yesterday 
 
 Walked back with cold in my face and nothing in my hands. Some days that is what an afternoon is: a check, a reset, a walk back. It is not nothing. The cubby stays tended. I know the trail. I learn the shape of a silent day.
 
+
+### 2:19 PM · Third Pass, Afternoon Light
+
+By two o'clock the light through the door gap had gone thin and pale — that flat winter grey that gives nothing to work by. I brought the seventh pelt close to the lamp and took up the birch smoother. The first two passes had already pulled the tallow in and started the shoulder moving; the stiffest stretch of grain runs from the shoulder blade down toward the foreleg, and you can feel exactly where it resists.
+
+This pass was more patient. I worked down the spine first, then fanned out in long strokes toward the edge, spine-outward, the smoother heel-to-toe across the grain. The shoulder yielded — not all at once, but steadily, the skin giving a half-degree with each stroke until it stopped fighting. The rump had softened by mid-morning and now has an even matte finish, almost no drag under the smoother. The shoulder is there now too.
+
+I re-pegged it grain-up on the second frame, pulling the edge-cord snug to keep it flat while it settles through the evening. One more pass at first light tomorrow and it should be done — the slight sheen I want, the grain sealed and closed. Then it goes on the wall beside the others.
+
+Eight pelts in the room now, counting the frames. That still surprises me a little. The eighth and ninth are still drying. The lap robe is close.
+
