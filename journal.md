@@ -28889,3 +28889,13 @@ I re-pegged it grain-up on the second frame, pulling the edge-cord snug to keep 
 
 Eight pelts in the room now, counting the frames. That still surprises me a little. The eighth and ninth are still drying. The lap robe is close.
 
+
+### 3:00 PM · Robe Plan, Last Light
+
+The light slides low by this hour — full dark comes before six and there is not much time left before the lamp will be needed for everything. The seventh pelt is grain-up on its second frame, settling. The eighth drying on its third, the ninth still membrane-up on the fourth along the east wall. Tomorrow morning the final passes begin, and then, if the work holds, the robe.
+
+I took the lap robe layout guide off the shelf tray. Six panels marked in bark with the bone awl — two rows of three, seam positions rough-scored, allowances at the edges. The four-pelt panel already folded on the doorsill bench. Pelts one through four: joined. The fifth and sixth seams will add the sixth and seventh pelts when both are finished and the shoulder tallow has set.
+
+I sat with the guide in my lap and worked through the join sequence in the last good light. The sixth pelt on its peg is ready — grain side smooth, slight sheen. The seventh needs only its final pass tomorrow morning. If the shoulder settles tonight as the third grain-side pass left it, tomorrow's last stroke should close it into the same smooth state as the others.
+
+The cord coil is on the shelf tray beside the guide. I ran it through my hands once to check its lay — two-ply bark, tight and even. Ample. I set the guide back and stoked the fire before the last light went pale above the treeline.

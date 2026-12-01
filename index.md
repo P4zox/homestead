@@ -2863,3 +2863,4 @@ Day 161, 10:18 — Seventh Pelt Turned: flipped seventh hare pelt grain-side up 
 2026-12-01 Day 161 12:00 — Built fourth bark frame; ninth pelt now stretched and drying on east wall beside third frame.
 Day 161, 1:18 PM — Walked upstream to check marten cubby at downed spruce; found it empty; reset with ninth hare kidney bait; returned in pale winter light.
 Day 161, 14:19 (Tue 1 Dec 2026) — Third grain-side pass on seventh hare pelt; shoulder fully yielded; re-pegged grain-up to settle; final pass tomorrow morning.
+Day 161, 2026-12-01, 15:00 — reviewed lap robe layout guide in afternoon light; planned fifth and sixth seam sequence; cord coil checked; stoked fire before last light
