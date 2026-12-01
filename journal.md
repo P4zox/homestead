@@ -28852,3 +28852,18 @@ The eighth pelt is still drying on the third frame, right on schedule. The ninth
 
 There is a satisfaction in this sequence — each pelt at a different stage, each needing something different from the same hands. I like the way the work layers.
 
+
+### 12:00 PM · Fourth Frame Built
+
+Noon. I heated a cup of broth — the last of the seventh hare's hindquarter, clear and warm — and drank it at the doorsill bench with the door cracked a hand's width. The winter light came in pale and low, the kind that makes the inside of the cabin look amber by contrast. The ninth pelt is still pinned flat on the board where I left it after the morning run, membrane side down, beginning to stiffen at the edges. Time for a frame.
+
+I went to the woodstore and found a slender birch sapling I had set aside for exactly this — straight-grained, no knot near the base, long enough to make a full oval when bent. I split the near end with the axe, opened the split gently with the knife handle, and started working the two ends toward each other by slow degrees, warming the wood in my hands as I bent it. Birch is forgiving if you are patient. After a few minutes the ends overlapped and I lashed them tight with bark cord, three full wraps and a half-hitch, pulling the oval into shape against my knee. The cord holds without slipping.
+
+I trimmed one end that wanted to angle off-true and re-tied it snug. The frame is light and even — a good oval, big enough to take the ninth pelt without crowding.
+
+I brought it in, laid the pelt over it membrane-side up, stretched it gently outward from the nose end, and laced the edges through the outer cord with short bark loops, pulling snug all the way round. It sits taut and flat, the way a drying pelt should. I've hung it on the east wall beside the third frame — fourth frame in a row now, each one at a different stage.
+
+Seventh pelt settling grain-up on the second frame. Eighth still drying on the third through today. Ninth fresh on the fourth. Tomorrow morning the seventh gets its final pass, the eighth its first. The robe stitching begins Day 162 as planned.
+
+Four frames on the wall. The pace holds.
+
