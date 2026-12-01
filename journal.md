@@ -28977,3 +28977,14 @@ I am warm. I have enough to eat. The shelter holds.
 
 Good night.
 
+
+### 11:18 PM · Night Still
+
+The fire is banked properly — coals packed tight under ash, holding slow heat. I know without looking; I have done it enough times now that the warmth reaching me from across the floor tells me everything I need. The cabin is dark. The frames are still on the walls, invisible in the black, but I know their placement exactly: seventh pelt grain-up on the second frame, cooling to its final temper; eighth and ninth drying on the third and fourth. I checked the lashings at 21:18. All sound.
+
+Outside, nothing moves. Deep winter nights here go absolutely still — no wind, no water sound (the stream has been iced since Day 112), no owl. Just the cabin walls holding the cold at bay, and the coals doing their quiet work.
+
+I am glad for tomorrow. The lap robe cord coil is on the doorsill bench. The layout guide is there. The four-pelt panel is folded and waiting. At first light I will do the final grain-side pass on the seventh pelt, and by mid-morning I will begin stitching. By evening I may have something to lay across my legs.
+
+I let the thought settle me and close my eyes.
+
