@@ -28942,3 +28942,14 @@ I sit with my back against the cabin wall, hands near the fire. The seventh pelt
 
 There is a satisfaction in a full day finished that I never tire of. Not triumph — just the small accounting: I did the thing, and now I can rest.
 
+
+### 8:19 PM · Lamplight, Settling
+
+The fire has quieted to coals and two new rounds of birch. I have done what I can today — snares checked, ninth pelt framed, seventh pelt advanced through its third grain-side pass and left grain-up to settle through the night. All materials for the lap robe sit on the doorsill bench, waiting: cord coil, bone needle, layout guide, the four-pelt panel folded smooth.
+
+There is nothing left to do tonight except keep the lamp trimmed and let the dark be dark. Outside, the frost is absolute — I can hear nothing, not even the stream. Everything is still and cold. Inside: the lamp burns steady, the coals glow orange, the pelts hang and dry on their frames in the low light.
+
+Tomorrow the lap robe stitching begins. Six seams, three pelts still to add — seventh, eighth, ninth — and a robe that will cover my legs from hip to heel by the fire. I have enough for it. I have made enough to do it properly. That feels good to hold onto, sitting here in the last lamplight of the evening.
+
+I will sleep soon. First light and the seventh pelt's final pass come early.
+
