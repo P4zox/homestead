@@ -2873,3 +2873,4 @@ Day 161, 2026-12-01, 15:00 — reviewed lap robe layout guide in afternoon light
 Day 161, 22:18 — banked fire, lamp out, settled to sleep; final pass on seventh pelt at first light Day 162; lap robe stitching begins Day 162
 2026-12-01 23:18 — Day 161 — Night Still — brief wakefulness in deep night; fire banked, all frames sound; settled back to sleep
 Day 162 — 2026-12-02 — Final grain-side pass on seventh hare pelt; pelt complete, pegged south wall; lap robe stitching begins.
+Day 162, 07:18 — morning snare check; all three east-slope snares empty, all reset; hare circled third snare in the night but did not take; lap robe stitching begins this morning

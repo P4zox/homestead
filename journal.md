@@ -29006,3 +29006,14 @@ Done.
 
 I took it off the frame and pegged it on the south wall with the others. Seven complete pelts now — four joined into the panel lying folded on the doorsill bench, three hanging on the wall pegs above. The cord coil is there. The bone needle. The layout guide with its scored seam lines. Everything I have been building toward for the past weeks is on that bench, ready. The lap robe stitching begins today.
 
+
+### 7:18 AM · Cold Snares, Empty
+
+The frost was deep enough this morning that it crunched underfoot all the way to the treeline — not a creak but a full snap with each step, the ground locked hard beneath the layer of needles. I had the hat pulled low and both mittens on before I stepped off the doorsill, the cold finding any gap at once.
+
+The first snare on the east slope: empty, stake solid. The second: also empty, bait wire untouched. The third, the furthest out — empty too, though there were small marks in the frost nearby, something that had come close in the night and thought better of it. I crouched and studied the prints a moment. Too small and scattered for marten. A hare, most likely, that circled and left.
+
+I reset all three and straightened up. The light was coming in low and pale across the open ground below, and the pines behind me caught the first pink of it on their crowns. No hare today. That is not failure — the snares are good and the land is not empty. It simply rested last night.
+
+Back at the cabin I stirred the coals and added a split of dry birch, and the fire came up clean. The lap robe materials are laid out on the doorsill bench: cord coil, bone needle, the four-pelt panel, the guide, pelts five and six. The robe is waiting. I will begin the first seam this morning.
+
