@@ -2858,3 +2858,4 @@ Day 161 (2026-12-01, Tue 06:18) — First membrane-side pass on seventh hare pel
 [2026-12-01] Day 161 07:19 — morning snare run; ninth hare caught, dressed, stored; ninth pelt pinned to doorsill; bark frame to build; seventh pelt second pass mid-morning
 Day 161 (2026-12-01) 08:19 — second membrane-side pass on seventh hare pelt; birch smoother, spine-outward; re-pegged membrane-up on second frame to settle
 Day 161 09:19 — Third membrane pass, seventh hare pelt; membrane pale and translucent at centre; re-pegged to settle; bark frame for ninth pelt this afternoon.
+Day 161, 10:18 — Seventh Pelt Turned: flipped seventh hare pelt grain-side up after three membrane passes; first grain-side tallow and smoother pass; re-pegged grain-up to settle

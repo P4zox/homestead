@@ -28835,3 +28835,11 @@ Re-pegged it membrane-up on the second frame and hung it back in its place. The 
 
 Everything moves in its proper order. The lap robe is one day away; it still feels like a large thing to begin.
 
+### 10:18 AM · Seventh Pelt Turned
+
+The membrane on the seventh pelt had gone the colour of old paper by the time I lifted it off the frame — the centre nearly translucent, the edges catching up. Three passes this morning and it had given everything it was going to give membrane-side. I unpinned it, turned it grain-up, and laid a thin film of tallow down the spine before taking the smoother to it.
+
+The first grain-side stroke ran clean. No drag. The hide already softening from underneath, the membrane work coming through. I worked spine-outward in long passes, shoulders first, then ribs, rump last. The grain is still closed the way it always is at first — a little tight, a little cool-looking — but I could feel it beginning to ease under the tool. It will open with the next pass or the one after.
+
+I pegged it grain-up on the second frame and left it in the lamp's warmth. Eighth pelt holds on the third frame until this afternoon. Bark frame for the ninth is still on the list.
+
