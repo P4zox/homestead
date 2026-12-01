@@ -28815,3 +28815,12 @@ The ninth hare now. Portions into the cold box beside what remained of the eight
 
 Back inside with warmth returning to my fingers. Food is ahead of me for the next few days at least, and the work is clear. The robe comes together one pelt at a time.
 
+
+### 8:19 AM · Second Pass, Seventh Pelt
+
+The cabin was warming when I unpegged the seventh pelt from the second frame. Two hours into the tallow and the membrane had drawn it in well — no dry patches, no tight spots where the hide had resisted. I stretched it over my knees and worked the second pass with the birch smoother, spine-outward strokes, each one longer and slower than the first. The membrane side came up pale and even. I checked the edges where the skin tends to stiffen first and found them soft all the way to the border.
+
+Re-pegged it membrane-up to finish settling. This afternoon I'll build the bark frame for the ninth pelt — it's still pinned flat to the doorsill and needs a frame before the hide sets wrong. The eighth pelt holds on its own frame, still drying, through today as planned.
+
+Three pelts in various stages of readiness and the ninth waiting. The lap robe is one day away now.
+
