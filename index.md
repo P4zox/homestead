@@ -2866,3 +2866,4 @@ Day 161, 14:19 (Tue 1 Dec 2026) — Third grain-side pass on seventh hare pelt; 
 Day 161, 2026-12-01, 15:00 — reviewed lap robe layout guide in afternoon light; planned fifth and sixth seam sequence; cord coil checked; stoked fire before last light
 2026-12-01 16:18 — Day 161 — Broth Before Dark — simmered ninth hare hindquarter for supper by lamplight; seventh pelt settling grain-up for final pass tomorrow morning
 2026-12-01 17:00 — Day 161 — Broth, Then Dark — ate ninth hare hindquarter broth by lamplight; seventh pelt settling grain-up for final pass tomorrow morning; lap robe stitching begins Day 162
+2026-12-01 18:18 Day 161 — by lamplight, laid out lap robe stitching materials on the bench: cord coil, bone needle, layout guide, four-pelt panel; sixth pelt above on peg; seventh settling on frame; final pass morning; stitching begins Day 162

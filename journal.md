@@ -28918,3 +28918,16 @@ The seventh pelt hangs grain-up on its frame, settling toward tomorrow. Final pa
 
 I banked the fire and turned the wick low. Nothing pressing for the rest of the evening. Just the lamp, the cold held outside, and a steady sense of where things stand.
 
+
+### 6:18 PM · By Lamp, Readying
+
+Full dark outside now, and the cold absolute beyond the door. The lamp holds steady, casting its warm circle, and the fire is good after I stoked it this afternoon. Supper still settled in me — ninth hare broth, deep and clear.
+
+I spent this hour doing something small: drawing out everything I will need tomorrow onto the bench where I can see it. The cord coil braided for the lap robe — two-ply, ample. The bone needle. The layout guide with its scored lines showing two rows of three. The four-pelt panel, folded and smooth, already waiting. The sixth pelt hanging above, complete, its grain side finished and catching a faint shine in the lamplight.
+
+The seventh pelt is still settling grain-up on the second frame; final pass in the morning. Once that is done, six pelts will be ready and I can begin the robe at last.
+
+There is a quiet satisfaction in laying tools out before sleep. It says: I know what I am doing tomorrow. I know what I will need. It does not take long, but it feels like closing a loop — the planning done, the materials gathered, the morning already given its direction.
+
+The eighth and ninth pelts dry on their frames. Everything in its place. I will sleep well tonight.
+
