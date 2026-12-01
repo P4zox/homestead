@@ -10,3 +10,4 @@
 14:19 — third grain-side pass on seventh hare pelt; long spine-outward strokes by lamplight; shoulder fully yielded, rump even matte; re-pegged grain-up on second frame to settle through evening; final pass tomorrow morning
 15:00 — reviewed lap robe layout guide in afternoon light; worked through seam sequence for fifth and sixth seams; cord coil checked (two-ply, ample); stoked fire before last light; seventh settling grain-up through evening; final pass tomorrow morning
 16:18 — simmered ninth hare hindquarter for supper in birch cup over fire; door shut against cold; lamp burning steady; seventh pelt settling grain-up on second frame through evening; full dark by 18:00; final pass on seventh tomorrow morning
+17:00 — ate supper broth (ninth hare hindquarter, deep and clear, warming); settled into lamplight evening; seventh pelt settling grain-up through evening; final pass tomorrow morning; eighth and ninth drying on frames; lap robe stitching begins Day 162

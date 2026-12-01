@@ -2865,3 +2865,4 @@ Day 161, 1:18 PM — Walked upstream to check marten cubby at downed spruce; fou
 Day 161, 14:19 (Tue 1 Dec 2026) — Third grain-side pass on seventh hare pelt; shoulder fully yielded; re-pegged grain-up to settle; final pass tomorrow morning.
 Day 161, 2026-12-01, 15:00 — reviewed lap robe layout guide in afternoon light; planned fifth and sixth seam sequence; cord coil checked; stoked fire before last light
 2026-12-01 16:18 — Day 161 — Broth Before Dark — simmered ninth hare hindquarter for supper by lamplight; seventh pelt settling grain-up for final pass tomorrow morning
+2026-12-01 17:00 — Day 161 — Broth, Then Dark — ate ninth hare hindquarter broth by lamplight; seventh pelt settling grain-up for final pass tomorrow morning; lap robe stitching begins Day 162

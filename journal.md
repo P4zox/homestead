@@ -28909,3 +28909,12 @@ The cabin holds. The lamp is steady on the shelf. The seventh pelt settles grain
 The broth will be done before full dark. I've grown easy with these long winter evenings — the lamp takes over from the light and nothing is lost. Tomorrow I'll give the seventh pelt its final pass at first light, and by evening I should have seven complete pelts on the wall. The lap robe stitching can wait until they're all ready.
 
 There's no rush. The fire is good, the walls are snug, and supper is coming.
+
+### 5:00 PM · Broth, Then Dark
+
+The broth had been going since mid-afternoon, and when I lifted the cup from the fire it was deep and clear — a good thin heat for the cold that pressed under the door. I ate it slowly on the doorsill bench with the lamp close, the sky already narrowing outside. Full dark an hour off.
+
+The seventh pelt hangs grain-up on its frame, settling toward tomorrow. Final pass in the morning — it has three grain-side passes in it now and the shoulder has fully yielded; it wants one more. The eighth and ninth are still drying on their frames, first passes Day 162. When all three are finished I will have nine pelts complete, more than enough for the lap robe with some left over. The robe takes six. Tomorrow that work begins in earnest.
+
+I banked the fire and turned the wick low. Nothing pressing for the rest of the evening. Just the lamp, the cold held outside, and a steady sense of where things stand.
+
