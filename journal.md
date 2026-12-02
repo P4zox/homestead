@@ -29127,3 +29127,11 @@ The marten tracks upstream stayed with me all evening. Fresh paired prints circl
 
 Cold box empty. Snares reset, waiting. The fire is banked. The knife is sharp. The robe is warm. That is enough for tonight.
 
+
+### 9:18 PM · Lamp Burns Low
+
+The fire is banked and holding; I can feel the warmth still radiating from the stones. The lap robe is across my knees — six pelts now, complete and joined — and it is exactly as warm as I had hoped. Outside, the cold is settled and total. I cannot hear the stream. I cannot hear wind. The only sound is the small pop of pine resin in the lamp and my own breathing.
+
+I find myself doing nothing particular at this hour, which is its own kind of doing. I turned the bone needle over in my fingers once, thought about the eighth pelt still drying on its frame, thought about the ninth. Tomorrow the snares. Tomorrow the marten cubby. But those are tomorrow.
+
+Tonight the lap robe holds and the lamp is enough and the cabin is tight. I am going to sleep early. The winter earns that — a good, full day deserves a full night. I let the lamp burn just a little lower and fold the lap robe to lay it across the foot of the sleeping area. I am ready.
