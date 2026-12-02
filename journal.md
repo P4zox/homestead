@@ -29060,3 +29060,18 @@ The eighth pelt is tight on its frame, the ninth still membrane-up and working t
 ### 1:18 PM · Ninth Pelt, First Pass
 
 After the lap robe and noon broth, the afternoon opens clear and cold. The ninth hare pelt has been membrane-up on its frame since yesterday noon — stretched taut, edges drying to stiff pale leather at the margins. I carry the frame to the bench by the door where the light catches it well, and begin the first membrane pass: bone awl edge in short diagonal strokes from shoulder down, lifting the thin film in curling threads. The membrane is thicker at the spine, thinner at the flanks, and I move slowly at the flanks so as not to score the skin beneath. The smell is clean and cold — raw hide in still winter air. By the time I reach the lower hem, the whole face is matte and even, skin flexible but not yet yielding. I hang it back on its frame and return it to the east wall. Second pass in a day or two. The winter kit is done. The cabin holds heat. The pelts hang in a row; the lap robe folds neatly on the bench. I am, I think, in a good position for this winter.
+
+### 2:18 PM · Upstream, Empty Cubby
+
+I went upstream in the mid-afternoon, when the light was still above the pines but already thinking about leaving. The cold was settled and hard — not the biting kind that makes you hurry, but the still, heavy kind that makes you feel like the land itself has gone quiet.
+
+The walk to the downed spruce takes maybe ten minutes at a steady pace. The snow along the bank is undisturbed except for a few small trails — a vole crossing, a bird landing and departing, something I could not place. I spotted the spruce from a distance and slowed, out of habit. No point rushing a check.
+
+The cubby was empty. The kidney bait was untouched, frozen hard now, more stone than meat. But in the snow just north of the log — two sets of prints, neat and paired, the gait of a marten moving with purpose. It had come close, circled once or twice by the look of it, and then moved off upstream. Not spooked, I think. Just not ready.
+
+I cleared the old bait out, found a small bone fragment in my coat pocket from the last hare I dressed, and wedged it into the back of the cubby with a strip of inner bark against the trigger. Something different. The marten knows the spot now; that is not nothing.
+
+On the way back I stopped at the stream edge. The ice is two fingers thick in the still pool above the bend — solid, dull white, with no flex when I pressed my boot heel to it. The world is locked for a while yet.
+
+Back in the cabin before the light gave out. Both pelts still drying on their frames, the lap robe folded on the bench. The fire is low but I do not need much tonight.
+
