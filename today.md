@@ -6,3 +6,4 @@
 10:18 — lap robe second seam at midpoint; five more passes since 09:18; seventh pelt flat and even, no puckering at overlap
 11:00 — lap robe stitching: second seam complete; seventh pelt joined flush, no puckering at overlap; six-pelt lap robe COMPLETE; folded grain-side-up on doorsill bench
 12:19 — simmered ninth hare backstrap in birch cup over coals; noon broth eaten at doorsill; cold box now holds one ninth-hare hindquarter only
+13:18 — first membrane pass on ninth hare pelt (bone awl edge, shoulder to hem, diagonal strokes; membrane lifted clean; matte even face, skin flexible; returned to east frame; second pass in a day or two)

@@ -2879,3 +2879,4 @@ Day 162, 09:18 — lap robe first seam complete; five-pelt piece standing; seven
 Day 162 (2026-12-02) 10:18 — Lap robe second seam at midpoint; seventh pelt lying flat and even against five-pelt panel.
 2026-12-02 Day 162 11:00 — lap robe COMPLETE; second seam finished at mid-morning; six-pelt panel joined, grain-side seams tight; folded on doorsill bench
 2026-12-02 Day 162 12:19 — noon broth from ninth hare backstrap; lap robe complete on bench; eighth and ninth pelts still drying
+2026-12-02 Day 162 13:18 — First membrane pass on ninth hare pelt; matte even face, skin flexible; returned to east frame, second pass in a day or two.
