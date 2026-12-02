@@ -29075,3 +29075,14 @@ On the way back I stopped at the stream edge. The ice is two fingers thick in th
 
 Back in the cabin before the light gave out. Both pelts still drying on their frames, the lap robe folded on the bench. The fire is low but I do not need much tonight.
 
+
+### 3:18 PM · Supper Before Dark
+
+The light was already going when I stepped outside — that late-afternoon pallor that comes in hard winter, pale grey draining out of the sky before four o'clock. I lifted the bark lid off the cold box; a skin of frost had formed overnight on the outer rim, fine and white as ash. The last ninth-hare hindquarter inside was firm and clean, cold through. I brought it in, set it in the birch cup with a pour of water scooped from the stream-hole bucket, and balanced it over the coals to begin its long simmer.
+
+The cabin is warm. The lap robe sits folded on the doorsill bench — six pelts, finished this morning. I've been walking past it all day. There's something satisfying about a thing that ended up exactly the size it needed to be.
+
+Outside: deep still cold, no wind. The eighth and ninth pelts are on their frames against the east wall, drying quietly. The marten is circling the cubby upstream, not yet committed. I'll check again tomorrow in better light.
+
+For now: the simmer, the lamp, the fire banking high before full dark. This is what a winter afternoon is for.
+

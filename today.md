@@ -8,3 +8,4 @@
 12:19 — simmered ninth hare backstrap in birch cup over coals; noon broth eaten at doorsill; cold box now holds one ninth-hare hindquarter only
 13:18 — first membrane pass on ninth hare pelt (bone awl edge, shoulder to hem, diagonal strokes; membrane lifted clean; matte even face, skin flexible; returned to east frame; second pass in a day or two)
 14:18 — walked upstream to check marten cubby at downed spruce; empty, bait frozen solid; fresh paired marten prints in snow just north of log — circled but did not take; cleared old bait, re-baited with bone fragment on bark strip; stream ice two fingers thick at still pool above bend; returned before light went
+15:18 — brought ninth-hare hindquarter in from cold box; simmering over coals for supper; cold box now empty; eighth and ninth pelts on frames drying; lamp lit
