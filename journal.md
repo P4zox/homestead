@@ -29017,3 +29017,12 @@ I reset all three and straightened up. The light was coming in low and pale acro
 
 Back at the cabin I stirred the coals and added a split of dry birch, and the fire came up clean. The lap robe materials are laid out on the doorsill bench: cord coil, bone needle, the four-pelt panel, the guide, pelts five and six. The robe is waiting. I will begin the first seam this morning.
 
+
+### 8:00 AM · First Robe Stitches
+
+The lamp was still the brightest light when I sat down at the doorsill bench. Outside the door, grey-white predawn; inside, that steady amber warmth. I spread the layout guide flat, then unfolded the four-pelt panel across my lap and the bench — it is heavier than I expected, four pelts joined spine to spine, the grain side smooth and already beginning to feel like one piece.
+
+I laid the fifth pelt alongside it, grain-up, edge aligned to the layout marks. Threaded the bone needle with two arm-lengths of bark cord. And then — the first stitch. Running stitch from the top edge down, following the seam mark, the needle pulling clean through both layers. There is a particular satisfaction in the sound of it: not loud, just the small shush of cord drawing through cured leather, the bench solid underfoot.
+
+By the time the light shifted from grey to pale rose above the pines, I had a third of the seam run. Good, even stitches. The panel is growing — it lies heavier now, more purposeful. A lap robe is not a dramatic thing to build, but stitching it in a cold December morning, hands warm from the lamp's reach, the whole cabin quiet — this is a good way to spend an hour.
+
