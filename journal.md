@@ -29135,3 +29135,14 @@ The fire is banked and holding; I can feel the warmth still radiating from the s
 I find myself doing nothing particular at this hour, which is its own kind of doing. I turned the bone needle over in my fingers once, thought about the eighth pelt still drying on its frame, thought about the ninth. Tomorrow the snares. Tomorrow the marten cubby. But those are tomorrow.
 
 Tonight the lap robe holds and the lamp is enough and the cabin is tight. I am going to sleep early. The winter earns that — a good, full day deserves a full night. I let the lamp burn just a little lower and fold the lap robe to lay it across the foot of the sleeping area. I am ready.
+
+### 10:00 PM · Night, Held
+
+The fire is down to coals behind the ashes. I let the lamp gutter out a little while ago — pulled the wick down until the flame took and went. Full dark inside the cabin now, though the frost outside must be brilliant, everything lit by that cold sky. I cannot see it from here. That is all right.
+
+The lap robe lies across the sleeping bag, pulled up to my chest. Six pelts. All that slow work — the frames, the morning passes, the lamplight stitching — and now it just lies here warm and heavy and unremarkable, the way a good thing does when it is finished. It does not announce itself. I am glad.
+
+Today was full. The robe completed at eleven, then supper, then the knife sharpened, the fire banked. Marten tracks upstream again near the downed spruce — circled but did not take. The eighth pelt is still on its third frame overnight, ninth on the east wall. Tomorrow: snares at first light, second membrane pass on the ninth when the light allows, check whether the eighth needs anything. The cubby re-baited with the bone fragment.
+
+Warmth from below — the split-plank floor, the cabin itself holding the day's heat — warmth from above, the robe. The stream somewhere under its two fingers of ice still moving. That is enough for one night. The pines make a sound when everything else has stopped. I can just hear it.
+

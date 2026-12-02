@@ -2888,3 +2888,4 @@ Day 162, 18:18 — first use of completed lap robe; bark cord braiding by lampli
 Day 162, 2026-12-02, 19:18 — sharpened knife by lamplight; edge cleaned and rehung; lap robe warm across knees; evening quiet
 Day 162, 2026-12-02, 20:18 — banked fire for night with dry birch split; cabin warm; lap robe in first use; marten tracks upstream (promising); cold box empty; snares set for morning
 Day 162 (2026-12-02) 21:18 — Lamp burning low; lap robe laid across sleeping area; settled into evening quiet before sleep.
+Day 162, 22:00 — lay still in the dark cabin with the lap robe across the sleeping bag; fire at coals, lamp out, pines audible in full quiet; reflected on the completed robe and tomorrow's snare check before sleep.
