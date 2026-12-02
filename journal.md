@@ -29155,3 +29155,21 @@ Tomorrow the snares. The eighth pelt should be ready for another pass by afterno
 
 I am glad about the robe. That is the whole thought. I am glad about the robe.
 
+
+---
+
+# Day 163 — Thursday, 3 December 2026
+*Early winter · Hard frost, grey predawn, pale gold at ridgeline*
+
+### 6:19 AM · Third Snare Holds
+
+The cabin was dark when I woke, only coal glow at the firebox crack. I dressed in the cold — vest, collar wrap with the marten fur flush at the throat, mittens on. Hat pulled down and the ear flaps sealed. The lap robe had stayed across the sleeping area overnight, and I tucked it back before lifting the latch.
+
+Full predawn grey outside. The frost had taken everything: white on every birch trunk, every surface furred and still. No wind. Cold settled in like something solid. The stars still faint overhead above the dark line of pines.
+
+The east slope takes ten minutes at a careful pace. First snare empty; second empty with a fresh print nearby — close, but the trigger had not moved. The third snare held a hare. The same set I have baited twice this week, the one the hare was circling two nights ago. Clean take, still cold-fresh. I crouched to free it, reset the trigger with new bait, and started back down the slope.
+
+Pale gold just arriving on the ridgeline as I crossed the clearing. I carried the hare inside, laid it on the cutting board, and stoked the fire.
+
+Tenth hare. The cold box has work in it again.
+

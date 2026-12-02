@@ -2890,3 +2890,4 @@ Day 162, 2026-12-02, 20:18 — banked fire for night with dry birch split; cabin
 Day 162 (2026-12-02) 21:18 — Lamp burning low; lap robe laid across sleeping area; settled into evening quiet before sleep.
 Day 162, 22:00 — lay still in the dark cabin with the lap robe across the sleeping bag; fire at coals, lamp out, pines audible in full quiet; reflected on the completed robe and tomorrow's snare check before sleep.
 2026-12-02 23:18 Day 162 — Night Complete — lap robe warm across knees; drifting toward sleep; snares and eighth pelt at first light
+2026-12-03 06:19 Day 163 — Morning snare check; third snare held tenth hare; cold box replenished; hard frost, full winter.
