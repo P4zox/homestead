@@ -29086,3 +29086,12 @@ Outside: deep still cold, no wind. The eighth and ninth pelts are on their frame
 
 For now: the simmer, the lamp, the fire banking high before full dark. This is what a winter afternoon is for.
 
+
+### 4:18 PM · Evening Broth
+
+The hindquarter had been simmering close to an hour when I lifted it into the birch serving bowl and settled onto the doorsill bench with the lamp beside me. The sky outside had already gone from pale blue to oyster-grey; the upper pine branches caught the last of the low light on their tips. I ate slowly — the broth was good, all the flavor the ninth hare still had.
+
+The lap robe is folded at my feet. Six pelts joined clean and even, all the seams holding flat. I will draw it over my legs tonight before the lamp goes out. The eighth and ninth pelts rest on their frames against the east wall, drying steady. The marten bait is fresh at the upstream log. The cold box is empty; that is alright. Tomorrow morning the snares again.
+
+A full enough evening. Fed, sheltered, warm by the coals.
+
