@@ -2877,3 +2877,4 @@ Day 162, 07:18 — morning snare check; all three east-slope snares empty, all r
 Day 162, 08:00 — began lap robe stitching; first seam (fifth pelt to four-pelt panel) one-third run by lamplight at doorsill bench.
 Day 162, 09:18 — lap robe first seam complete; five-pelt piece standing; seventh hare pelt off wall peg, second seam begun (three passes top-ward)
 Day 162 (2026-12-02) 10:18 — Lap robe second seam at midpoint; seventh pelt lying flat and even against five-pelt panel.
+2026-12-02 Day 162 11:00 — lap robe COMPLETE; second seam finished at mid-morning; six-pelt panel joined, grain-side seams tight; folded on doorsill bench

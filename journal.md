@@ -29036,3 +29036,16 @@ Took down the seventh hare pelt from its wall peg — grain-side smooth from thi
 ### 10:18 AM · Second Seam, Halfway
 
 The light shifted while I was stitching — the low winter sun crept a hand's-width across the floor and I did not notice until it had. That is what this work does to time. The bone needle runs clean through the pelt edge, the cord pulls taut, two fingers advance. Five more passes since nine o'clock brings me roughly to the midpoint of the second seam. The seventh pelt is lying flat and even against the five-pelt panel — no puckering at the overlap, which means the edge alignment from last hour held clean all the way. The robe is beginning to look like a robe. Folded out flat, the grain-side sheen runs unbroken from one end toward the other, and when I lay my hand across it the fur gives back warmth immediately. I will press on through the rest of this morning. If the seam stays honest, it may close before noon.
+
+### 11:00 AM · Six Pelts Joined
+
+The second seam closed at mid-morning. I had been stitching since the previous hour and the last third went faster — the bone needle finding its rhythm, the bark cord pulling snug without resistance. The seventh pelt is flush against the five-pelt panel now: no puckering at the overlap, no lift where the seams corner together. I knotted off and ran my thumb down the full length.
+
+Six pelts. Two rows of three. The lap robe the layout guide promised is a real thing.
+
+I held it up toward the door crack with both hands — both lifting it by the top edge — and it swayed a little with its own weight. The grain side sheened in the pale winter light. I spread it across the doorsill bench membrane-down, pressed the top edge flat, and folded it in thirds. It is heavy enough that the fold held itself.
+
+Eighth and ninth pelts are still on their frames, still drying. Those can rest. The thing I had been building toward since Day 156 is finished and folded on the bench, and the cabin is a little warmer for it.
+
+A cold morning to reach a soft end.
+
