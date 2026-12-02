@@ -29173,3 +29173,8 @@ Pale gold just arriving on the ridgeline as I crossed the clearing. I carried th
 
 Tenth hare. The cold box has work in it again.
 
+
+### 7:19 AM · Tenth on the Frame
+
+The fire had been banked low through the night and the cabin was warm enough that my fingers thawed quickly when I came in. The tenth hare was waiting on the cutting board, fresh-caught, and there was something satisfying about having work ready the moment I stepped through the door. I took the knife from its peg and started at the haunches — same cuts nine times over, but they never quite become automatic. The skin came free in one pull from hips to shoulders, membrane side clean, no tears worth noting. I portioned the meat into the bark cold box and set it back outside. Then I stretched the pelt grain-side-out onto a bark frame from the shelf and hung it on the east wall beside the eighth and ninth. Three frames now, all at different stages of drying. The cabin smells of raw hide and pine smoke. It is a good smell to work by. The marten cubby still needs checking this afternoon — fresh tracks circled it yesterday and the bone-fragment bait should have done its work by now.
+
