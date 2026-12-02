@@ -2884,3 +2884,4 @@ Day 162 (2026-12-02) 10:18 — Lap robe second seam at midpoint; seventh pelt ly
 Day 162, 15:18 — brought in last ninth-hare hindquarter to simmer for supper; cold box now empty; eighth and ninth pelts drying on frames; lap robe complete; marten active upstream
 2026-12-02 Day 162 16:18 — supper eaten; ninth-hare hindquarter finished; lap robe folded on bench; two pelts drying; marten bait fresh upstream
 2026-12-02 17:18 Day 162 — second pass on eighth hare pelt by lamplight; membrane lifted clean; tallow-rubbed grain side; rehung overnight
+Day 162, 18:18 — first use of completed lap robe; bark cord braiding by lamplight; eighth pelt rehung overnight on third frame

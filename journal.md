@@ -29106,3 +29106,9 @@ I rehung it on the frame, membrane-up, to breathe overnight. The lap robe is fol
 
 The lamp burns. Outside, nothing moves.
 
+
+### 6:18 PM · Lap Robe, First Night
+
+The eighth pelt is back on its frame, membrane-up, the tallow still tacky where I ran the smoother along the grain side. I did that by lamplight — good steady light tonight, wick drawing clean. When I finished I picked up the lap robe from the doorsill bench without really thinking, shook it open, and spread it across my knees. Six pelts, six seams, every stitch run by hand over days of small careful work. It is warm. I noticed that before anything else — not just the weight of it but the warmth that gathered quickly beneath it, the way the cold from the floor stopped pressing up through my legs.
+
+I sat with it and braided a few arm-lengths of two-ply bark cord. Simple work for the hands; the kind that lets the mind settle. The cold outside is real and deepening — I can feel it in the walls when I press a palm against the chinking — but inside right now it is not so bad at all. The lamp is steady. Tomorrow I will check the snares and do the first grain-side pass on the ninth pelt once the light is good. For now this is enough.
