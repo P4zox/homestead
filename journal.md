@@ -29049,3 +29049,10 @@ Eighth and ninth pelts are still on their frames, still drying. Those can rest. 
 
 A cold morning to reach a soft end.
 
+
+### 12:19 PM · Noon Backstrap
+
+The lap robe sits folded on the doorsill bench — six pelts joined, grain-side smooth, the work of several mornings done and resting. The cabin holds a different quality at noon than at dawn: the pale winter light comes in flat and low through the door gap, the fire banked down to coals but still ticking with heat. I pulled the ninth hare's backstrap from the cold box outside the door, sliced it thin against the birch cutting board, and simmered it in the smaller birch cup over the coals. Quick noon broth, clean and savory, done in a few minutes. I ate it sitting on the bench with the door cracked a hand's width, watching the pale sky above the pines. Cold out, still and grey-white, no wind at all.
+
+The eighth pelt is tight on its frame, the ninth still membrane-up and working toward readiness. Both need a few more days at least before grain-side work. The lap robe is done, the winter kit is complete — vest, collar wrap with marten, mittens with wristbands, fur hat with ear covers, insoles, the new robe. I am, by any measure, well-dressed for what this season can send. The thought sits with me over the last of the broth: what comes next. Not urgency, just the quiet question that follows a long project's end. The backstrap was good. I set the empty cup on the bench and banked the fire a touch higher for the afternoon.
+

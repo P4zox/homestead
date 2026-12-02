@@ -5,3 +5,4 @@
 09:18 — lap robe first seam complete (fifth pelt joined to four-pelt panel; five-pelt piece standing); seventh hare pelt taken down from south wall peg; second seam begun, three passes top-ward
 10:18 — lap robe second seam at midpoint; five more passes since 09:18; seventh pelt flat and even, no puckering at overlap
 11:00 — lap robe stitching: second seam complete; seventh pelt joined flush, no puckering at overlap; six-pelt lap robe COMPLETE; folded grain-side-up on doorsill bench
+12:19 — simmered ninth hare backstrap in birch cup over coals; noon broth eaten at doorsill; cold box now holds one ninth-hare hindquarter only
