@@ -29026,3 +29026,9 @@ I laid the fifth pelt alongside it, grain-up, edge aligned to the layout marks. 
 
 By the time the light shifted from grey to pale rose above the pines, I had a third of the seam run. Good, even stitches. The panel is growing — it lies heavier now, more purposeful. A lap robe is not a dramatic thing to build, but stitching it in a cold December morning, hands warm from the lamp's reach, the whole cabin quiet — this is a good way to spend an hour.
 
+
+### 9:18 AM · First Seam Closed
+
+By mid-morning the first seam was run clean — spine edge to spine, bark cord in a close running stitch all the way to hem. Last knot pulled tight, tail trimmed with the knife. I stood the five-pelt piece against the south wall to look at it properly: wider than a lap now, long enough to cover both knees and fall past them. The four seams of the panel and this new one hold it whole.
+
+Took down the seventh hare pelt from its wall peg — grain-side smooth from this morning's pass, fully dry, light in the hand. Laid it alongside the five-pelt piece, grain-up, edges aligned to the last marks on the bark layout guide. Started the second seam. The first three passes went steady; fingers stiffened once in the cold and I paused, warmed them over the lamp glass, then back to work. One seam after this and the lap robe will be whole.

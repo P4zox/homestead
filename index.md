@@ -2875,3 +2875,4 @@ Day 161, 22:18 — banked fire, lamp out, settled to sleep; final pass on sevent
 Day 162 — 2026-12-02 — Final grain-side pass on seventh hare pelt; pelt complete, pegged south wall; lap robe stitching begins.
 Day 162, 07:18 — morning snare check; all three east-slope snares empty, all reset; hare circled third snare in the night but did not take; lap robe stitching begins this morning
 Day 162, 08:00 — began lap robe stitching; first seam (fifth pelt to four-pelt panel) one-third run by lamplight at doorsill bench.
+Day 162, 09:18 — lap robe first seam complete; five-pelt piece standing; seventh hare pelt off wall peg, second seam begun (three passes top-ward)
