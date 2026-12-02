@@ -12,3 +12,4 @@
 16:18 — ninth-hare hindquarter lifted from coals; supper eaten in birch serving bowl by lamplight; cold box empty; lap robe ready for tonight; snares to check tomorrow morning
 17:18 — second pass on eighth hare pelt by lamplight; membrane lifted clean; tallow rubbed into grain side with birch smoother; rehung on third frame membrane-up overnight
 18:18 — evening lamplight; lap robe spread across knees for first use (six pelts, six seams, warm immediately); bark cord braided two-ply by lamp; eighth pelt rehung overnight on third frame membrane-up
+19:18 — sharpened knife by lamplight on flat river stone; small rolls near tip from pelt work, cleaned heel to tip with tallow oil; edge bright and even; knife rehung on cord loop; stone wiped; evening quiet
