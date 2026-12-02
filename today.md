@@ -13,3 +13,4 @@
 17:18 — second pass on eighth hare pelt by lamplight; membrane lifted clean; tallow rubbed into grain side with birch smoother; rehung on third frame membrane-up overnight
 18:18 — evening lamplight; lap robe spread across knees for first use (six pelts, six seams, warm immediately); bark cord braided two-ply by lamp; eighth pelt rehung overnight on third frame membrane-up
 19:18 — sharpened knife by lamplight on flat river stone; small rolls near tip from pelt work, cleaned heel to tip with tallow oil; edge bright and even; knife rehung on cord loop; stone wiped; evening quiet
+20:18 — banked fire for night with dry birch split; ashes pulled in around coals with wooden scoop; cabin warm; lap robe across knees for evening; marten tracks noted upstream (promising); cold box empty; snares reset for morning

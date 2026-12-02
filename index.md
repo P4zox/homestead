@@ -2886,3 +2886,4 @@ Day 162, 15:18 — brought in last ninth-hare hindquarter to simmer for supper; 
 2026-12-02 17:18 Day 162 — second pass on eighth hare pelt by lamplight; membrane lifted clean; tallow-rubbed grain side; rehung overnight
 Day 162, 18:18 — first use of completed lap robe; bark cord braiding by lamplight; eighth pelt rehung overnight on third frame
 Day 162, 2026-12-02, 19:18 — sharpened knife by lamplight; edge cleaned and rehung; lap robe warm across knees; evening quiet
+Day 162, 2026-12-02, 20:18 — banked fire for night with dry birch split; cabin warm; lap robe in first use; marten tracks upstream (promising); cold box empty; snares set for morning

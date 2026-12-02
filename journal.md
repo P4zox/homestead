@@ -29116,3 +29116,14 @@ I sat with it and braided a few arm-lengths of two-ply bark cord. Simple work fo
 ### 7:00 PM · Honing by Lamp
 
 The lamp holds steady tonight, and the lap robe is as good as I had hoped — weight without stiffness, warmth that settles right down. With nothing urgent before me and the fire banked low, I drew my knife and found the flat river stone I keep under the shelf. By lamplight the edge shows what daylight sometimes hides: a few small rolls near the tip from the pelt work, nothing serious. I worked the blade in long even strokes, tallow-oil from the tin, heel to tip, until the edge caught light clean all the way across. A small act — fifteen minutes, maybe — but a dull knife is a cold-morning problem I would rather not have. Knife rehung on its cord loop, stone wiped, and the quiet settled back in. Outside: deep cold, still air. Inside: lamp, robe, the smell of tallow and dried bark. Nothing more needed from this evening.
+
+### 8:18 PM · Banking the Fire
+
+The fire needed tending after a full day. I lifted one dry birch split from the stack by the door, set it across the coals — not to blaze, just to hold — then pulled the ashes in around it with the wooden scoop to bank the heat through the night. The cabin will stay warm until morning if I do this right; I have learned that now, after how many nights of waking cold and doing it too late.
+
+The lap robe is across my knees for the first real evening of wearing it. It is exactly what I hoped — heavier than the vest, the fur dense and even across all six seams, the grain sides smooth where they face out. The eighth pelt hangs on the third frame membrane-up; the ninth is on the east frame still drawing out. Two more pelts somewhere in the week ahead, if the snares hold.
+
+The marten tracks upstream stayed with me all evening. Fresh paired prints circling the cubby log, then veering north. It knows the bait is there. That patience, those neat prints in the snow — I found something almost companionable in them. I re-baited with bone fragment on a bark strip. Tomorrow morning I will check before the snares, while the light is first coming up and everything is still.
+
+Cold box empty. Snares reset, waiting. The fire is banked. The knife is sharp. The robe is warm. That is enough for tonight.
+
