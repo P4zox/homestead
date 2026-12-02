@@ -29146,3 +29146,12 @@ Today was full. The robe completed at eleven, then supper, then the knife sharpe
 
 Warmth from below — the split-plank floor, the cabin itself holding the day's heat — warmth from above, the robe. The stream somewhere under its two fingers of ice still moving. That is enough for one night. The pines make a sound when everything else has stopped. I can just hear it.
 
+
+### 11:18 PM · Night Complete
+
+The cabin holds its warmth. I have been awake behind closed eyes — not anxious, just present. The fire has settled to a steady coal glow I can feel without seeing. The lap robe is everything I hoped it would be: six pelts, yes, but it is the weight of it that surprised me, that soft pressing down across the legs that says *you are covered, you are done for the day*.
+
+Tomorrow the snares. The eighth pelt should be ready for another pass by afternoon. The ninth still needs time on the frame. The marten circled upstream but did not take — cautious, or the bait is not right yet. I will think on it.
+
+I am glad about the robe. That is the whole thought. I am glad about the robe.
+

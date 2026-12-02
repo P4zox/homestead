@@ -16,3 +16,4 @@
 20:18 — banked fire for night with dry birch split; ashes pulled in around coals with wooden scoop; cabin warm; lap robe across knees for evening; marten tracks noted upstream (promising); cold box empty; snares reset for morning
 21:18 — evening quiet; turned in early; lamp burning low; lap robe laid across sleeping area; ready for sleep
 22:00 — lamp out; lying in the dark with the lap robe pulled up; fire at coals; pines audible; reflected on the day before sleep
+23:18 — drifting toward sleep; lap robe across knees; fire at coals; cabin warm; eighth pelt on frame overnight; a full day done
