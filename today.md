@@ -10,3 +10,4 @@
 14:18 — walked upstream to check marten cubby at downed spruce; empty, bait frozen solid; fresh paired marten prints in snow just north of log — circled but did not take; cleared old bait, re-baited with bone fragment on bark strip; stream ice two fingers thick at still pool above bend; returned before light went
 15:18 — brought ninth-hare hindquarter in from cold box; simmering over coals for supper; cold box now empty; eighth and ninth pelts on frames drying; lamp lit
 16:18 — ninth-hare hindquarter lifted from coals; supper eaten in birch serving bowl by lamplight; cold box empty; lap robe ready for tonight; snares to check tomorrow morning
+17:18 — second pass on eighth hare pelt by lamplight; membrane lifted clean; tallow rubbed into grain side with birch smoother; rehung on third frame membrane-up overnight

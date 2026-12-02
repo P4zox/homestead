@@ -29095,3 +29095,14 @@ The lap robe is folded at my feet. Six pelts joined clean and even, all the seam
 
 A full enough evening. Fed, sheltered, warm by the coals.
 
+
+### 5:18 PM · Lamp and Leather
+
+The supper bowl is empty and the fire has settled to a low steady burn. Full dark comes fast now — another hour at most before the pines vanish and there is nothing outside but the sound of cold. I brought the eighth hare pelt off the third frame and held it to the lamp.
+
+It has been drying for two days. The first pass pulled the membrane even and the skin came soft and flexible. Tonight I wanted a second pass before the fibres set too far — slow diagonal strokes from shoulder downward, the bone awl edge flat, lifting the last surface film. The membrane gave cleanly. When I finished the front face I turned it and checked the edges where the skin folds thinnest; those are the places that go brittle first. They were still supple. I rubbed a fingertip of tallow into the crown and worked it spine-outward with the birch smoother. The grain took it without protest.
+
+I rehung it on the frame, membrane-up, to breathe overnight. The lap robe is folded on the bench beside me. I pulled it across my legs while I worked and felt the weight of it — the six pelts together are real warmth, something you can trust. The marten prints in the snow upstream are still fresh in my mind. It has been circling for two days. Tomorrow I will check the cubby again, early, before the cold deep-sets.
+
+The lamp burns. Outside, nothing moves.
+
