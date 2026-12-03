@@ -29303,3 +29303,14 @@ The eighth pelt should cure complete by morning. The ninth is waiting for its gr
 
 I will bank the fire in an hour and sleep.
 
+
+### 9:18 PM · Marten's Purpose
+
+It is late and the cabin is warm and quiet. I have been watching the marten pelt on its narrow frame against the east wall — membrane-side up, still drying, three or four days yet before I can begin work on it. But I have been thinking all evening about what it will become, and I think I know.
+
+The vest is good. It holds heat well, the fur outside, the inner bark layer against my shirt. But the chest is exposed — there is no fur on the inside at that layer, only bark and air. A chest panel from the marten, stitched flesh-side-out against the inner bark course, would seal that gap. The marten fur is thicker than hare, with a denser undercoat; it would sit flat against the sternum and ribs and hold the warmest part of me.
+
+I measured with my hand across the drying frame from where I sat — the marten's body portion will cut to roughly two hand-widths wide, three long. That will cover chest and upper belly. I will need the bone needle, the remaining bark cord, and patience with the stitching. But the work is weeks away; the pelt needs to dry, then membrane work, then grain-side conditioning. All of that before I can even cut the panel.
+
+For now, it is enough to have a direction. I know what I am building toward. The fire is low and right. The lamp is at its last good light. I will sleep soon.
+
