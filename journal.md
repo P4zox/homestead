@@ -29211,3 +29211,13 @@ Re-hung it grain-up on the east wall hook. It has a low sheen now, flexible at t
 
 Three pelts drying across the east wall. Outside the bark walls, the day is cold and still, pale winter light on the ridge. The marten cubby waits for this afternoon.
 
+
+
+### 12:19 PM · The Marten Taken
+
+Went out at noon — the marten cubby had been in my mind all morning while I worked the pelts. Cold quiet air, sky pale and high, the stream ice solid at the crossing. Two hundred paces to the downed spruce.
+
+The marten was in it. A good take, clean and quick. I stood a moment before I lifted it — dense coat, russet at the chest, the deep amber-brown I know well now from the collar and the wristband trim. This is the animal that left those paired tracks for days running past the bait. I reset the cubby with a fresh bone fragment from the cold box and carried the marten back along the ridge path.
+
+It is on the cutting board now, cooling in the sharp air. I will skin it this afternoon, properly — the face and feet want patience, different from a hare — but for now I let it rest. Three pelts still drying on the east wall, another afternoon of work already waiting. Good problems. The lap robe will be warm across my knees tonight whether or not I finish the marten before dark.
+
