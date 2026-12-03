@@ -29246,3 +29246,14 @@ The first stroke told me it was ready. Tallow absorbed overnight, the shoulder a
 
 I re-hung it grain-up on the east wall hook for the overnight cure. By tomorrow morning it should be finished — ready to cut a pattern against, or simply to have ready when I need it. That makes three pelts complete and cured in a row, with the ninth starting its grain-side work tomorrow and the tenth still in its membrane passes. The marten hangs still and stiff on its narrow frame, three days yet before it shows any give. The afternoon is running cold and short now — sky pale at the ridge, full dark coming well before supper. I banked the fire a little before sitting down with the pelt. The cabin is warm. The lap robe across the bench is a good sign of how prepared I am for the winter ahead.
 
+
+### 4:18 PM · Light Spent Well
+
+The day's last natural light was going out of the sky — that slow dimming where the pale gold at the ridgeline fades to grey and you have perhaps an hour before full dark swallows the clearing. I have learned to use it rather than wait for lamplight.
+
+The tenth pelt has been hanging membrane-up all day, stiffening slightly in the cold air. I took it down from the frame, laid it on the cutting board outside where the remaining light was still clean and direct. The skin had pulled taut since morning — the first pass already doing its work. The bone smoother found dry texture now, different from the soft give of a fresh pelt: this is the second stage, where things harden before they soften.
+
+Two full spine-outward passes, working crown to hem. The second curls of membrane came off in thin pale ribbons, lifting cleanly. When I finished, the face was matte and even — proper second-pass work, not quite there yet but unmistakably heading somewhere. I re-hung it membrane-up on the fifth frame and carried it inside before the cold dropped further on the exposed grain.
+
+One more pass tomorrow, then grain-side conditioning. The ninth is ready for its own conditioning pass tomorrow as well. The eighth hangs curing through the night. The marten needs days yet. I banked the fire, pulled the lap robe across my knees, and let the lamp burn steady.
+
