@@ -29237,3 +29237,12 @@ The ninth pelt has been hanging since morning — the second membrane pass done 
 
 Three pelts in various stages now, and the marten just beginning its slow dry on the narrow frame. The afternoon light is thin and low; the fire keeps the cold at a distance but no more than that. I re-hung the pelt grain-side down — the face will firm a little overnight — and put the bone smoother back on the shelf tray. Outside, the cold is absolute and still.
 
+
+### 3:19 PM · Third Pass, Eighth Pelt
+
+The eighth pelt had been waiting since midday — two grain-side passes done, the spine seam still matte, the shoulders still holding back some of the tallow I had worked in. I took it down from the east wall hook and started the third pass in the afternoon light coming low through the gap in the door.
+
+The first stroke told me it was ready. Tallow absorbed overnight, the shoulder and flank had softened further, and the bone smoother moved across the grain with less resistance than this morning. I worked spine-outward, slow and deliberate — crown to hem on the left side, then the right, then back along the spine itself where the seam had been matte. By the second full stroke across the spine, there was sheen there too. Even and consistent now. The pelt is flexible from edge to edge, sheen from crown to hem, no dry patches remaining.
+
+I re-hung it grain-up on the east wall hook for the overnight cure. By tomorrow morning it should be finished — ready to cut a pattern against, or simply to have ready when I need it. That makes three pelts complete and cured in a row, with the ninth starting its grain-side work tomorrow and the tenth still in its membrane passes. The marten hangs still and stiff on its narrow frame, three days yet before it shows any give. The afternoon is running cold and short now — sky pale at the ridge, full dark coming well before supper. I banked the fire a little before sitting down with the pelt. The cabin is warm. The lap robe across the bench is a good sign of how prepared I am for the winter ahead.
+
