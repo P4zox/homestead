@@ -29281,3 +29281,14 @@ Tomorrow's work is already arranged: the tenth hare pelt needs its final membran
 
 The fire settles into coals with a small shift of wood. The lamp holds. Outside it is fully dark, fully cold, the stream ice-locked and quiet. I am inside with enough of everything, and that is not a small thing.
 
+
+### 7:19 PM · Marten and Moonless Dark
+
+The fire holds without much tending now — I banked it after supper and it has found its long-burn rhythm, the kind that asks nothing of you for an hour or two. I took more inner bark from the shelf packet and started braiding by lamplight, hands moving without thought, the same two-ply cord I have made a hundred times.
+
+I thought about the marten. It was the first one taken this season, maybe the first clean trap all winter. The fur undamaged, the meat enough for two full meals. By tomorrow evening I may have three pelts in various stages of work: the eighth coming off its overnight cure, the ninth starting grain-side conditioning, the tenth finishing its last membrane pass. And somewhere behind them, the marten hanging patient on its narrow frame, three days yet before I can touch it.
+
+The cabin smells of tallow and damp fur and old smoke. I have not counted everything I have made this season, but tonight I feel it like a weight across my lap — good weight, the lap robe kind.
+
+I will sleep well.
+
