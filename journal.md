@@ -29322,3 +29322,13 @@ The cabin is quiet now — the kind of quiet that only comes after a full day. T
 Outside, nothing moves. The frost is absolute. The stream makes no sound — iced over and silent since early winter. I lie back and feel the warmth the cabin has held all day: the floor planks, the chinking, the firewood packed under the eave. All that work, and it holds.
 
 The marten pelt will be a chest panel. Tomorrow the eighth hare completes its cure. The ninth and tenth wait for conditioning. There's work enough for weeks, and time enough for all of it. I let the coals settle toward ash and sleep.
+### 11:19 PM · Coals Still Orange
+
+I don't know what woke me — maybe just the cold settling in through the floor, or the fire dying down to its last warmth. I lay still for a moment, listening. No wind. No sound from outside. Just the faint tick of the bark walls contracting in the cold.
+
+I propped up on one elbow and looked at the grate. The coals were still there — a dull amber glow, no flame, but enough. I didn't need to add wood; there was warmth enough in this cabin to carry me through to morning. I pulled the lap robe up over my shoulder and lay back down.
+
+This is what a finished day feels like. The marten pelt drying on its frame. The ninth and tenth hare pelts staged and waiting. Tomorrow's work already set in my mind: membrane pass on the tenth, grain-side conditioning on the ninth, the eighth ready to come down from its cure. And the marten — still drying, still three or four days before I can begin, but already I can see the chest panel it will become, pressed flat against the inside of the vest.
+
+The coals will be ash by morning. The cold will be the same. I'll wake and begin again.
+

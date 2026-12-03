@@ -16,3 +16,4 @@
 20:00 — banked two fresh birch lengths on the fire; rested with lap robe; reflected on the marten pelt drying on its frame and what to make from it; planning tomorrow's work in lamplight
 21:18 — settled on what to make from the new marten pelt: a chest panel for the vest interior, stitched flesh-side-out against the inner bark course; body portion roughly two hand-widths wide, three long; pelt still drying (three to four days before membrane work); lamp at last good light; fire held; ready for sleep
 22:19 — blew out lamp; coals settling toward ash; cabin dark and warm; sleep
+23:19 — woke briefly in the dark; coals still orange at grate; lap robe drawn up over shoulder; quiet outside; back to sleep
