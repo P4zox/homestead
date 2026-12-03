@@ -11,3 +11,4 @@
 15:19 — third and final grain-side conditioning pass, eighth hare pelt; spine-outward, full sheen crown to hem, spine seam now sheen; re-hung grain-up for overnight cure; cure complete Day 164
 16:18 — second membrane pass, tenth hare pelt; two full passes spine-outward, crown to hem; second curls lifted in thin pale ribbons; matte even face; skin flexible; re-hung membrane-up on fifth frame; one final membrane pass needed Day 164
 17:00 — cooked and ate marten haunches and liver by lamplight; full dark past the treeline; lap robe across knees; fire banked; first marten supper; ninth and tenth hare pelts and eighth grain-side cure all staged for tomorrow
+18:18 — evening lamplight; took bone needle from shelf tray and checked shaft, eye, and point; sound and clean after all the lap robe stitching; buffed shaft with tallow-oiled finger; returned to shelf tray beside awl and templates; drew lap robe over knees; fire settled to coals; quiet rest

@@ -29270,3 +29270,14 @@ The sixth and seventh and eighth pelts are on the east wall curing. The marten p
 
 I sat a while after eating, just sat, the fire banked low, the lamp steady. Outside the stream is fully iced. The pines hold their dark shapes against the grey. It is very quiet and very cold, and I am inside with warmth and work and food, and I think that is enough.
 
+
+### 6:18 PM · Needle and Quiet
+
+The marten supper is still warm in me — liver and both haunches, more rich than hare, with a different weight to it. I ate slowly by lamplight with the robe across my knees, and when I finished I sat a while longer without moving, which felt right.
+
+Now at lamplight I have taken the bone needle out and gone over it carefully — shaft, eye, point. It has been through every seam of the lap robe and both mitten wristbands; I expected some wear. But it is sound still, the eye clean, the point holding its draw. I buffed the shaft once with a tallow-oiled finger and set it back on the shelf tray. The awl is there beside it, and the bark wristband template, and the collar template I will not need again for a while.
+
+Tomorrow's work is already arranged: the tenth hare pelt needs its final membrane pass, the ninth needs grain-side conditioning begun, and the eighth should cure complete by morning. It is all in order. For now I let it be.
+
+The fire settles into coals with a small shift of wood. The lamp holds. Outside it is fully dark, fully cold, the stream ice-locked and quiet. I am inside with enough of everything, and that is not a small thing.
+

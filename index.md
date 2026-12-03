@@ -2902,3 +2902,4 @@ Day 163, 12:19 — marten taken from upstream cubby (clean trap); cubby re-baite
 Day 163 15:19 — Third grain-side pass complete on eighth hare pelt; full sheen crown to hem; overnight cure; ninth ready for grain-side conditioning tomorrow; tenth needs two more membrane passes.
 2026-12-03 16:18 Day 163 — second membrane pass on tenth hare pelt; last natural light used; pelt re-hung membrane-up for overnight; fire banked, lamp burning, lap robe across knees
 2026-12-03 Day 163 17:00 — First Marten Supper: cooked and ate marten haunches and liver by lamplight as full dark fell; first marten supper since the catch; sat with lap robe and banked fire after eating.
+Day 163, 18:18 — quiet evening; bone needle checked and tallow-oiled after all the lap robe stitching; shelf tray in order; all pelt work staged for Day 164; lamp holds, lap robe across knees
