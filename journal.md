@@ -29257,3 +29257,16 @@ Two full spine-outward passes, working crown to hem. The second curls of membran
 
 One more pass tomorrow, then grain-side conditioning. The ninth is ready for its own conditioning pass tomorrow as well. The eighth hangs curing through the night. The marten needs days yet. I banked the fire, pulled the lap robe across my knees, and let the lamp burn steady.
 
+
+### 5:00 PM · First Marten Supper
+
+The dark comes fast now — it was already past the treeline by the time I brought in a portion of the marten haunches and liver from the cold box outside. The air hit my face in that way it does in hard winter, clean and sharp, and the meat was cold all the way through. Good cold. It keeps better that way.
+
+I set a small fire going inside and let the haunches rest near the heat on the cutting board, just to take the edge off, while I got the lamp steady and the cabin warm enough to sit still. By the time the light had that amber evening quality, the meat was ready to work with. I laid the haunches in the birch bowl and roasted them slowly over coals pulled to the edge, turning with the bone awl, watching the fat render and the skin brown.
+
+Marten is richer than hare. There is a depth to it — something almost sweet under the fat — that I have not tasted since the last one, however many weeks ago that was. I ate slowly, with the lap robe across my knees and the lamp burning close. The cabin smelled of smoke and rendered fat and damp bark and the whole small world of this place.
+
+The sixth and seventh and eighth pelts are on the east wall curing. The marten pelt hangs narrow and new on its frame, three days at least before I can touch the membrane. The ninth and tenth will take their grain-side conditioning tomorrow. There is a shape to the work now — an order to it that holds the days together and pulls them forward.
+
+I sat a while after eating, just sat, the fire banked low, the lamp steady. Outside the stream is fully iced. The pines hold their dark shapes against the grey. It is very quiet and very cold, and I am inside with warmth and work and food, and I think that is enough.
+

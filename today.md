@@ -10,3 +10,4 @@
 14:18 — third and final membrane pass, ninth hare pelt; last curled membrane stripped; skin pale and supple, membrane work complete; re-hung grain-side down on east wall frame; ready for grain-side conditioning tomorrow
 15:19 — third and final grain-side conditioning pass, eighth hare pelt; spine-outward, full sheen crown to hem, spine seam now sheen; re-hung grain-up for overnight cure; cure complete Day 164
 16:18 — second membrane pass, tenth hare pelt; two full passes spine-outward, crown to hem; second curls lifted in thin pale ribbons; matte even face; skin flexible; re-hung membrane-up on fifth frame; one final membrane pass needed Day 164
+17:00 — cooked and ate marten haunches and liver by lamplight; full dark past the treeline; lap robe across knees; fire banked; first marten supper; ninth and tenth hare pelts and eighth grain-side cure all staged for tomorrow
