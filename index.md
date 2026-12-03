@@ -2906,3 +2906,4 @@ Day 163, 18:18 — quiet evening; bone needle checked and tallow-oiled after all
 Day 163 19:19 — Marten and Moonless Dark: braided cord by lamplight; reflected on the marten and three pelts in progress; fire holding; cabin warm.
 2026-12-03 Day 163 20:00 — evening rest by the fire; reflected on marten pelt drying and tomorrow's pelt work; warm and settled
 2026-12-03 Day 163 21:18 — evening: decided the new marten pelt will become a chest panel for the vest interior (flesh-side-out against inner bark course, body portion two hand-widths × three long); pelt still drying; fire held; ready for sleep
+2026-12-03 22:19 (Day 163) — Lamp out; coals settling toward ash; cabin dark and warm; sleep

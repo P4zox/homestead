@@ -29314,3 +29314,11 @@ I measured with my hand across the drying frame from where I sat — the marten'
 
 For now, it is enough to have a direction. I know what I am building toward. The fire is low and right. The lamp is at its last good light. I will sleep soon.
 
+
+### 10:19 PM · Lamp Out
+
+The cabin is quiet now — the kind of quiet that only comes after a full day. The marten supper long settled, the braided cord coiled on the shelf, the pelts all staged for tomorrow's work. I've blown out the lamp. For a moment the darkness is complete, and then the coal-glow through the stove grating returns and the whole cabin is outlined in dim amber: the south wall pegs, the shelf tray, the lap robe folded across my knees.
+
+Outside, nothing moves. The frost is absolute. The stream makes no sound — iced over and silent since early winter. I lie back and feel the warmth the cabin has held all day: the floor planks, the chinking, the firewood packed under the eave. All that work, and it holds.
+
+The marten pelt will be a chest panel. Tomorrow the eighth hare completes its cure. The ninth and tenth wait for conditioning. There's work enough for weeks, and time enough for all of it. I let the coals settle toward ash and sleep.
