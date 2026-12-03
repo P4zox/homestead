@@ -29200,3 +29200,14 @@ The first pass with the bone smoother is always a little rough — the membrane 
 
 Eighth pelt rests on its frame, grain-side progressing toward final conditioning. Ninth needs one more membrane pass before I can flip it. Tenth is now started. All three moving at their own pace on the east wall hooks. I rehung the tenth, membrane-side up, then banked the fire a little and set the lamp steady before stepping back inside.
 
+
+### 11:19 AM · Second Tallow Pass
+
+The eighth pelt has been on the frame since morning, the first conditioning pass having opened the grain. I could feel the stiffness come out in that early hour — the birch smoother moving spine-outward in long strokes, tallow working into the hide one pass at a time.
+
+Now, with the cabin still holding its morning warmth, I took the pelt down and worked a second full conditioning round. A small knob of tallow rubbed into the grain-side at the crown; long strokes outward from the spine, crown to hem, two full passes. The shoulder — which had been the tightest area this morning — gave cleanly under the pressure. The flanks and legs tracked well: smooth pull, no catch. One slow final run down the spine line to finish.
+
+Re-hung it grain-up on the east wall hook. It has a low sheen now, flexible at the edges, still matte along the spine seam where the hide is thickest. One more pass tomorrow should bring it even throughout; then it can rest into the cure before final grading.
+
+Three pelts drying across the east wall. Outside the bark walls, the day is cold and still, pale winter light on the ridge. The marten cubby waits for this afternoon.
+

@@ -4,3 +4,4 @@
 08:19 — grain-side conditioning, eighth hare pelt; first full smoother pass, spine-outward, two passes crown to hem; grain has even give; frame returned to east wall hook
 09:18 — second membrane pass, ninth hare pelt; pale curls lifted off with bone smoother; skin pale and supple; matte even face; frame back on east wall; one more pass before grain-side conditioning
 10:18 — first membrane pass, tenth hare pelt; two full smoother passes, spine-outward; matte even face; skin flexes; rehung membrane-up on fifth bark frame
+11:19 — second grain-side conditioning pass, eighth hare pelt; two full passes spine-outward, crown to hem; tallow into shoulder and flank; low sheen, flexible at edges, spine seam still matte; re-hung grain-up on east wall hook; one more pass tomorrow before cure
