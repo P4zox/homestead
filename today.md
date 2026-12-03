@@ -1,2 +1,3 @@
 # today.md — today's actions, in detail (cleared each new morning)
 06:18 — morning snare check; all three east-slope snares empty; first snare loop lifted slightly by frost heave, reset on firmer ground; all three reset; returned to cabin; eighth hare pelt overnight cure complete — taken down from frame, full sheen and supple, on shelf ready for use
+07:18 — final membrane pass on tenth hare pelt; shoulder first (circles, then pull-strokes toward haunch), last gray curls lifted; outer edges and rump checked; pale and supple crown to hem; re-hung grain-side down on frame; final membrane pass complete — ready for grain-side conditioning Day 165

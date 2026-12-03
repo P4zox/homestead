@@ -29346,3 +29346,12 @@ Coming back I passed under the eave and took the eighth hare pelt down from its 
 
 The ninth pelt waits for grain-side conditioning. The tenth still has one membrane pass before it joins the queue. The marten hangs silent on its narrow frame — two or three days still before it's ready. The morning is early and the work is clear.
 
+
+### 7:18 AM · Last Gray Curls
+
+The hands were still cold from the snare walk when I came back in, so I stood by the fire a few minutes before touching any pelts. The lamp was low but burning; I turned the wick up a notch and pulled the tenth hare pelt off its frame. Yesterday's second pass had left it matte and mostly yielding, but I could feel a faint catch at the shoulder — that thicker patch where the hide always dries tightest. I settled on the floor planks with the pelt across my knees, took the bone awl, and worked the shoulder first: small circles, then long pull-strokes toward the haunch. A few gray curls came up — the last of the membrane letting go — and then nothing. I moved outward to the rump, the belly, the inner edges at hem and throat, checking by feel as much as by eye in the morning light. The hide came up pale and even, supple under the awl without any drag.
+
+Final membrane pass: done. I re-hung the tenth pelt grain-side down on the frame, same as before. It will want a day before the first grain-side conditioning, but the membrane work is finished. The ninth is fully through too, hanging and waiting; I may start its conditioning pass by midday when the cabin warms.
+
+The frost outside sat hard and unmoving when I checked the door — still air, the ridge pale gold, the pines sharp against the high thin sky. A quiet morning so far. The snares gave nothing, but that is the rhythm now: days of empty wire and then, suddenly, something in the loop. I reset them carefully. They are in the right places.
+
