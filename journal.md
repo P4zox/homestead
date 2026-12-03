@@ -29221,3 +29221,12 @@ The marten was in it. A good take, clean and quick. I stood a moment before I li
 
 It is on the cutting board now, cooling in the sharp air. I will skin it this afternoon, properly — the face and feet want patience, different from a hare — but for now I let it rest. Three pelts still drying on the east wall, another afternoon of work already waiting. Good problems. The lap robe will be warm across my knees tonight whether or not I finish the marten before dark.
 
+
+### 1:00 PM · Marten Skinned
+
+The marten had been cooling on the doorsill board outside since noon — an hour in the still December air was enough to let the hide firm up without stiffening. I brought the cutting board inside and worked by the lamp at the doorsill bench. It was a good animal: thick winter coat, guard hairs long and dark, belly pale. I ran the first slit from the back legs down in one clean pass, then peeled the pelt back slowly from the carcass, keeping the blade flat and angled outward. Marten skin is thin at the flanks; the membrane tears if you force it. I went slowly at the face and around each foot, working the pelt loose with my thumb where the knife could not fit. The whole skin came free in about twenty minutes, the belly seam clean and uncut.
+
+The carcass went to the cold box in portions — liver, haunches, two side pieces; enough for a few days of good eating. I cut a narrow bark frame from the shelf scraps — longer and narrower than a hare frame to hold the marten shape properly — lashed the pelt membrane-up with bark cord at the foot pegs, and hung it on the east wall beside the hare frames. The membrane side is pale and clean. Three or four days to dry fully before I can begin working it. A marten pelt conditioned right is finer than hare — denser fur, warmer on the face. I want to take care with this one.
+
+The cabin is quiet and smells of tallow and green wood. Outside, the sky has held pale and grey all day, the kind of winter overcast that stays without changing. I will check the hare frames before lamplight and take the third membrane pass on the ninth pelt while the light lasts.
+
