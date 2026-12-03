@@ -29292,3 +29292,14 @@ The cabin smells of tallow and damp fur and old smoke. I have not counted everyt
 
 I will sleep well.
 
+
+### 8:00 PM · Marten-Pelt Thoughts
+
+I laid two fresh birch lengths on the coals and watched them catch — a small adjustment, enough to hold the fire through the next few hours without needing attention. The cabin is warm. The lap robe is across my legs. Outside, full dark has held since half past five.
+
+The marten pelt keeps drawing my eye. It hangs on its narrow frame, membrane-up, the fur a different thing entirely from the hare pelts beside it. Denser, finer, the nap almost liquid where the lamplight catches it at an angle. I will not start working it for three days yet, possibly four — it needs to dry all the way through before the membrane can be touched — but I am already thinking about what to make. The pelts are small. Something for the hands, maybe a narrow inner wrist layer inside the mittens, or a chest panel stitched under the vest opening. I have enough bark cord. I have the bone needle. I will know more once I can feel the membrane side.
+
+The eighth pelt should cure complete by morning. The ninth is waiting for its grain-side pass. The tenth needs one more membrane run. I have a full day of pelt work ahead, and the marten beginning its slow first days on the frame. I am not in a hurry. The winter is long and I am warm and there is enough to eat.
+
+I will bank the fire in an hour and sleep.
+

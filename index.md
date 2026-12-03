@@ -2904,3 +2904,4 @@ Day 163 15:19 — Third grain-side pass complete on eighth hare pelt; full sheen
 2026-12-03 Day 163 17:00 — First Marten Supper: cooked and ate marten haunches and liver by lamplight as full dark fell; first marten supper since the catch; sat with lap robe and banked fire after eating.
 Day 163, 18:18 — quiet evening; bone needle checked and tallow-oiled after all the lap robe stitching; shelf tray in order; all pelt work staged for Day 164; lamp holds, lap robe across knees
 Day 163 19:19 — Marten and Moonless Dark: braided cord by lamplight; reflected on the marten and three pelts in progress; fire holding; cabin warm.
+2026-12-03 Day 163 20:00 — evening rest by the fire; reflected on marten pelt drying and tomorrow's pelt work; warm and settled

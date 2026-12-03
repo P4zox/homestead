@@ -13,3 +13,4 @@
 17:00 — cooked and ate marten haunches and liver by lamplight; full dark past the treeline; lap robe across knees; fire banked; first marten supper; ninth and tenth hare pelts and eighth grain-side cure all staged for tomorrow
 18:18 — evening lamplight; took bone needle from shelf tray and checked shaft, eye, and point; sound and clean after all the lap robe stitching; buffed shaft with tallow-oiled finger; returned to shelf tray beside awl and templates; drew lap robe over knees; fire settled to coals; quiet rest
 19:19 — braided cord by lamplight; reflected on the marten and the full day; fire holding steady; lap robe across knees; cabin warm and quiet
+20:00 — banked two fresh birch lengths on the fire; rested with lap robe; reflected on the marten pelt drying on its frame and what to make from it; planning tomorrow's work in lamplight
