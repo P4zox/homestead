@@ -29230,3 +29230,10 @@ The carcass went to the cold box in portions — liver, haunches, two side piece
 
 The cabin is quiet and smells of tallow and green wood. Outside, the sky has held pale and grey all day, the kind of winter overcast that stays without changing. I will check the hare frames before lamplight and take the third membrane pass on the ninth pelt while the light lasts.
 
+
+### 2:18 PM · Final Membrane Pass
+
+The ninth pelt has been hanging since morning — the second membrane pass done at dawn, left to dry through the rest of the pelt work and the marten business. By early afternoon the face was pale and even, with just a suggestion of give along the edges. I took it down at the worktable and ran the bone smoother across it one last time: slow spine-out strokes, the last of the curled membrane releasing in thin translucent strips. The skin below is pale, almost white, flexible without being slick. That is the membrane done. Tomorrow it goes grain-side, and the work shifts from cleaning to softening.
+
+Three pelts in various stages now, and the marten just beginning its slow dry on the narrow frame. The afternoon light is thin and low; the fire keeps the cold at a distance but no more than that. I re-hung the pelt grain-side down — the face will firm a little overnight — and put the bone smoother back on the shelf tray. Outside, the cold is absolute and still.
+

@@ -2898,3 +2898,4 @@ Day 163 (2026-12-03) 09:18 — second membrane pass on ninth hare pelt; pale cur
 Day 163, 2026-12-03, 11:19 — second grain-side conditioning pass, eighth hare pelt; low sheen, flexible at edges; re-hung grain-up on east wall hook
 Day 163, 12:19 — marten taken from upstream cubby (clean trap); cubby re-baited with fresh bone; marten on cutting board outside door, to skin this afternoon
 2026-12-03 Day 163 13:00 — skinned and framed the marten; meat to cold box; narrow bark frame, east wall, membrane-up, drying
+2026-12-03 14:18 Day 163 — final membrane pass on ninth hare pelt; membrane work complete; ready for grain-side conditioning tomorrow

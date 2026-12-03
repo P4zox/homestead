@@ -7,3 +7,4 @@
 11:19 — second grain-side conditioning pass, eighth hare pelt; two full passes spine-outward, crown to hem; tallow into shoulder and flank; low sheen, flexible at edges, spine seam still matte; re-hung grain-up on east wall hook; one more pass tomorrow before cure
 12:19 — checked marten cubby upstream at downed spruce; marten taken (clean trap, fresh); reset cubby with bone fragment from cold box; marten carried back to cabin; on cutting board outside door cooling; will skin this afternoon
 13:00 — skinned and framed the marten; meat portioned to cold box (liver, haunches, side portions); pelt on narrow bark frame, east wall, membrane-up; three to four days to dry before membrane work begins
+14:18 — third and final membrane pass, ninth hare pelt; last curled membrane stripped; skin pale and supple, membrane work complete; re-hung grain-side down on east wall frame; ready for grain-side conditioning tomorrow
