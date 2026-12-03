@@ -29191,3 +29191,12 @@ The tenth pelt is still too fresh to touch. I stretched it out this morning and 
 
 The marten cubby is still out there to check this afternoon. Fresh paired tracks Day 162, bait re-set. Something is circling and thinking about it. So am I.
 
+
+### 10:18 AM · Tenth Pelt, First Pass
+
+The tenth hare pelt has been on its frame since morning, the grain-side still carrying a faint residual warmth when I framed it. By now the edges have stiffened and the membrane is set enough to work. I lifted it down from the east wall hook and carried it to the bench, laid it over the cutting board with the membrane facing up.
+
+The first pass with the bone smoother is always a little rough — the membrane curls tight where it has dried fastest and there are patches of connective tissue to ease off with the edge of the tool. I worked it spine-outward, the same rhythm as the others: short drag strokes, letting the bone do the lifting rather than forcing it. My fingers stiffened quickly in the cold and I stopped once to warm them over the lamp glass before continuing. After two full passes crown to hem, the surface had an even matte tone, the skin flexing without cracking. Not supple yet — that takes another pass or two — but the worst resistance has gone out of it.
+
+Eighth pelt rests on its frame, grain-side progressing toward final conditioning. Ninth needs one more membrane pass before I can flip it. Tenth is now started. All three moving at their own pace on the east wall hooks. I rehung the tenth, membrane-side up, then banked the fire a little and set the lamp steady before stepping back inside.
+
