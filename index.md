@@ -2893,3 +2893,4 @@ Day 162, 22:00 — lay still in the dark cabin with the lap robe across the slee
 2026-12-03 06:19 Day 163 — Morning snare check; third snare held tenth hare; cold box replenished; hard frost, full winter.
 Day 163, 07:19 — skinned tenth hare; pelt on east-wall frame; meat cold-stored; marten cubby check this afternoon
 Day 163, 08:19 — eighth hare pelt, first full grain-side conditioning pass; spine-outward long strokes, even give throughout
+Day 163 (2026-12-03) 09:18 — second membrane pass on ninth hare pelt; pale curls lifted; skin pale and supple on frame; tenth pelt drying; marten cubby check ahead

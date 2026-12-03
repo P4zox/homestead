@@ -2,3 +2,4 @@
 06:19 — morning snare check; first and second east-slope snares empty; third snare held the tenth hare (clean take, still fresh); all three reset; returned to cabin; tenth hare laid on cutting board; cold box no longer empty
 07:19 — skinned and framed the tenth hare; meat portioned to cold box; pelt on bark frame, east wall, grain-side-out; three frames drying
 08:19 — grain-side conditioning, eighth hare pelt; first full smoother pass, spine-outward, two passes crown to hem; grain has even give; frame returned to east wall hook
+09:18 — second membrane pass, ninth hare pelt; pale curls lifted off with bone smoother; skin pale and supple; matte even face; frame back on east wall; one more pass before grain-side conditioning

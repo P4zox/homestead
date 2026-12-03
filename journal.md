@@ -29182,3 +29182,12 @@ The fire had been banked low through the night and the cabin was warm enough tha
 ### 8:19 AM · Smoother at Eight
 
 The fire has been going since before light and the cabin is warm enough that I worked with one mitten off. Set the eighth pelt across my knees — it has been grain-up on the frame since yesterday, and the single tallow pass has started to soak in; the grain has that slightly stiffened feel that means it wants more. Took the birch smoother and went slow, spine outward, the same strokes I know now by feel. The leather moves under pressure, pinking slightly, warming with the friction. Covered it twice — crown to hem, heel to shoulder — until the whole face had an even give. Put the frame back on its hook and sat a while with the lap robe across my legs, watching the fire settle. Three frames drying on the east wall. The tenth still tight and pale from this morning, the ninth still matte with membrane work, the eighth now closer to done. One by one.
+
+### 9:18 AM · Second Pass, Ninth Pelt
+
+The ninth hare pelt was ready for its second membrane pass. I pulled the frame down in the morning quiet—the cabin still holding yesterday's fire warmth, frost outside white and absolute—and took it to the light near the door. The first pass had done its work: the surface had dried to an even matte, the skin below flexible and not stiff. I worked through it now with the bone smoother, long spine-outward strokes that lifted thin pale curls of dried membrane. The pelt is becoming what it needs to be—pale, supple, giving a little under thumb pressure, holding its stretch on the frame. One more pass and it will be ready to turn grain-side.
+
+The tenth pelt is still too fresh to touch. I stretched it out this morning and left it to firm up through the day. The cold will do the work.
+
+The marten cubby is still out there to check this afternoon. Fresh paired tracks Day 162, bait re-set. Something is circling and thinking about it. So am I.
+
