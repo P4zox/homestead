@@ -29332,3 +29332,17 @@ This is what a finished day feels like. The marten pelt drying on its frame. The
 
 The coals will be ash by morning. The cold will be the same. I'll wake and begin again.
 
+
+---
+
+# Day 164 — Friday, 4 December 2026
+*early winter · hard frost, grey first light*
+
+### 6:18 AM · Bare Traps, Full Cure
+
+Woke to coals still orange under their ash, pulled on the full kit before the fire even thought about rising. The cold outside the door had bite — a hard frost again, the kind that makes the trees crack once or twice in the dark before dawn. I went up the east slope with the grey first light guiding me. All three snares were empty. The first loop had been lifted slightly by a frost heave in the earth; I knelt and reset it on firmer ground, re-tightened the trigger peg. The other two held their set. All three reset, same positions.
+
+Coming back I passed under the eave and took the eighth hare pelt down from its hook — the cure had run its full course overnight. Smooth grain, full sheen crown to hem, flexible right to the edge seam. The same feel as the lap robe panels now. I set it on the shelf beside the templates; it's ready whenever there's a use for it.
+
+The ninth pelt waits for grain-side conditioning. The tenth still has one membrane pass before it joins the queue. The marten hangs silent on its narrow frame — two or three days still before it's ready. The morning is early and the work is clear.
+

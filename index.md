@@ -2908,3 +2908,4 @@ Day 163 19:19 — Marten and Moonless Dark: braided cord by lamplight; reflected
 2026-12-03 Day 163 21:18 — evening: decided the new marten pelt will become a chest panel for the vest interior (flesh-side-out against inner bark course, body portion two hand-widths × three long); pelt still drying; fire held; ready for sleep
 2026-12-03 22:19 (Day 163) — Lamp out; coals settling toward ash; cabin dark and warm; sleep
 2026-12-03 23:19 — Day 163, 11:19 PM: woke briefly in the dark; coals still orange at grate; lap robe drawn up over shoulder; back to sleep
+Day 164 (2026-12-04 06:18): snare check — all three empty, all reset; eighth hare pelt cure complete, taken down, on shelf; ninth ready for grain-side conditioning; tenth needs final membrane pass; marten still drying
