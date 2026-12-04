@@ -29502,3 +29502,19 @@ It is good to have something to begin.
 
 I let the dark settle back over me. The fire breathes once and steadies. I do not need to hold anything else tonight.
 
+
+---
+
+# Day 165 — Saturday, 5 December 2026
+*early winter · hard frost; grey predawn at first light; still air, cold biting*
+
+### 6:18 AM · First Light Rounds
+
+Grey before colour. I pulled the collar wrap tight and pushed the fur hat low over my ears before stepping out — the air at first light on the east slope is different from inside, the cold settled and total. The cabin was still behind me, smoke not yet rising from the gap.
+
+All three east-slope snares first. The first was intact: trigger-stick upright, nothing. The third the same — reset tight, hare runs visible in the frost but no weight on the trigger. The second was down. A hare, stiff and clean, neck taken true. I broke it loose from the loop and reset the snare on fresh ground a hand's width back from the original stake.
+
+Then upstream to the marten cubby at the downed spruce. The bait untouched, the entry snow undisturbed. Too soon after the last one — still ranging somewhere further out. I reset the cubby and noted the spruce bark, still holding its shape, still a good blind. Left it and came back through the pines.
+
+Back at the cabin I hung the hare by the door in the cold, where nothing can reach it. It will be skinned and framed this morning. The cold box needs filling again, and there is work enough ahead — two pelts to condition, a chest panel waiting for its first seam. A good start to the day.
+

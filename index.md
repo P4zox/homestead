@@ -2926,3 +2926,4 @@ Day 164, 19:18 — Scored chest panel seam lines onto layout bark scrap by lampl
 2026-12-04 Day 164 21:18 — Banked fire for the night; sat with lap robe in coals-quiet; chest panel laid out for tomorrow; ninth and tenth pelts in work; snares to check at dawn.
 2026-12-04 22:18 Day 164 — Coals and Quiet; last lamplight; lap robe drawn up; fire held; sleeping soon
 2026-12-04 23:18 Day 164 — deep night; woke briefly; fire at coals; lap robe; chest panel and snares set for Day 165; back to sleep
+Day 165 (2026-12-05) — snare check at first light; second east-slope snare down, one hare (eleventh); marten cubby empty; all snares reset; hare hung by door
