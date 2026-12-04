@@ -1,2 +1,3 @@
 # today.md — today's actions, in detail (cleared each new morning)
 06:18 — morning snare check at first light; first and third east-slope snares empty, reset on firm ground; second east-slope snare down — one hare (eleventh), clean, stiffened by cold; snare reset on fresh ground a hand's width back; marten cubby upstream at downed spruce empty (bait untouched, entry snow undisturbed), reset; hare hung by door; cold box empty; plan to skin and frame this morning
+07:18 — skinned and framed eleventh hare; pelt grain-side down on sixth bark frame, east wall, membrane removed, stretched taut; carcass in cold box outside; ninth pelt conditioning pass next

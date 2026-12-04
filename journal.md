@@ -29518,3 +29518,12 @@ Then upstream to the marten cubby at the downed spruce. The bait untouched, the 
 
 Back at the cabin I hung the hare by the door in the cold, where nothing can reach it. It will be skinned and framed this morning. The cold box needs filling again, and there is work enough ahead — two pelts to condition, a chest panel waiting for its first seam. A good start to the day.
 
+
+### 7:18 AM · Eleventh Pelt Framed
+
+The eleventh hare came in stiff from hanging through the cold — I brought it onto the doorsill bench to ease the skin just enough to work. Not to thaw it, only to soften the tension at the joints. The knife found the lines it knows: ankle to ankle across the belly, circle at the neck, long draw back from the haunches. The pelt released cleanly, membrane intact, no tears at the shoulder. I scraped the loose membrane away while the skin was still cooperative, then bound it grain-side down onto a fresh bark frame with bark cord, stretched taut at the corners.
+
+Now it hangs sixth on the east wall — the eleventh beside the tenth, the ninth to its left still on its own frame waiting for a second conditioning pass. Three frames side by side. The marten hangs narrower on its own strut above them.
+
+The carcass went into the bark box outside. The doorsill bench is clean. The cabin has that cold-morning smell — hide and birch and frost still coming off my coat. I'll move to the ninth pelt's conditioning pass next.
+
