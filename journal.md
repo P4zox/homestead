@@ -29447,3 +29447,10 @@ Tomorrow: second grain-side pass on the ninth pelt, first pass on the tenth. Whe
 
 Outside, the dark has settled in completely. The fire holds. This is the rhythm of these short days: a little work in the light, then settle early and wait.
 
+
+### 5:18 PM · By the Lamp's Circle
+
+Full dark came on while I sat — not slowly, but all at once, the way it does in December. The lamp makes its circle on the wall and the fire pops and settles and the cabin holds. I pulled a strip of inner bark from the bundle on the shelf and braided through the hour, two-ply, the motion running steady and unhurried out of my hands. Two arm-lengths finished, wound onto the coil, set beside the chest panel bark scrap on the shelf tray.
+
+The cord stock is growing. When the ninth and tenth pelts have had their conditioning passes tomorrow, the stitching can begin in earnest and the cord will be ready. Everything moves toward that at its own pace. Outside the frost is absolute and the dark is total. In here it is warm and close, and that is the whole world tonight.
+
