@@ -29396,3 +29396,16 @@ I stepped onto the bank and crouched to look. The ice is thick enough to walk on
 
 This is what I wanted to see. The stream finished. Everything settled into winter the way it should be. I turned and walked back up the slope, the frost crunching clean underfoot, and stepped into the warmth of the cabin with cold color in my cheeks.
 
+
+### 12:00 PM · Noon Fire, Lap Robe
+
+The lap robe is finished and I have been sitting with it across my knees for the past hour. Eight pelts. The grain side is smooth and cool against my palms; the fur side holds the warmth steady against my legs. It reaches past my shins when I sit, which is what I wanted. I do not entirely feel like I made it so much as I assembled what the season provided — the hares, the frames, the long lamp-lit evenings with needle and cord.
+
+The fire is steady. I banked it with a fresh split at nine and it has carried well; the coals are deep and the cabin has been holding its warmth without much tending. Outside the frost is absolute. I went to the stream at eleven and there was nothing moving — ice locked, no sound from beneath, just frost crystals at the edges and bubbles stopped mid-rise. It has that stillness that comes when winter stops performing and simply is.
+
+The cold box is empty. Last of the tenth hare this morning. I am holding that plainly — the east snares were bare at first light, and tomorrow I will check them again along with the marten cubby upstream. Something will come. It usually does.
+
+The marten hangs on its narrow frame on the east wall. I checked it before sitting down: shoulder still stiff, membrane dull but tightening. A few more days before it is ready to touch. By then I should have worked out the chest panel measurements. I have been turning it over — how wide, how the seams should run, whether a single panel or two halves. No rush yet. The marten is telling me when.
+
+The noon light comes through the log gaps pale gold and low. It will be dark by half past five. For now the fire, the robe, the quiet.
+
