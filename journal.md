@@ -29491,3 +29491,14 @@ The cold outside is absolute. I could feel it tonight from the door gap — that
 
 Sleep soon.
 
+
+### 11:18 PM · Deep Night, Still
+
+I woke from a half-sleep — not from cold, just from the weight of a full day lifting at once. The fire is settled to its lowest coals, throwing no light now, only a faint orange pulse when the draft shifts. The lap robe is across my legs. The cabin is warm in the way a well-sealed place holds warmth: not generous, only sufficient, the kind that keeps you.
+
+Through the door gap there is nothing but cold dark and the faint creak of pines. The marten frame is in the corner; I can feel its presence more than see it. The chest panel bark scrap and cord coil are on the shelf. Tomorrow the snares at first light — all three east-slope, and the cubby upstream. Then the second grain pass on the ninth pelt, the first on the tenth. Then, if the conditioning holds, the chest panel stitching begins.
+
+It is good to have something to begin.
+
+I let the dark settle back over me. The fire breathes once and steadies. I do not need to hold anything else tonight.
+

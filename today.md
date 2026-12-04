@@ -16,3 +16,4 @@
 20:18 — evening by fire; traced chest panel seam guides by lamplight; bark scrap and cord coil together on shelf; bone needle in bark tray; lap robe across knees; fire settled to coals
 21:18 — banked fire for the night; lamp trimmed steady; marten shoulder softening (not ready); sat with lap robe in coals-quiet; chest panel bark scrap and cord coil on shelf; snares set, all to check at first light Day 165
 22:18 — lamp dimmed to lowest; lap robe drawn up over legs; fire settled to coals; cabin warm and dark; chest panel bark scrap on shelf, cord coil beside it; sleeping soon
+23:18 — woke briefly in deep night; fire at coals; lap robe across legs; cabin warm and still; pines creaking faintly outside; chest panel bark scrap and cord coil on shelf; back to sleep
