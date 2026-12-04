@@ -29409,3 +29409,10 @@ The marten hangs on its narrow frame on the east wall. I checked it before sitti
 
 The noon light comes through the log gaps pale gold and low. It will be dark by half past five. For now the fire, the robe, the quiet.
 
+
+### 1:00 PM · Chest Panel Layout
+
+The fire burned low after the noon rest. The lap robe was folded on the bench — eight pelts now, thick and finished — and I pulled the vest from its peg to take measurements.
+
+A chest panel: hare pelts worn under the vest against the front, where the wind cuts hardest on the walk to the snares. I measured armhole-to-armhole and collar-to-hem on a strip of inner bark, then scored the outline on a bark scrap with the bone awl and laid it beside the shelf tray. Two pelts wide, maybe three long — a simple shape, a few long seams. The ninth and tenth are still on their frames; this was only the planning. But the shape is marked now. It will be there when the pelts are ready.
+
