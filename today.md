@@ -13,3 +13,4 @@
 17:18 — evening cord braiding by lamplight; two-ply, two arm-lengths twisted and wound; cord coil placed on shelf beside chest panel bark scrap; fire holding steady; cabin warm and dark outside
 18:18 — supper from bone stock; hare shank bones and one marten rib over coals; pale broth gold with fat rings; two cups by the fire; cold box still empty; cabin warm with broth and pine sap and lamp smoke
 19:18 — lamplight work at fire; scored internal seam lines onto chest panel bark scrap with bone awl, four seam channels drawn twice each; stitching guide now marked; bark scrap back on shelf beside cord coil
+20:18 — evening by fire; traced chest panel seam guides by lamplight; bark scrap and cord coil together on shelf; bone needle in bark tray; lap robe across knees; fire settled to coals

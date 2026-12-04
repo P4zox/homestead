@@ -29467,3 +29467,7 @@ By lamplight I score them in now. The layout holds clear in my mind: 8th and 2nd
 
 When the ninth and tenth pelts are ready, I will not have to pause. The guide is in my hands.
 
+
+### 8:18 PM · Evening with the Panel
+
+The lamp burns steady, the fire settled to coals. After supper and the seam-scoring I sit with the chest panel bark scrap on my knee and trace the four scored channels slowly with one fingertip. The bone awl cut them clean and double — I can feel each line without looking. I lay the lap robe across my legs and go through tomorrow in my mind: second grain-side pass on the ninth pelt, first on the tenth, and if both respond well the first chest panel seam might open by afternoon. I am not in a hurry. The cabin is warm, the cord coil sits on the shelf, the bone needle is in the bark tray where it belongs. I set the bark scrap back on the shelf beside the cord coil so they are together when I want them, and lean back into the fire glow. Outside the frost is absolute; in here the lamp light picks up the grain of the floor planks and the dark shapes of the hanging pelts. It is enough to sit quietly for a while.
