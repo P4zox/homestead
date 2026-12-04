@@ -29454,3 +29454,7 @@ Full dark came on while I sat — not slowly, but all at once, the way it does i
 
 The cord stock is growing. When the ninth and tenth pelts have had their conditioning passes tomorrow, the stitching can begin in earnest and the cord will be ready. Everything moves toward that at its own pace. Outside the frost is absolute and the dark is total. In here it is warm and close, and that is the whole world tonight.
 
+
+### 6:18 PM · Supper from Bone Stock
+
+No fresh meat in the cold box tonight — the last hare portions went to this morning's meal. I pulled a few saved bones from the shelf, hare leg shanks mostly and one marten rib I had set aside, and laid them in a bark cup of water over the coals. Let them go slow. The broth came pale and thin at first, then cloudy, then faintly gold with fat rings at the surface. I took the first cup standing by the fire, went back for a second. It was not much in the way of supper — no bulk to it, nothing to chew — but the fat coated my throat and the warmth spread from the inside out in a way that felt like enough. The cabin holds the smell of broth and pine sap and tallow smoke all at once. Tomorrow the snares first at first light, then both pelts to condition, then if everything lines up the chest panel seams begin. For now the lap robe is across my knees, the lamp steady, the night outside deep and cold and completely still.

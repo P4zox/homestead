@@ -2920,3 +2920,4 @@ Day 164 14:18 — braided two-ply cord by grey winter light; lap robe complete (
 Day 164, 15:18 — laid out first, second, third wall pelts and eighth (shelf) flat on plank floor against bark layout scrap; order confirmed: 8th+2nd top row, 1st+3rd middle, 9th+10th hem; shoulder width true; all re-hung; chest panel order fixed in mind.
 Day 164, 16:18 (2026-12-04) — Lit lamp as afternoon light failed; settled by fire with lap robe across knees; marten frame checked (shoulder easing); reviewed chest panel plan for tomorrow.
 Day 164 17:18 — braided cord by lamplight; two arm-lengths added to chest panel cord coil; full dark outside, fire settled
+2026-12-04 18:18 Day 164 — supper from bone stock (hare shank and marten rib broth; two cups by the fire; cold box empty; cabin warm)
