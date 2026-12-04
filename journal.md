@@ -29480,3 +29480,14 @@ I sat with the lap robe across my knees and did nothing for a while. The chest p
 
 The cabin is very still. No wind tonight. The cold outside is absolute — I can feel it at the doorsill, a thin breath coming through despite the bark and moss. The fire holds it off. I will let the coals settle without adding more wood and sleep warm enough. The snares are out there in the dark, and I will find out what they caught in the morning.
 
+
+### 10:18 PM · Coals and Quiet
+
+The lamp is down to its lowest and the cabin has gone the colour of coals — orange-red at the grate, the walls dark past that. The lap robe is drawn up over my legs and the chest panel bark scrap sits on the shelf where I left it, its seam lines faint in the glow. I have done enough today. The snares are set. The pelts are where they need to be. Tomorrow: ninth pelt second grain-side pass, tenth pelt first, then the chest panel stitching begins in earnest.
+
+I keep running my hand along the edge of the lap robe. Seven pelts wide and reaching past the shins — it took weeks of small hours, lamplight and patience, and here it is. The marten shoulder is still stiff but loosening; a few more days on the frame and the pelt will be ready for memory work before cutting. The cabin smells of pine sap and old tallow and woodsmoke, which is the same as saying it smells like home.
+
+The cold outside is absolute. I could feel it tonight from the door gap — that dry, still frost that settles in the dark, far below any wind. Inside, the fire holds. I am warm.
+
+Sleep soon.
+
