@@ -2917,3 +2917,4 @@ Day 164 (2026-12-04 06:18): snare check — all three empty, all reset; eighth h
 2026-12-04 Day 164 12:00 — noon rest by fire; lap robe complete (eight pelts); marten frame drying; cold box empty; snares tomorrow
 2026-12-04 Day 164 13:00 — Chest Panel Layout — measured vest for chest panel; scored two-pelt-wide by three-long outline on bark scrap with bone awl; layout beside shelf tray
 Day 164 14:18 — braided two-ply cord by grey winter light; lap robe complete (seven pelts) on bench; marten frame still drying (two more days)
+Day 164, 15:18 — laid out first, second, third wall pelts and eighth (shelf) flat on plank floor against bark layout scrap; order confirmed: 8th+2nd top row, 1st+3rd middle, 9th+10th hem; shoulder width true; all re-hung; chest panel order fixed in mind.

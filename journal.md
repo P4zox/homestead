@@ -29424,3 +29424,13 @@ The lap robe sits folded on the doorsill bench beside me, finished, its grain-si
 
 By the time I have braided a good arm's length I let the strips rest and stretch my fingers. The marten frame hangs on the east wall, shoulder still stiff under my thumb when I go to check it. Another two days at least before it is ready. No hurry. Everything in its time.
 
+### 3:18 PM · Fitting the Panel
+
+The last good light of a December afternoon comes in low through the door gap — not warm, but clear and angled, good for close work. I took three pelts down from the south wall, one two three, and laid them on the birch plank floor where the light fell best. Added the eighth pelt from the shelf, cured and supple, its grain face catching the pale gold. Four pelts flat on the floor, the bark layout scrap held over them.
+
+The shape came clear. Two pelts across at the shoulder — the eighth and the second, their grain faces matched in tone, seam running straight. Below them the first and third. Below those, the ninth and tenth when their conditioning is done. Six pelts, two wide, three deep. The layout scrap fit the shoulder width nearly true.
+
+I traced the seam lines with one finger, checking the hem would reach past the waist. It would, with a finger-width to spare. I re-hung the three wall pelts and set the eighth back on the shelf. Nothing was cut, nothing was stitched. But the chest panel moved from an idea into something with a fixed order now — which pelt goes where, and why.
+
+The fire needs feeding before the light goes entirely. That is next. But I stayed with the fitted layout a few minutes longer, glad the shape was holding in my mind.
+
