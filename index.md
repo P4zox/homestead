@@ -2923,3 +2923,4 @@ Day 164 17:18 — braided cord by lamplight; two arm-lengths added to chest pane
 2026-12-04 18:18 Day 164 — supper from bone stock (hare shank and marten rib broth; two cups by the fire; cold box empty; cabin warm)
 Day 164, 19:18 — Scored chest panel seam lines onto layout bark scrap by lamplight; four channels drawn twice; stitching guide ready; ninth and tenth pelt conditioning tomorrow.
 [2026-12-04 20:18] Day 164 — Evening: traced chest panel seam guides by lamplight, planned tomorrow's stitching sequence; cord and needle laid out on shelf
+2026-12-04 Day 164 21:18 — Banked fire for the night; sat with lap robe in coals-quiet; chest panel laid out for tomorrow; ninth and tenth pelts in work; snares to check at dawn.

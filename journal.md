@@ -29471,3 +29471,12 @@ When the ninth and tenth pelts are ready, I will not have to pause. The guide is
 ### 8:18 PM · Evening with the Panel
 
 The lamp burns steady, the fire settled to coals. After supper and the seam-scoring I sit with the chest panel bark scrap on my knee and trace the four scored channels slowly with one fingertip. The bone awl cut them clean and double — I can feel each line without looking. I lay the lap robe across my legs and go through tomorrow in my mind: second grain-side pass on the ninth pelt, first on the tenth, and if both respond well the first chest panel seam might open by afternoon. I am not in a hurry. The cabin is warm, the cord coil sits on the shelf, the bone needle is in the bark tray where it belongs. I set the bark scrap back on the shelf beside the cord coil so they are together when I want them, and lean back into the fire glow. Outside the frost is absolute; in here the lamp light picks up the grain of the floor planks and the dark shapes of the hanging pelts. It is enough to sit quietly for a while.
+
+### 9:18 PM · Banked Fire, Quiet Night
+
+The fire has settled deep into coals — no flame, just orange breath under white ash. I added one last split before the full dark came on, something dense from the birch rounds that holds heat long. The lamp is trimmed and steady. The marten frame still hangs on the east wall; I touched the shoulder in passing and it has softened another degree since this morning — not ready, but moving toward it.
+
+I sat with the lap robe across my knees and did nothing for a while. The chest panel bark scrap is on the shelf. The cord coil beside it. Tomorrow I will check the snares at first light, then come back and begin the second grain-side pass on the ninth pelt and the first on the tenth. When both are ready — a day or two more — the chest panel stitching starts. That is the last large piece: a front panel sewn from two full pelts, wide enough to close the gap at the vest opening when the wind is bad. After that, the outer layer will be finished.
+
+The cabin is very still. No wind tonight. The cold outside is absolute — I can feel it at the doorsill, a thin breath coming through despite the bark and moss. The fire holds it off. I will let the coals settle without adding more wood and sleep warm enough. The snares are out there in the dark, and I will find out what they caught in the morning.
+
