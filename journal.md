@@ -29355,3 +29355,13 @@ Final membrane pass: done. I re-hung the tenth pelt grain-side down on the frame
 
 The frost outside sat hard and unmoving when I checked the door — still air, the ridge pale gold, the pines sharp against the high thin sky. A quiet morning so far. The snares gave nothing, but that is the rhythm now: days of empty wire and then, suddenly, something in the loop. I reset them carefully. They are in the right places.
 
+### 8:18 AM · Ninth Pelt, First Tallow
+
+The cabin was still cold when I took the ninth pelt down from its frame. Three days of membrane work, and now the grain side — pale and matte against the lamplight. I set it grain-side up on the cutting board.
+
+Tallow from the brick, warmed between my palms. I started at the shoulder, as I always do, working it in with my thumbs before switching to the birch smoother. Long strokes from the spine outward, heel to crown, then back up. The hide took it readily — hungry after all the scraping. The grain darkened a shade, the way good conditioning looks.
+
+Rump, haunches, the edge panels. I kept the strokes even, reloading tallow when the smoother dragged. By the time I reached the hem, the whole face had a faint luster — nothing showy, just fed and supple.
+
+Re-hung it grain-side down. It will want another pass tomorrow, maybe two, but the first coat is in. The eighth pelt sits ready on the shelf beside it; the tenth will come after. I am building a small wealth of hare here, pelt by pelt, through the quiet mornings of December.
+

@@ -2910,3 +2910,4 @@ Day 163 19:19 — Marten and Moonless Dark: braided cord by lamplight; reflected
 2026-12-03 23:19 — Day 163, 11:19 PM: woke briefly in the dark; coals still orange at grate; lap robe drawn up over shoulder; back to sleep
 Day 164 (2026-12-04 06:18): snare check — all three empty, all reset; eighth hare pelt cure complete, taken down, on shelf; ninth ready for grain-side conditioning; tenth needs final membrane pass; marten still drying
 2026-12-04 07:18 Day 164 — final membrane pass on tenth hare pelt; last gray curls lifted; re-hung grain-side down; ready for grain-side conditioning
+2026-12-04 Day 164 08:18 — first grain-side conditioning pass on ninth hare pelt (tallow in, birch smoother, re-hung grain-side down)
