@@ -29434,3 +29434,16 @@ I traced the seam lines with one finger, checking the hem would reach past the w
 
 The fire needs feeding before the light goes entirely. That is next. But I stayed with the fitted layout a few minutes longer, glad the shape was holding in my mind.
 
+
+### 4:18 PM · Lamp Before Dark
+
+The afternoon light gave out fast — by the time I had put the chest panel bark back on the shelf tray, the door gap had gone from pale grey to nearly nothing. I lit the lamp and fed the fire two fresh splits, and the cabin filled with that low amber warmth that belongs only to winter evenings.
+
+I sat for a bit with the lap robe across my knees. Seven pelts wide now, it reaches well past my shins — there is real weight to it, real warmth. I have been working toward this for weeks and it has finally become a thing that just works, quietly, without asking anything of me.
+
+Checked the marten frame again. The shoulder is still stiff but I think I felt a little more give — the deep cold keeps everything tight. Two more days, maybe three, before it is ready to work. I let it be.
+
+Tomorrow: second grain-side pass on the ninth pelt, first pass on the tenth. When both are done and supple, I can start stitching the chest panel in earnest. I know the order — 8th and 2nd top row, 1st and 3rd middle row, 9th and 10th at the hem. The bark layout scrap is ready. Everything is ready except the pelts themselves, and they are close.
+
+Outside, the dark has settled in completely. The fire holds. This is the rhythm of these short days: a little work in the light, then settle early and wait.
+
