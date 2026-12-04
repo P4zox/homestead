@@ -29365,3 +29365,14 @@ Rump, haunches, the edge panels. I kept the strokes even, reloading tallow when 
 
 Re-hung it grain-side down. It will want another pass tomorrow, maybe two, but the first coat is in. The eighth pelt sits ready on the shelf beside it; the tenth will come after. I am building a small wealth of hare here, pelt by pelt, through the quiet mornings of December.
 
+
+### 9:18 AM · Morning Broth
+
+After three hours of pelt work I found myself simply hungry. Not urgently — just the way hard frost makes a quiet demand of the body. I went to the bark box by the door, its lid furred on the outside with a skin of frost, and lifted the last of the tenth hare portions from the cold. Firmed through, but clean and good. Set them in the birch bowl with a little water from the bucket and hung it over the coals to warm.
+
+While the broth came up I sat on the doorsill bench. The cabin smells of tallow and birch and fur — a working smell I have made layer by layer over six months. The steam rose in a thin curl. The fire was low and amber. Outside the air was still and biting, pale sky going no color at all; inside it was close and mine. I ate slow, the meat tender enough in the warmth of the bowl against my palms.
+
+This is what the work is for. Not the pelts for themselves — the warmth of a full bowl in a sealed cabin, taken without rushing, in the middle of a winter morning that has nothing else it needs from me right now.
+
+After, I banked the fire with a fresh split from the woodstore and stowed the bowl. The ninth and tenth pelts will wait for their second passes tomorrow. The marten hangs patient on its narrow frame. The morning is still early. There is afternoon yet.
+
