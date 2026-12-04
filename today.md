@@ -1,2 +1,10 @@
 # today.md — today's actions, in detail (cleared each new morning)
-
+06:18 — morning snare check; all three east-slope snares empty; first snare loop lifted slightly by frost heave, reset on firmer ground; all three reset; returned to cabin; eighth hare pelt overnight cure complete — taken down from frame, full sheen and supple, on shelf ready for use
+07:18 — final membrane pass on tenth hare pelt; shoulder first (circles, then pull-strokes toward haunch), last gray curls lifted; outer edges and rump checked; pale and supple crown to hem; re-hung grain-side down on frame; final membrane pass complete — ready for grain-side conditioning Day 165
+08:18 — first grain-side conditioning pass on ninth hare pelt; taken down from frame; tallow warmed in palms, worked into shoulder first; long spine-outward strokes with birch smoother; whole grain face darkened and supple; re-hung grain-side down; second pass Day 165
+09:18 — lifted last tenth hare portions from cold box; warmed broth over coals; morning meal, eaten slow; fire banked with fresh split from woodstore
+10:18 — stitched eighth hare pelt to hem of lap robe; running stitch four passes, grain-to-grain join, seam flat and tight; lap robe now seven pelts; folded on doorsill bench
+11:18 — walked to the frozen stream; ice locked solid, no water sound; frost crystals at the edges, bubbles trapped beneath; stayed a few minutes in the deep winter quiet; returned to cabin
+12:00 — noon rest by fire; lap robe across knees; examined drying marten pelt (shoulder still stiff, membrane tightening — not ready); fire holding steady; cold box empty; snares to check tomorrow
+13:00 — pulled fur vest from peg; measured armhole-to-armhole and collar-to-hem on inner bark strip; scored chest panel outline on bark scrap with bone awl; two-pelt-wide by three-long shape marked; layout bark scrap placed beside shelf tray
+14:18 — afternoon cord braiding near door by grey winter light; two-ply bark strips twisted tight; arm-length added to cord stock; lap robe folded on bench (seven pelts, grain sheen in pale light); marten frame checked — shoulder still stiff, two more days; fingers rested; cord stock building for chest panel work ahead
