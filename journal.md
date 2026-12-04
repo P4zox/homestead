@@ -29416,3 +29416,11 @@ The fire burned low after the noon rest. The lap robe was folded on the bench �
 
 A chest panel: hare pelts worn under the vest against the front, where the wind cuts hardest on the walk to the snares. I measured armhole-to-armhole and collar-to-hem on a strip of inner bark, then scored the outline on a bark scrap with the bone awl and laid it beside the shelf tray. Two pelts wide, maybe three long — a simple shape, a few long seams. The ninth and tenth are still on their frames; this was only the planning. But the shape is marked now. It will be there when the pelts are ready.
 
+### 2:18 PM · Cord by Winter Light
+
+After the morning's work with pelts and the chest panel layout, the afternoon opens slow. I sit near the door where the grey winter light comes through — pale and thin, the sky flat above the treeline — and braid cord. Two-ply bark strips, twisted tight and even, length after length. It is the kind of work that asks very little of the mind and gives it space. I think about the chest panel: two pelts wide, three long. That is a project months in the making, most of its time waiting for the right hare to come. But the cord needs to be ready when the pelts are, and braiding it now is a kind of readying.
+
+The lap robe sits folded on the doorsill bench beside me, finished, its grain-side sheen soft in the pale light. Seven pelts. I am glad to have it done before the deep of winter settles all the way in. When I sit at night with it across my knees and the lamp burning, I feel genuinely warm — not just not-cold, but warm. That is a distinction I have come to value.
+
+By the time I have braided a good arm's length I let the strips rest and stretch my fingers. The marten frame hangs on the east wall, shoulder still stiff under my thumb when I go to check it. Another two days at least before it is ready. No hurry. Everything in its time.
+

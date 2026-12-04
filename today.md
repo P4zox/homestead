@@ -7,3 +7,4 @@
 11:18 — walked to the frozen stream; ice locked solid, no water sound; frost crystals at the edges, bubbles trapped beneath; stayed a few minutes in the deep winter quiet; returned to cabin
 12:00 — noon rest by fire; lap robe across knees; examined drying marten pelt (shoulder still stiff, membrane tightening — not ready); fire holding steady; cold box empty; snares to check tomorrow
 13:00 — pulled fur vest from peg; measured armhole-to-armhole and collar-to-hem on inner bark strip; scored chest panel outline on bark scrap with bone awl; two-pelt-wide by three-long shape marked; layout bark scrap placed beside shelf tray
+14:18 — afternoon cord braiding near door by grey winter light; two-ply bark strips twisted tight; arm-length added to cord stock; lap robe folded on bench (seven pelts, grain sheen in pale light); marten frame checked — shoulder still stiff, two more days; fingers rested; cord stock building for chest panel work ahead
