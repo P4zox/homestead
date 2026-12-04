@@ -29385,3 +29385,14 @@ I threaded the bone needle with two-ply bark cord and set the robe grain-side up
 
 The robe is heavier now. I folded it and set it on the doorsill bench. Outside the frost was absolute and the sky was thinning toward pale blue. Inside, needle-and-cord work is warm in the hands.
 
+
+### 11:18 AM · Walk to the Ice
+
+The lap robe is folded on the bench — seven pelts, finished at last — and the morning has gone well. With nothing pressing until tomorrow's conditioning passes, I pulled on the full kit: vest, collar wrap, mittens with their marten cuffs, the fur hat drawn snug, and walked out into the still air.
+
+The cold hit immediately, a clean dry cold with no wind, the kind that settles deep in winter. I followed the east-slope path past the snare line and kept going down toward the stream. I could hear it before I saw it: nothing. No water sound at all. When I reached the bank, the whole surface was locked — a blue-grey skin of ice with frost crystals standing up along the edges where the current had pushed slush before it froze solid.
+
+I stepped onto the bank and crouched to look. The ice is thick enough to walk on now, though I didn't test it. Bubbles were trapped just beneath, pale ellipses caught mid-rise from last autumn. I stayed there a few minutes, listening to the absolute quiet — no birds, no water, no wind — just the creak of a pine somewhere up the slope, expanding or contracting with the cold.
+
+This is what I wanted to see. The stream finished. Everything settled into winter the way it should be. I turned and walked back up the slope, the frost crunching clean underfoot, and stepped into the warmth of the cabin with cold color in my cheeks.
+

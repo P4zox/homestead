@@ -4,3 +4,4 @@
 08:18 — first grain-side conditioning pass on ninth hare pelt; taken down from frame; tallow warmed in palms, worked into shoulder first; long spine-outward strokes with birch smoother; whole grain face darkened and supple; re-hung grain-side down; second pass Day 165
 09:18 — lifted last tenth hare portions from cold box; warmed broth over coals; morning meal, eaten slow; fire banked with fresh split from woodstore
 10:18 — stitched eighth hare pelt to hem of lap robe; running stitch four passes, grain-to-grain join, seam flat and tight; lap robe now seven pelts; folded on doorsill bench
+11:18 — walked to the frozen stream; ice locked solid, no water sound; frost crystals at the edges, bubbles trapped beneath; stayed a few minutes in the deep winter quiet; returned to cabin
