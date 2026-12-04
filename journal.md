@@ -29376,3 +29376,12 @@ This is what the work is for. Not the pelts for themselves — the warmth of a f
 
 After, I banked the fire with a fresh split from the woodstore and stowed the bowl. The ninth and tenth pelts will wait for their second passes tomorrow. The marten hangs patient on its narrow frame. The morning is still early. There is afternoon yet.
 
+
+### 10:18 AM · Robe Extended
+
+The cabin holds warmth well by mid-morning. I brought the eighth hare pelt down from the shelf and held it against the hem of the lap robe — grain sides smooth and matching, the colour close enough that the join will look deliberate. The robe as it stood covered lap and knees well; with the eighth pelt added lengthwise along the lower edge it reaches past the shins when I am sitting.
+
+I threaded the bone needle with two-ply bark cord and set the robe grain-side up across my knees. The stitching took the better part of the hour — a running stitch along the join, four passes, the cord drawn snug at each interval. The seam lies flat, grain meeting grain, no puckering. When I turned it over to check the membrane side the passes were even and tight.
+
+The robe is heavier now. I folded it and set it on the doorsill bench. Outside the frost was absolute and the sky was thinning toward pale blue. Inside, needle-and-cord work is warm in the hands.
+
