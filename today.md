@@ -12,3 +12,4 @@
 16:18 — lamp lit before the light failed; fed fire two fresh splits; sat with lap robe across knees while last grey daylight thinned from door gap; marten frame checked — shoulder easing slightly; turned tomorrow over in mind: second grain-side pass on ninth pelt, first on tenth, then chest panel stitching begins
 17:18 — evening cord braiding by lamplight; two-ply, two arm-lengths twisted and wound; cord coil placed on shelf beside chest panel bark scrap; fire holding steady; cabin warm and dark outside
 18:18 — supper from bone stock; hare shank bones and one marten rib over coals; pale broth gold with fat rings; two cups by the fire; cold box still empty; cabin warm with broth and pine sap and lamp smoke
+19:18 — lamplight work at fire; scored internal seam lines onto chest panel bark scrap with bone awl, four seam channels drawn twice each; stitching guide now marked; bark scrap back on shelf beside cord coil

@@ -29458,3 +29458,12 @@ The cord stock is growing. When the ninth and tenth pelts have had their conditi
 ### 6:18 PM · Supper from Bone Stock
 
 No fresh meat in the cold box tonight — the last hare portions went to this morning's meal. I pulled a few saved bones from the shelf, hare leg shanks mostly and one marten rib I had set aside, and laid them in a bark cup of water over the coals. Let them go slow. The broth came pale and thin at first, then cloudy, then faintly gold with fat rings at the surface. I took the first cup standing by the fire, went back for a second. It was not much in the way of supper — no bulk to it, nothing to chew — but the fat coated my throat and the warmth spread from the inside out in a way that felt like enough. The cabin holds the smell of broth and pine sap and tallow smoke all at once. Tomorrow the snares first at first light, then both pelts to condition, then if everything lines up the chest panel seams begin. For now the lap robe is across my knees, the lamp steady, the night outside deep and cold and completely still.
+
+### 7:18 PM · Stitch Lines Marked
+
+The fire holds well. I pulled the chest panel bark scrap from the shelf and set it on my knee beside the lamp — bone awl in hand, bark steady against my thigh. The outline is already scored from this afternoon: armhole-to-armhole width, collar-to-hem length. What it still needs are the internal seam lines — four of them, tracing where the running stitch will travel when I join the pelts.
+
+By lamplight I score them in now. The layout holds clear in my mind: 8th and 2nd at the top row, 1st and 3rd through the middle, 9th and 10th at the hem when their conditioning is finished. I draw the awl along each seam line twice so the channel is distinct. Bark gives a little under the point, holds the mark. The lap robe is across my knees. Outside, nothing — just the deep winter cold and the dark. Inside: lamp steady, fire crackling, awl making its quiet lines.
+
+When the ninth and tenth pelts are ready, I will not have to pause. The guide is in my hands.
+
