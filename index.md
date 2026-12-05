@@ -2931,3 +2931,4 @@ Day 165 07:18 — Eleventh hare skinned and framed; pelt grain-side down on sixt
 Day 165 08:18 — Second grain-side conditioning pass, ninth hare pelt; nearing ready.
 Day 165, 09:18 — tenth hare pelt first grain-side conditioning pass; tallow worked shoulder-first, spine-outward strokes with birch smoother; grain supple and fed; re-hung grain-side down
 2026-12-05 10:18 Day 165 — third and final grain-side conditioning pass on ninth hare pelt; pelt complete, pegged to set; chest panel now within reach
+Day 165 (2026-12-05) 11:18 — second grain-side conditioning pass on tenth hare pelt; grain deepened, full even give; third pass tomorrow before chest panel begins
