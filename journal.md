@@ -29687,3 +29687,12 @@ Running stitch, four passes on the first channel. The skins are supple and the c
 
 This is the work I planned for. It is good to be doing it.
 
+
+### 7:18 AM · Second Seam, Lamp Burning
+
+The lamp is still burning at half-past seven and the pale winter light through the door gap has brightened just enough that I am working by both. The first seam sits flat — that tight grain-to-grain join, four passes of running stitch, holding well when I flex the joined panel gently between my hands. I positioned the layout scrap again this morning, ran the bone needle tip along the second scored channel to feel the guide line, and began.
+
+The two pelts are heavier now, joined along one edge, and I have to hold them differently — keeping the grain sides pressed true-together as I stitch so the panel will lie right when it is finished. Each pass takes a moment: push through, feel the cord draw, pull even and not too tight. The second channel is slower than the first because the joined edge makes the hide stiffer to work. But the stitches are landing clean and the line is running straight.
+
+Outside the frost is absolute. The birches stand bare against that pale high sky. Inside: lamp, low fire, the quiet sound of cord pulling through bark-pierced hide. The marten pelt is firming on its frame on the east wall and I will check it properly later. For now, the needle goes in again. Good work for a cold morning.
+
