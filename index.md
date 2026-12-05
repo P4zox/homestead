@@ -2936,3 +2936,4 @@ Day 165, 12:00 — jointed eleventh hare from cold box; broth on fire; noon rest
 Day 165 13:18 — midday hare broth eaten; stood in doorway watching winter clearing; latched door and resting by fire in afternoon quiet
 Day 165, 14:18 — Afternoon rest yielded to braiding: two arm-lengths two-ply bark cord added to chest-panel supply coil by firelight.
 Day 165, 15:18 — reviewed bark chest panel layout scrap by firelight; traced four seam channels, confirmed pelt count; tenth pelt third pass set for tomorrow morning; chest panel layout to follow
+Day 165 16:18 — Tenth pelt COMPLETE (final grain-side pass); both ninth and tenth pelts ready; chest panel stitching begins Day 166

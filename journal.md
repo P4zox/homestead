@@ -29599,3 +29599,10 @@ Outside, the pale winter light has thinned to gray already. Full dark by half-pa
 
 Tomorrow I will make the third and final pass on the tenth pelt, and then — if the hands feel right, if the light is good — I may begin laying the chest panel out. The bark guide tells me exactly where to run the first seam. Everything is ready. I just have to begin.
 
+
+### 4:18 PM · Third pass in grey light
+
+The light near the door had gone thin and amber by mid-afternoon — full dark less than an hour out. I took the tenth pelt down while I still had it. Laid it flat, worked a press of tallow in from the shoulder, then long spine-outward strokes with the birch smoother until the grain deepened across every inch. No pale patches at the hem, no dry edge at the crown. The final stroke ran clean from shoulder to tail. I re-hung it grain-side down on the fifth frame and stepped back.
+
+Both the ninth and tenth pelts are ready now. The chest panel can begin first thing tomorrow.
+
