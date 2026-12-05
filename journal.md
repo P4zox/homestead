@@ -29549,3 +29549,7 @@ Re-hung it grain-side down on the fifth frame. It will want one more pass, maybe
 
 Three pelts in progress on the east wall now — ninth, tenth, eleventh — plus the marten still drying on its narrow frame. The cabin smells of tallow and cold wood. Outside: frost, grey light, silence. Good Saturday morning.
 
+
+### 10:18 AM · Ninth Pelt Done
+
+The morning is pelt work, one frame at a time. After the tenth's first conditioning pass, I turned back to the ninth — it has hung grain-side down since yesterday's second pass, and I could feel at the corner that there was just a little more give to draw out of the shoulder. Took down the frame, stretched the pelt flat on the doorsill bench, and worked a last thin measure of tallow in by hand before taking up the birch smoother. Shoulder first, then spine-outward in long overlapping strokes. By a third pass the pelt mostly settles on its own — you are not persuading anymore, just finishing. Full even sheen from crown to hem when I was done; no dry patches, the surface uniform and quiet. Pegged it grain-side down to let the last of the tallow set. When it comes down it will be ready for the chest panel. The tenth needs one more grain-side pass, then we begin.
