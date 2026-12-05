@@ -8,3 +8,4 @@
 12:00 — jointed eleventh hare from cold box; pieces into pot with snowmelt and yesterday's broth dregs; midday meal simmering; noon rest on doorsill bench
 13:18 — ate midday hare broth; stood in doorway watching winter clearing; latched door, resting by fire in afternoon quiet
 14:18 — braided two arm-lengths of two-ply bark cord by fire after midday rest; added to cord coil on shelf; chest-panel supply building; tenth pelt third pass tomorrow
+15:18 — reviewed bark chest panel layout scrap by firelight; traced four seam channels, confirmed pelt count (ninth complete, tenth needs one more pass); chest panel layout and stitching set for tomorrow

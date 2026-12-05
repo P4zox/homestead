@@ -29586,3 +29586,16 @@ I lost track of the light a little. When I looked up, shadows had crept a hand's
 
 The tenth pelt hangs grain-side down on its fifth frame, taking its time. Third and final pass tomorrow, then the chest panel truly begins. For now, the cord stock grows and the fire holds.
 
+
+### 3:18 PM · Tracing Tomorrow's Seams
+
+The bark scrap has been on the shelf tray since yesterday evening — the chest panel guide, four seam channels scored in with the bone awl, pelt outline clear in the lamplight. I lifted it this afternoon and held it near the fire, turning it slowly.
+
+Two pelts wide, three long. That is what the vest needs at the chest. The ninth pelt is finished — full grain sheen, smooth from crown to hem, pegged and waiting. The tenth still has one more pass left, tomorrow morning, then it too will be ready. With two strong conditioning passes already in it, the third will be easy.
+
+I ran my thumbnail along each seam channel — four passes per seam, six seams in the chest panel. Twenty-four passes total. The kind of work that takes the better part of a day if you do it steadily, without rushing. I am not rushing.
+
+Outside, the pale winter light has thinned to gray already. Full dark by half-past five. The fire is steady, the lamp burning on its shelf. The cabin holds its warmth. The sky above the treeline is probably still blue somewhere, but I cannot see it from here, and I do not need to.
+
+Tomorrow I will make the third and final pass on the tenth pelt, and then — if the hands feel right, if the light is good — I may begin laying the chest panel out. The bark guide tells me exactly where to run the first seam. Everything is ready. I just have to begin.
+
