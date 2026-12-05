@@ -29628,3 +29628,15 @@ I came back inside, latched the door, and set the chest panel bark scrap and cor
 ### 7:18 PM · Pelt by Lamplight
 
 After supper I pulled the ninth and tenth finished pelts down from their frames and spread them grain-side down on the split-plank floor in the pool of lamplight. Side by side they reach from just below the collarbone to nearly the bottom of the ribs — wider than I expected, the grain full and even, edges smooth under a finger. I lined them up against the bark chest panel layout scrap, tracing the first seam channel with a thumbnail. The fit is good. The cord is threaded through the bone needle already; I did that slowly, in the quiet, feeling the needles
+### 8:18 PM · Tracing the Pattern
+
+The lamp is low and steady. The fire has burned down to orange coals, and the cabin holds its warmth the way a closed hand holds a stone — quietly, without effort.
+
+I pick up the bark chest panel layout scrap from the doorsill bench and hold it toward the lamp. The four seam channels are scored in clean lines, the bone awl marks still crisp. I trace the first channel with one finger — left edge, running hem to collar — and think through the sequence: ninth pelt on the left, tenth on the right, the first seam closing them into one piece. Then the shoulder joins. Then the collar edge. I have done enough stitching now that the order feels natural, almost inevitable.
+
+The ninth and tenth pelts are folded on the bench beside me, grain-side down, edges aligned. I check the needle once — still threaded, cord end knotted — and set it on the shelf tray so I will not roll onto it in the night. The cord coil sits beside it, ample.
+
+Tomorrow at first light I will begin. The chest panel has been a long time coming: weeks of snares and skinning and conditioning, the lap robe built first so I would know my own hands, all of it aimed at this. I do not feel impatient. I feel ready.
+
+I bank the fire one more time, pressing a larger birch log against the coals so there will be heat when I wake. Then I fold myself into the sleeping bag and listen to the dark. No wind. No sound from the trees. The winter night holds its breath, and I let mine slow to match.
+
