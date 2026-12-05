@@ -7,3 +7,4 @@
 11:18 — second grain-side conditioning pass on tenth hare pelt; tallow pressed full surface, spine-outward long strokes with birch smoother; grain deepened, full even give crown to hem; re-hung grain-side down on fifth frame; third pass tomorrow
 12:00 — jointed eleventh hare from cold box; pieces into pot with snowmelt and yesterday's broth dregs; midday meal simmering; noon rest on doorsill bench
 13:18 — ate midday hare broth; stood in doorway watching winter clearing; latched door, resting by fire in afternoon quiet
+14:18 — braided two arm-lengths of two-ply bark cord by fire after midday rest; added to cord coil on shelf; chest-panel supply building; tenth pelt third pass tomorrow

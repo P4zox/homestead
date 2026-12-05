@@ -29575,3 +29575,14 @@ Afterward I stood in the doorway a moment. The pale winter sun was already angli
 
 Back inside with the door latched, the cabin settled into afternoon quiet. The tenth pelt hangs on the east wall, one conditioning pass remaining. The marten dries on its narrow frame, two more days at least. The chest panel scrap sits on the shelf, four seam channels scored and waiting. I let myself rest for a while. There is enough time, still.
 
+
+### 2:18 PM · Cord in Still Afternoon
+
+The fire had burned down to embers when I roused myself from the doorsill rest — light through the door pale and low, that mid-afternoon quality that makes everything look carved. I took the cord coil from the shelf and settled near the fire with the two-ply lengths I have been building ahead of the chest panel.
+
+My hands know the motion now. Inner bark strips peeled thin; two plied tight against my thigh with the heel of my palm; each finished length added to the coil. Cabin warm enough to work without mittens, and I could feel the grain of the bark through my fingertips, the slight resistance when the twist sits right.
+
+I lost track of the light a little. When I looked up, shadows had crept a hand's width across the floor — maybe forty minutes of braiding, two more arm-lengths on the coil. Not dramatic work. The right kind for a still afternoon after a full morning.
+
+The tenth pelt hangs grain-side down on its fifth frame, taking its time. Third and final pass tomorrow, then the chest panel truly begins. For now, the cord stock grows and the fire holds.
+

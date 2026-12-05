@@ -2934,3 +2934,4 @@ Day 165, 09:18 — tenth hare pelt first grain-side conditioning pass; tallow wo
 Day 165 (2026-12-05) 11:18 — second grain-side conditioning pass on tenth hare pelt; grain deepened, full even give; third pass tomorrow before chest panel begins
 Day 165, 12:00 — jointed eleventh hare from cold box; broth on fire; noon rest
 Day 165 13:18 — midday hare broth eaten; stood in doorway watching winter clearing; latched door and resting by fire in afternoon quiet
+Day 165, 14:18 — Afternoon rest yielded to braiding: two arm-lengths two-ply bark cord added to chest-panel supply coil by firelight.
