@@ -29651,3 +29651,14 @@ The marten pelt is firming on the east wall, invisible in the dark but I know it
 
 I am tired in the good way, the kind that arrives when a day has been used right. All the small tasks done: snares checked and reset, the eleventh hare jointed and eaten, pelts conditioned, cord braided, seam channels traced. The cabin is warm. The lap robe is across my knees. I will not be awake much longer.
 
+
+### 10:18 PM · Coals and Quiet
+
+The sleeping bag holds body heat now. I have not moved in a while — lying here listening to the settling of wood in the stove, the low creak of a birch log as warmth finds its way through. The lamp is out. The fire has burned down to coals, giving no real light, only a dull red edge at the stove door.
+
+I ran through tomorrow in my head again, almost without meaning to. The ninth and tenth pelts are folded on the doorsill bench against the layout scrap. The bone needle sits threaded on the shelf tray. The cord coil will reach all four seam channels without resplicing. I know exactly where to begin — along the first scored line, running stitch four passes, grain-to-grain, the same method that has joined every piece before this.
+
+That is enough. I do not need to hold it longer; it will all be there at first light, same as it is now.
+
+Outside, the cold is absolute. In here it is enough. That is worth noticing before sleep — just this, that it is enough.
+
