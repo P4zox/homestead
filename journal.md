@@ -29606,3 +29606,12 @@ The light near the door had gone thin and amber by mid-afternoon — full dark l
 
 Both the ninth and tenth pelts are ready now. The chest panel can begin first thing tomorrow.
 
+
+### 5:18 PM · Lamplight Cord Work
+
+The pale sun left the clearing before 17:00 and by the time I lit the lamp it was fully dark outside. I found my cord coil on the shelf tray, settled near the fire, and braided two more arm-lengths of two-ply bark cord in the warm circle of lamplight — adding to the stock I will need tomorrow when the chest panel stitching begins in earnest. The last of today's hare broth reheated on the coals while my hands worked the twist.
+
+There is a steadiness to this kind of evening work: nothing demanded of eye or judgment, just the slow braid, the fire popping, the lamp steady overhead. Both the ninth and tenth pelts are pegged grain-side down and ready. The eleventh stretches on its frame on the east wall, still drying. The chest panel layout scrap sits on the shelf with its four seam channels scored in. Tomorrow the work begins in earnest.
+
+Tonight the cabin smells like broth and pine resin, and that is enough.
+

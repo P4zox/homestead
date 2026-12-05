@@ -10,3 +10,4 @@
 14:18 — braided two arm-lengths of two-ply bark cord by fire after midday rest; added to cord coil on shelf; chest-panel supply building; tenth pelt third pass tomorrow
 15:18 — reviewed bark chest panel layout scrap by firelight; traced four seam channels, confirmed pelt count (ninth complete, tenth needs one more pass); chest panel layout and stitching set for tomorrow
 16:18 — third and final grain-side conditioning pass on tenth hare pelt; tallow pressed full surface, spine-outward long strokes with birch smoother; full even sheen crown to hem; no dry patches; re-hung grain-side down; pelt COMPLETE — both ninth and tenth ready for chest panel; chest panel stitching begins tomorrow
+17:18 — evening braiding by lamplight as dark settled; two arm-lengths two-ply bark cord added to coil; last hare broth reheated on coals; cord stock ample for chest panel stitching tomorrow
