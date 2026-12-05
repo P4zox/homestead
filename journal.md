@@ -29640,3 +29640,14 @@ Tomorrow at first light I will begin. The chest panel has been a long time comin
 
 I bank the fire one more time, pressing a larger birch log against the coals so there will be heat when I wake. Then I fold myself into the sleeping bag and listen to the dark. No wind. No sound from the trees. The winter night holds its breath, and I let mine slow to match.
 
+
+### 9:18 PM · Night Before the Panel
+
+The birch log I banked an hour ago is working down slow, the occasional tick of a settling coal the only sound. Everything else is still. No wind tonight — just the cold outside pressing at the bark, and in here, warmth that holds.
+
+The ninth and tenth pelts are on the doorsill bench, grain-side down, laid against the bark layout scrap as I left them. Tomorrow I begin the chest panel in earnest — first seam from shoulder down, running stitch, the same hand I know from every piece before this one. I have traced the lines, threaded the needle, coiled the cord. The only thing left is morning.
+
+The marten pelt is firming on the east wall, invisible in the dark but I know its shape. Another day or two and I can start the membrane work. I am not certain yet what it will become — something for the wrists, perhaps, or a strip to trim the chest panel collar edge. I will decide when I can touch it and feel what it wants to be.
+
+I am tired in the good way, the kind that arrives when a day has been used right. All the small tasks done: snares checked and reset, the eleventh hare jointed and eaten, pelts conditioned, cord braided, seam channels traced. The cabin is warm. The lap robe is across my knees. I will not be awake much longer.
+

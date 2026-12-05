@@ -2941,3 +2941,4 @@ Day 165 16:18 — Tenth pelt COMPLETE (final grain-side pass); both ninth and te
 2026-12-05 18:18 (Day 165) — Still and Ready — supper by lamplight, east-wall drying frames checked; marten pelt centre still slight give, membrane work Day 166-167; chest panel bark scrap and cord coil set on doorsill bench for morning
 2026-12-05 19:18 Day 165 — laid ninth and tenth finished pelts in lamplight; seam edges confirmed; bone needle threaded; chest panel layout ready for morning
 2026-12-05 Day 165 20:18 — traced chest panel seam lines by lamplight; needle set on shelf; banked fire; settled for sleep
+2026-12-05 21:18 Day 165 — quiet lampless evening; fire banked low; ninth and tenth pelts ready on doorsill bench; marten pelt firming; settled in sleeping bag before sleep; chest panel stitching tomorrow
