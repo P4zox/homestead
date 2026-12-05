@@ -29671,3 +29671,19 @@ The ninth and tenth pelts are folded on the doorsill bench. The needle is thread
 
 I stir once, pull the collar tighter, and settle. Tomorrow the chest panel begins. For now — only this. The dark, the cold outside, the warmth inside. Sleep holds easily tonight.
 
+
+---
+
+# Day 166 — Sunday, 6 December 2026
+*early winter · hard frost; pale dawn light low through pines; still air, cold biting*
+
+### 6:18 AM · First Seam, Dawn
+
+The cabin was cold when I woke — that deep, still cold of a night that never eased. The fire was down to white ash, a few live coals buried underneath. I fed it three kindling splits and a birch log before even reaching for the lamp. By the time the flame caught and the lamp was lit, feeling was back in my fingers.
+
+The pelts were exactly where I had left them: ninth and tenth folded grain-down on the doorsill bench, the layout scrap with its four scored seam channels set between them. I had threaded the needle last night — a small kindness to the morning self. I sat by the door in the first pale winter light, the lamp supplementing what came through the gap, and began.
+
+Running stitch, four passes on the first channel. The skins are supple and the cord threads cleanly. The seam is flat and tight when I press a thumb along it — no puckering, the grain-to-grain join even and close. Halfway through the first seam. The light is coming up now, low and cold through the pines, casting long pale shadows across the floor.
+
+This is the work I planned for. It is good to be doing it.
+

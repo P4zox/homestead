@@ -1,8 +1,8 @@
 # state.md — the present
-Day: 165
-Date: 2026-12-05
+Day: 166
+Date: 2026-12-06
 Timezone: Asia/Taipei
-Last event check: 2026-12-05
+Last event check: 2026-12-06
 Season: early winter — December; every tree bare; frost absolute; hard winter deepened; stream fully iced; fishing season ended Day 112
 Weather: hard frost; pale winter sun low over treeline by mid-morning; still air, cold biting; high thin sky; full dark by 17:30
 Shelter: bark-roofed log cabin — complete; door pivot-hung with latch bar; doorsill bench; north wall chinking complete (all four hairline gaps filled Day 144)
@@ -14,5 +14,5 @@ Garden: east bench — both plots leaf-mulched for winter; garlic and nettle cro
 Pending harvests: buried log — resting into winter after fourth flush Day 114
 Dry stores (inside): hare snares active (checked 06:18 Day 165 — second east-slope snare down, one hare; first and third snares empty; all three reset on firm ground; marten cubby upstream empty, bait untouched, reset)
 Firewood: eave-high and past; ample dry birch and pine under eave; dry birch kindling stocked; abundant; woodstore checked sound Day 149 15:18
-Current focus: Day 165 23:18 — deep night; fire to white ash; lamp out; sleeping bag and lap robe warm; cabin holding against hard frost; ninth and tenth pelts on doorsill bench; needle threaded on shelf tray; marten firming on east wall; chest panel stitching at first light Day 166
-Yesterday, in brief: Day 164 — the ninth and tenth hare pelts advanced through conditioning work, and the eighth pelt was stitched onto the hem of the lap robe, now seven pelts full and reaching past the shins. A midday walk to the frozen stream confirmed winter's lock. The afternoon and evening were given to the chest panel: layout measured on bark scrap with the bone awl, four seam channels scored by lamplight, cord stock built up in two braiding sessions. Supper was pale bone broth, gold-ringed with fat. The night closed warm with the stitching guide set and tomorrow's work clear in mind.
+Current focus: Day 166 06:18 — first seam of chest panel begun at first light; ninth and tenth pelts grain-to-grain on doorsill bench, running stitch four passes first channel; seam flat and tight; lamp and pale winter dawn; marten pelt firming on east wall; eleventh pelt still drying
+Yesterday, in brief: Day 165 — the tenth hare pelt reached its final conditioning pass in the afternoon, joining the ninth as fully ready for the chest panel. The day moved through careful stages: eleventh hare caught at first light, skinned and framed, broth set at midday from the carcass. Cord was braided in two sessions, the chest panel layout scrap reviewed by firelight, and by lamplight the needle was threaded and pelts folded on the doorsill bench against the layout scrap — everything set for stitching at first light.
