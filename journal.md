@@ -29624,3 +29624,7 @@ After, I went around to check the east-wall frames. The eleventh hare is coming 
 
 I came back inside, latched the door, and set the chest panel bark scrap and cord coil together on the doorsill bench — everything I need at first light tomorrow when the stitching begins. The fire is banked low. Everything that can be done tonight is done.
 
+
+### 7:18 PM · Pelt by Lamplight
+
+After supper I pulled the ninth and tenth finished pelts down from their frames and spread them grain-side down on the split-plank floor in the pool of lamplight. Side by side they reach from just below the collarbone to nearly the bottom of the ribs — wider than I expected, the grain full and even, edges smooth under a finger. I lined them up against the bark chest panel layout scrap, tracing the first seam channel with a thumbnail. The fit is good. The cord is threaded through the bone needle already; I did that slowly, in the quiet, feeling the needles
