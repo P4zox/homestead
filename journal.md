@@ -29615,3 +29615,12 @@ There is a steadiness to this kind of evening work: nothing demanded of eye or j
 
 Tonight the cabin smells like broth and pine resin, and that is enough.
 
+
+### 6:18 PM · Still and Ready
+
+Supper was the last of the broth — pale gold, still warm from the coals, a hare bone to hold. The lamp threw long shadows while I ate.
+
+After, I went around to check the east-wall frames. The eleventh hare is coming along: grain tightening, membrane side smooth and dry at the edges, still a little soft at centre. Another day at minimum before it is ready for the scraper. The marten frame held my attention longer. I ran a thumb along the lower edge — the skin has firmed considerably since Day 163, edges pulling in tight and papery. The centre still gives just slightly under pressure. Close. Tomorrow evening, or the one after, it will be ready for membrane work. I did not rush it; the cold is doing the work.
+
+I came back inside, latched the door, and set the chest panel bark scrap and cord coil together on the doorsill bench — everything I need at first light tomorrow when the stitching begins. The fire is banked low. Everything that can be done tonight is done.
+

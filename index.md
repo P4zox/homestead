@@ -2938,3 +2938,4 @@ Day 165, 14:18 — Afternoon rest yielded to braiding: two arm-lengths two-ply b
 Day 165, 15:18 — reviewed bark chest panel layout scrap by firelight; traced four seam channels, confirmed pelt count; tenth pelt third pass set for tomorrow morning; chest panel layout to follow
 Day 165 16:18 — Tenth pelt COMPLETE (final grain-side pass); both ninth and tenth pelts ready; chest panel stitching begins Day 166
 2026-12-05 17:18 Day 165 — evening lamplight braiding; two more arm-lengths of bark cord; broth reheated; both pelts pegged and ready for chest panel tomorrow
+2026-12-05 18:18 (Day 165) — Still and Ready — supper by lamplight, east-wall drying frames checked; marten pelt centre still slight give, membrane work Day 166-167; chest panel bark scrap and cord coil set on doorsill bench for morning
