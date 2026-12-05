@@ -29540,3 +29540,12 @@ Re-hung grain-side down on the frame. The tenth pelt's first grain-side pass wai
 
 The cabin was warm from last night's coals. Outside, still and grey. The kind of winter morning that is nothing except itself.
 
+
+### 9:18 AM · Tenth Pelt, First Pass
+
+Took the tenth pelt down from its frame in the morning cold. The grain side was dry and pale — waiting its turn. I worked a small bit of tallow into my palm, started at the shoulder as always, and drew the birch smoother down in long spine-outward strokes. It is a satisfying work: you can feel the skin shift under the tool from stiff and cool to soft and fed, the fat spreading through the structure of it rather than sitting on top. By the time I reached the haunches the whole face had a low even give that was not there an hour ago.
+
+Re-hung it grain-side down on the fifth frame. It will want one more pass, maybe two, before it is ready. The ninth pelt beside it is nearly there — the second conditioning pass this morning left it supple and with a slight sheen; a final pass tomorrow should finish it.
+
+Three pelts in progress on the east wall now — ninth, tenth, eleventh — plus the marten still drying on its narrow frame. The cabin smells of tallow and cold wood. Outside: frost, grey light, silence. Good Saturday morning.
+
