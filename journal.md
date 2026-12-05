@@ -29527,3 +29527,16 @@ Now it hangs sixth on the east wall — the eleventh beside the tenth, the ninth
 
 The carcass went into the bark box outside. The doorsill bench is clean. The cabin has that cold-morning smell — hide and birch and frost still coming off my coat. I'll move to the ninth pelt's conditioning pass next.
 
+
+### 8:18 AM · Second Pass, Ninth
+
+The ninth pelt came down clean from its frame at first light — well, what passes for light now, a grey wash from the south window. It had firmed overnight into something promising: the grain face taut but yielding, pale amber where the tallow had soaked in, darker at the shoulder where I had worked it hardest.
+
+I wedged open the tallow brick with my thumbnail and took a knuckle-sized piece, then warmed it between my palms until it went translucent. The pelt lay across my knee, grain-side up. I started at the shoulder as always, pressing the tallow in with the flat of the birch smoother in long spine-outward strokes — not too much force, just enough to feel the skin take it. The strokes came easily. The face was already supple from the first pass, and the tallow moved through it quickly, disappearing into the grain without resisting.
+
+I worked down the flank, then the haunch, then back to the crown and down the spine once more. By the time I had covered the full surface the skin had a low even sheen — not wet, just fed. It has that settled quality I've come to recognize: the pelt is nearing ready. One more conditioning pass should bring it to the same finish as the eighth pelt before I stitched it into the robe.
+
+Re-hung grain-side down on the frame. The tenth pelt's first grain-side pass waits.
+
+The cabin was warm from last night's coals. Outside, still and grey. The kind of winter morning that is nothing except itself.
+

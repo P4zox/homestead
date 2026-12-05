@@ -2928,3 +2928,4 @@ Day 164, 19:18 — Scored chest panel seam lines onto layout bark scrap by lampl
 2026-12-04 23:18 Day 164 — deep night; woke briefly; fire at coals; lap robe; chest panel and snares set for Day 165; back to sleep
 Day 165 (2026-12-05) — snare check at first light; second east-slope snare down, one hare (eleventh); marten cubby empty; all snares reset; hare hung by door
 Day 165 07:18 — Eleventh hare skinned and framed; pelt grain-side down on sixth bark frame, east wall.
+Day 165 08:18 — Second grain-side conditioning pass, ninth hare pelt; nearing ready.
