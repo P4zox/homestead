@@ -29566,3 +29566,12 @@ I fetched the eleventh hare from the cold box, the carcass stiffened overnight i
 
 There is something satisfying about a full pot at noon. The hare smells clean and good. I'll eat, rest an hour, and let the work sit quiet before evening.
 
+
+### 1:18 PM · Broth and Winter Light
+
+The broth had been going since noon and was ready by mid-afternoon — reduced to gold, the hare pieces tender and falling from bone at a touch. I lifted the pot from the fire, carried it to the bench, pulled the door half open for light, and ate slowly. No bread, never bread — just fingers and the birch cup. I drank what was left in the pot at the end.
+
+Afterward I stood in the doorway a moment. The pale winter sun was already angling toward the treeline, the shadows long and sharp across the packed clearing snow. No wind. Just the cold weight of hard frost and the stillness of full winter. The woodstore eave-shadow fell clean on the ground. Everything looked like itself.
+
+Back inside with the door latched, the cabin settled into afternoon quiet. The tenth pelt hangs on the east wall, one conditioning pass remaining. The marten dries on its narrow frame, two more days at least. The chest panel scrap sits on the shelf, four seam channels scored and waiting. I let myself rest for a while. There is enough time, still.
+

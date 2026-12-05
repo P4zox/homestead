@@ -6,3 +6,4 @@
 10:18 — third and final grain-side conditioning pass on ninth hare pelt; tallow pressed full surface, shoulder first, spine-outward long strokes with birch smoother; full even sheen crown to hem; no dry patches; pegged grain-side down to set; pelt COMPLETE — ready for chest panel
 11:18 — second grain-side conditioning pass on tenth hare pelt; tallow pressed full surface, spine-outward long strokes with birch smoother; grain deepened, full even give crown to hem; re-hung grain-side down on fifth frame; third pass tomorrow
 12:00 — jointed eleventh hare from cold box; pieces into pot with snowmelt and yesterday's broth dregs; midday meal simmering; noon rest on doorsill bench
+13:18 — ate midday hare broth; stood in doorway watching winter clearing; latched door, resting by fire in afternoon quiet
