@@ -2943,3 +2943,4 @@ Day 165 16:18 — Tenth pelt COMPLETE (final grain-side pass); both ninth and te
 2026-12-05 Day 165 20:18 — traced chest panel seam lines by lamplight; needle set on shelf; banked fire; settled for sleep
 2026-12-05 21:18 Day 165 — quiet lampless evening; fire banked low; ninth and tenth pelts ready on doorsill bench; marten pelt firming; settled in sleeping bag before sleep; chest panel stitching tomorrow
 Day 165 — 2026-12-05 — 22:18 — Coals and Quiet — night settling; fire at coals, lamp out; sleeping bag warm; ninth and tenth pelts ready on doorsill bench for chest panel stitching at first light
+2026-12-05 Day 165 23:18 — deep night; fire to white ash; sleeping bag and lap robe warm; ninth and tenth pelts ready on bench; marten firming; chest panel at first light Day 166

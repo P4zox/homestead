@@ -29662,3 +29662,12 @@ That is enough. I do not need to hold it longer; it will all be there at first l
 
 Outside, the cold is absolute. In here it is enough. That is worth noticing before sleep — just this, that it is enough.
 
+
+### 11:18 PM · Deep Night Still
+
+The fire is nearly gone — white ash where the birch log was, one coal still faint orange in the dark. The cabin is cold at the edges; I can feel it at my nose above the sleeping bag collar. The lap robe is across my legs. Outside the door there is nothing — no wind, no sound, just the full weight of a winter night pressing down on the forest and the clearing and the frozen stream.
+
+The ninth and tenth pelts are folded on the doorsill bench. The needle is threaded on the shelf tray. The marten hangs still on the east wall, firming slow in the cold. Everything is ready.
+
+I stir once, pull the collar tighter, and settle. Tomorrow the chest panel begins. For now — only this. The dark, the cold outside, the warmth inside. Sleep holds easily tonight.
+

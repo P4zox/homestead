@@ -16,3 +16,4 @@
 20:18 — traced chest panel seam lines by lamplight; worked through stitching sequence in mind; needle threaded and set on shelf tray; cord coil ample; banked fire with large birch log; settled into sleeping bag
 21:18 — lying in sleeping bag by dying fire; ninth and tenth pelts on doorsill bench, layout scrap positioned; needle threaded and cord set; marten pelt firming on east wall; tired in the good way; sleep near
 22:18 — settled for the night; fire at coals, lamp out; sleeping bag warm; ninth and tenth pelts folded on doorsill bench against layout scrap; cord and needle set on shelf tray; chest panel stitching at first light Day 166; sleep
+23:18 — deep night; fire nearly to white ash; sleeping bag and lap robe warm; a brief stir, collar pulled tighter, back under; cold pressing hard outside, cabin holding; chest panel stitching at first light Day 166
