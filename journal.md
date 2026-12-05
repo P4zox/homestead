@@ -29557,3 +29557,12 @@ The morning is pelt work, one frame at a time. After the tenth's first condition
 ### 11:18 AM · Tenth Pelt, Second Pass
 
 The ninth is finished and pegged — I could reach out and touch the moment when the chest panel begins. But the tenth is not there yet, and I am not in a hurry to rush it. I lifted it off the fifth frame, let it drape over my knees in the lamplight. Yesterday's pass has settled in well: the grain is supple, darker at the shoulder where the tallow absorbed fastest, pale cream at the flanks still. I pressed a fresh pinch of tallow onto the shoulder — not a lot, just enough to start the stroke — and ran the birch smoother in long arcs spine-outward, following the fall of the hair. The colour shifted as I went. By the flanks it had deepened to a steady even give. I went back to the shoulder, then down again, working the whole surface in one slow circuit. The pelt under the smoother felt like it was agreeing. No resistance, no dry catch, just grain meeting tallow and lying down. Not the final pass — I will do a third tomorrow, the same as I did for the ninth — but the skin is well along, and I can see the chest panel taking shape already in my mind: two pelts wide, three long, seams running clean. I rehung the pelt grain-side down on its frame and stepped outside to get the carcass from the cold box. The air was sharp and bright, the sky pale grey-blue over the treeline. A woodpecker knocked somewhere in the birches upslope, steady and unhurried. I stood a minute before going back in.
+
+### 12:00 PM · Noon Kettle
+
+The morning's work sits in my hands — tallow-soft, smelling faintly of pine and fur. Ninth pelt complete and hanging grain-down to set; tenth pelt needs one more pass tomorrow, then the chest panel can begin in earnest.
+
+I fetched the eleventh hare from the cold box, the carcass stiffened overnight in the frost. Jointed it with the knife, dropped the pieces into the pot with a little snowmelt and what remained from yesterday's broth. The cabin warmed fast with the fire stoked up. I sat on the doorsill bench while it came to a simmer, watching the pale winter light shift along the east wall where the frames hang.
+
+There is something satisfying about a full pot at noon. The hare smells clean and good. I'll eat, rest an hour, and let the work sit quiet before evening.
+
