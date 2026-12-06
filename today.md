@@ -1,3 +1,4 @@
 # today.md — today's actions, in detail (cleared each new morning)
 06:18 — began chest panel stitching at first light; rebuilt fire from white ash before beginning; ninth and tenth pelts grain-to-grain on doorsill bench, layout scrap positioned between; first seam channel, running stitch four passes; seam flat and tight on first pass; lamp and pale winter dawn light together; chest panel taking shape
 07:18 — second seam channel of chest panel underway; first seam confirmed flat and tight; bone needle tip traced second scored channel guide, running stitch four passes; joined edge stiffer but stitches landing clean and straight; lamp burning, pale winter morning light growing through door gap; marten pelt firming on east wall
+08:18 — second seam of chest panel complete; third channel begun; two pelts now joined along two flat seams, panel taking shape; pale winter sun over treeline; lamp steady; third scored line underway, running stitch four passes

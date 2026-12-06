@@ -29696,3 +29696,12 @@ The two pelts are heavier now, joined along one edge, and I have to hold them di
 
 Outside the frost is absolute. The birches stand bare against that pale high sky. Inside: lamp, low fire, the quiet sound of cord pulling through bark-pierced hide. The marten pelt is firming on its frame on the east wall and I will check it properly later. For now, the needle goes in again. Good work for a cold morning.
 
+
+### 8:18 AM · Third Channel, Quiet Work
+
+The second seam finished just as the morning light shifted — that moment when the pale sun clears the treeline and the cabin fills with something cooler and cleaner than lamplight. I ran the last pass, knotted it off, and smoothed the seam flat with my thumb. Two channels done. The panel is taking its shape.
+
+The third scored line sits two fingers below the second. I positioned the bone needle at the start of it and held still a moment before pulling through. There is something in the repetition of this work — the same motion, the same tension, the same spacing — that settles the mind. Not emptying it. More like it finds its own level, like water.
+
+Outside, the frost is still absolute, the air sharp. I can hear nothing except the fire ticking behind me and the sound of the thread drawing through. The marten pelt is firming on the east wall. The eleventh hare pelt still drying. Everything moves at its own pace. So does the chest panel.
+
