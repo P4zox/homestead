@@ -29753,3 +29753,11 @@ I noticed how still it was working at the doorsill in the winter noon. No wind, 
 ### 1:18 PM · Panel Against Vest
 
 The chest panel has been sitting folded on the doorsill bench since ten oclock,
+### 2:18 PM · Right Side Closes
+
+The left side sat firm through the morning's work and the snare walk. I turned the vest to bring the right collar-point forward and began the matching seam — needle through panel and vest together, running stitch four passes, collar-point out to shoulder. The pale winter sun had swung past treeline and lay low and sideways through the door gap, throwing long shadows across the doorsill bench. Good light for seeing the needle tip, as long as I kept my hands from blocking it.
+
+The stitches landed even. By the time I reached the shoulder the right top seam matched the left — flat, four passes, panel lying clean against the vest face. The chest panel is now pinned along its full top edge. The side seams remain, working down from each armhole, but the panel no longer shifts when I set the vest down. It stays. I can feel the weight of it differently now — not bulk added onto the front, but something that belongs there.
+
+The marten pelt on the east wall is firming well. Tomorrow or the day after I should be able to begin membrane work on it.
+
