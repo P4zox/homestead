@@ -29793,3 +29793,7 @@ The vest is done. Really done — not just finished but improved on itself, anot
 
 I hung it on the south wall peg beside the collar wrap and stepped back. The fire was low and steady. Outside the cold was absolute, full dark already. Inside: lamp, fire, the smell of tallow, a finished vest. Tomorrow the marten pelt will be ready for membrane work.
 
+
+### 6:18 PM · Liver by Lamplight
+
+The vest with its chest panel is hanging on the south wall peg behind me and I have not taken my eyes off the fire for the last half hour. The cabin has been dark outside since well before five — that low-sky winter dark that feels complete, not gradual — and the lamp is making its orange gold over the walls and rafters. I brought the liver and kidneys out of the birch bowl and set them in the pan above the coals, and while they cooked I sat on the doorsill bench and did nothing. Just sat. The smell came up good and fast: hare liver is dark meat, metallic and rich in a way that cuts the cold right out of the air. I ate with broth I had warming in the second cup, and the whole meal was done in maybe ten minutes. But it was an honest ten minutes — a full day of work finished ahead of me, supper eaten, lamp burning low. The vest will be there tomorrow. So will the marten pelt, which needs careful membrane work at first light. Tonight I want nothing harder than banking the fire and lying down. It was a full day.
