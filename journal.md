@@ -29848,3 +29848,10 @@ I took the bone awl and began at the shoulder — edge held low, pressure steady
 
 Outside, the frost is absolute. The world is white and still. Inside, the fire builds warmth, the lamp unlit — there is enough grey light through the door gap to see by. The vest with its chest panel hangs on the south wall peg behind me. Cold-kit complete, and now this: the marten pelt beginning its last stage.
 
+
+### 7:00 AM · Marten Membrane, Midway
+
+The fire has settled into steady coals and the cabin holds its warmth well. I have been at the marten pelt since first light — the bone awl moving in long clean strokes, shoulder toward haunch, the membrane pulling away in pale strips. By this hour the near half is clear: the skin below the scraping shows smooth and dense, the kind of pelt that will finish close and fine. The marten is narrower than a hare, the skin more delicate in places, and I work slowly, letting the awl find each layer rather than forcing it. I can feel through the handle when I am pulling true and when I am skating shallow. The difference matters.
+
+The winter morning light comes in slanted through the gap above the door, just enough. Outside the clearing is still and hard with frost, the treeline standing dark against a pale high sky. No wind. I am not in a hurry. The marten earned this care.
+
