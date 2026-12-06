@@ -29769,3 +29769,14 @@ I worked slowly in the slant of winter sun from the door gap. The light is low e
 
 The fire is banked and steady. The liver and kidneys are still in the birch bowl, waiting for evening. The marten pelt on the east wall has firmed further today; I pressed a thumb against it on my way back from the snare check and it held the pressure without give. Tomorrow or the day after for membrane work, perhaps. But first the vest. The right side seam remains, then the chest panel will be fully attached, and the vest will be a different thing than it was this morning.
 
+
+### 4:18 PM · Seam to the Hem
+
+The afternoon light was still holding at the door gap — that low winter angle that skims almost flat across the floor. I had thought it was done when I banked the fire at three, but it was not. I picked up the bone needle where I had left it threaded, found the last stitch at elbow level, and kept going.
+
+Elbow to hip, hip to hem. Running stitch, four passes, the same cadence held all day. The panel pulls flush against the vest. Left side seam: complete.
+
+That leaves only the right side seam, and then the chest panel will be fully attached — the two pelts of the panel doubling the front face, the whole vest heavier and warmer. I might do it tonight by lamplight if the right seam is short enough, or at first light tomorrow.
+
+The fire is low and steady. The marten pelt firms on its frame against the east wall. Outside, the bark box holds tomorrow's meat. Everything is where it should be.
+
