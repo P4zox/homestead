@@ -29716,3 +29716,12 @@ The panel is stiffening with each pass. It no longer folds the way a single pelt
 
 The marten pelt on the east wall is firming well. The eleventh hare is still drying — another day or two before membrane work begins. The fourth channel is scored and waiting in the bark scrap. One more run and the chest panel will be a finished piece, ready to stitch into the vest front.
 
+
+### 10:18 AM · Last Seam
+
+Four passes of running stitch, the same as every seam before it, and the needle came through the final hole and there was nothing left to do. I set down the bone needle and held the chest panel up against the door gap — winter pale light on two joined pelts, four seams running clean and parallel across the grain, panel stiff and solid, matching the bark layout scrap almost exactly. I pressed my thumb along the fourth seam and felt no give. The stitches landed as straight as I have managed.
+
+This is the chest piece for the vest. The lap robe is already in use; the collar wrap and marten collar are worn. The chest panel has been a long project — ninth and tenth pelts conditioned over days, the layout scrap scored and re-scored, cord braided in evening sessions going back nearly a week. It is done now. I folded it grain-side out and set it on the doorsill bench beside the bark layout scrap.
+
+The marten pelt is firming on the east wall, membrane still pale. The eleventh hare pelt is drying beside it. Outside the door gap the sun is well over the treeline now, low and white, casting long tree shadows across the frost. The lamp has been out since nine. The fire ticks quietly. I should eat something and check the snares before afternoon fades.
+
