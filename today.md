@@ -6,3 +6,4 @@
 10:18 — fourth and final seam channel of chest panel complete; running stitch four passes; all four seams flat and tight; panel matches layout scrap; folded grain-side out on doorsill bench; chest panel COMPLETE
 11:18 — stepped out after completing chest panel; checked all three snares in still cold air; first and third snares empty; second east-slope snare had one hare; all three reset; hare in bark box outside door
 12:18 — skinned the morning hare at the doorsill board; pelt stretched membrane-side out on bark frame, east wall (twelfth hare pelt, drying); liver and kidneys in birch bowl for tonight; jointed legs and loin in bark box outside for tomorrow's broth
+13:18 — brought vest and chest panel to doorsill bench; laid panel grain-to-grain over vest front face, collar and shoulder slopes aligned; began top attachment — running stitch four passes, collar-point to shoulder, left side; seam flat and tight; vest growing heavier with the panel

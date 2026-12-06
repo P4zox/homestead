@@ -29749,3 +29749,7 @@ The carcass I portioned at the board: liver and kidneys into the birch bowl for 
 
 I noticed how still it was working at the doorsill in the winter noon. No wind, no birds — just the faint creak of the woodstore eave-load settling and the smell of raw fur on cold air. The chest panel is folded behind me on the bench, finished and waiting. Everything this morning has been quiet, deliberate work. I am not hurrying anything.
 
+
+### 1:18 PM · Panel Against Vest
+
+The chest panel has been sitting folded on the doorsill bench since ten oclock,
