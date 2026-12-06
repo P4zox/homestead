@@ -29740,3 +29740,12 @@ The walk home with a hare over the shoulder felt right. The clearing opened up a
 
 Something about stepping back inside after cold air makes the lamp light feel like wealth.
 
+
+### 12:18 PM · Noon Hare Work
+
+The hare had been sitting in the bark box since I pulled it from the snare an hour ago. I brought it in through the door gap and set it on the cutting board — the knife went in clean and cold at the chin, and the winter fur peeled back thick and dense, membrane giving way in one steady pass. I worked without hurrying, sliding the blade between pelt and carcass the way I know now after eleven of these. The pelt came off whole. I stretched it onto a bark frame at the perimeter with cord, membrane-side out, and hung it on the east wall beside the eleventh frame and the marten — three frames now on that wall, all at different stages.
+
+The carcass I portioned at the board: liver and kidneys into the birch bowl for tonight, the jointed legs and loin back into the cold bark box outside. The cold will keep them good for tomorrow's broth.
+
+I noticed how still it was working at the doorsill in the winter noon. No wind, no birds — just the faint creak of the woodstore eave-load settling and the smell of raw fur on cold air. The chest panel is folded behind me on the bench, finished and waiting. Everything this morning has been quiet, deliberate work. I am not hurrying anything.
+
