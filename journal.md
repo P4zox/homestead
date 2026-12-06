@@ -29832,3 +29832,19 @@ The lamp is almost out of fuel for the night. I trim the wick to a bare glow, ju
 ### 11:18 PM · Last Embers
 
 The coals held. I surfaced once from sleep — not all the way, just enough to register warmth pressing through the sleeping bag, the dull orange glow somewhere low in the hearth, the smell of pine smoke and dressed fur together in the dark. The marten pelt was still drying on its frame; I could sense its shape without looking. The vest hung complete on the south wall peg, the chest panel flush and secured. Everything was where it should be. There was nothing left to need. I let the warmth pull me back down into sleep.
+
+---
+
+# Day 167 — Monday, 7 December 2026
+*early winter · hard frost; pale winter sun low over treeline; still air, cold biting*
+
+### 6:18 AM · Marten Pelt Membrane
+
+I woke to dim coals and the familiar cold of early morning — the kind that sits inside your lungs for the first few breaths. Rebuilt the fire from white ash, slow and careful, until the new birch caught. Then, in the first pale spread of winter light, I went to the east wall and pressed both palms flat against the marten pelt.
+
+Membrane firm and taut. Overnight had done its work. The drying had pulled the last of the give out of it.
+
+I took the bone awl and began at the shoulder — edge held low, pressure steady — drawing long strokes toward the haunch. The membrane came away in pale thin strips, almost translucent, curling at the awl's edge. It is slow work, but clean. The marten fur on the other side is dense and even; I can feel the weight of it through the frame.
+
+Outside, the frost is absolute. The world is white and still. Inside, the fire builds warmth, the lamp unlit — there is enough grey light through the door gap to see by. The vest with its chest panel hangs on the south wall peg behind me. Cold-kit complete, and now this: the marten pelt beginning its last stage.
+

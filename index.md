@@ -2962,3 +2962,4 @@ Day 166, 20:18 — evening: checked marten pelt by lamplight; membrane firm and 
 2026-12-06 21:18 Day 166 — final lamp check of pelt frames; marten pelt nearly membrane-ready; full cold kit complete on south wall; settled toward sleep
 2026-12-06 22:18 Day 166 — lamp trimmed to last glow; slipped into sleeping bag with vest complete on south wall peg, marten pelt drying; settling to sleep
 2026-12-06 23:18 Day 166 — night's last tick; surfaced briefly in sleep; coals holding, cabin warm; marten pelt drying; vest with chest panel complete; returned to deep sleep
+Day 167 — 2026-12-07 Mon — 06:18 marten pelt membrane work begun; vest with chest panel complete on south wall peg
