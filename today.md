@@ -16,3 +16,4 @@
 19:18 — braided bark cord by lamplight; vest with chest panel complete on south wall peg behind me; marten pelt firming on east wall for first-light membrane work tomorrow; cord coil growing; fire banked low; cabin warm; evening still and quiet
 20:18 — checked marten pelt by lamplight; pressed membrane at haunches and chest; firm and taut, touch of give at chest; nearly membrane-ready; a few more cord lengths braided; fire worked to coals; vest complete on south wall peg; settling toward sleep
 21:18 — sat with fire banked to coals; lamp burning low; checked pelt frames one final time — twelfth hare pelt drying even on east wall, marten pelt firm and nearly membrane-ready; vest with chest panel complete on south wall peg; full cold kit assembled; settling toward sleep in a warm cabin
+22:18 — trimmed lamp to last glow; lay down in sleeping bag with vest complete on south wall peg, marten pelt and twelfth hare pelt drying on east wall; coals at hearth; sleeping

@@ -2960,3 +2960,4 @@ Day 166 18:18 — cooked and ate liver and kidneys by lamplight; vest with chest
 2026-12-06 19:18 Day 166 — braided bark cord by lamplight; vest with chest panel complete on south wall peg; marten pelt firming for first-light membrane work tomorrow
 Day 166, 20:18 — evening: checked marten pelt by lamplight; membrane firm and taut, nearly membrane-ready; a few more cord lengths braided; fire worked to coals; settling toward sleep.
 2026-12-06 21:18 Day 166 — final lamp check of pelt frames; marten pelt nearly membrane-ready; full cold kit complete on south wall; settled toward sleep
+2026-12-06 22:18 Day 166 — lamp trimmed to last glow; slipped into sleeping bag with vest complete on south wall peg, marten pelt drying; settling to sleep
