@@ -29725,3 +29725,18 @@ This is the chest piece for the vest. The lap robe is already in use; the collar
 
 The marten pelt is firming on the east wall, membrane still pale. The eleventh hare pelt is drying beside it. Outside the door gap the sun is well over the treeline now, low and white, casting long tree shadows across the frost. The lamp has been out since nine. The fire ticks quietly. I should eat something and check the snares before afternoon fades.
 
+
+### 11:18 AM · Snares, Cold Air
+
+The chest panel sat folded grain-side out on the doorsill bench, solid and finished, and I found I had no next thing yet. That pause after a long piece of work — a few minutes where your hands go still and you just look at what you made. I looked. Four seams flat and tight, the bark layout scrap underneath it matching edge to edge. Good.
+
+Then I remembered the snares. Yesterday morning last — almost thirty hours. I pulled on mittens and hat, tucked the collar wrap against my neck, and stepped out into the cold.
+
+The air was something. Clear and hard and biting at the lungs, but the pale winter sun had climbed over the treeline and the light was white and clean across the frost-covered ground. My boots made a dry crunch with every step, the frost-grass stiff and crushed flat underfoot. No wind. The trees stood still as posts.
+
+First snare empty, loop undisturbed. Third snare empty, loop spring-taut and clean. The second east-slope snare had a hare — found it from ten paces by the dark shape against the white. A good-sized one. I freed it, reset the loop on firmer ground where the trail showed fresh, and started back.
+
+The walk home with a hare over the shoulder felt right. The clearing opened up ahead and the cabin looked settled in the landscape, the bark roof pale and the woodstore packed solid under the eave. I set the hare in the bark box outside the door and latched the box shut against any birds.
+
+Something about stepping back inside after cold air makes the lamp light feel like wealth.
+

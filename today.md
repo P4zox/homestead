@@ -4,3 +4,4 @@
 08:18 — second seam of chest panel complete; third channel begun; two pelts now joined along two flat seams, panel taking shape; pale winter sun over treeline; lamp steady; third scored line underway, running stitch four passes
 09:18 — third seam channel of chest panel complete; fourth and final seam channel remaining; panel taking clear shape with three seams run, stiffening and width matching bark layout scrap; pale winter sun through door gap; lamp extinguished, daylight sufficient; marten pelt firming on east wall; eleventh pelt still drying
 10:18 — fourth and final seam channel of chest panel complete; running stitch four passes; all four seams flat and tight; panel matches layout scrap; folded grain-side out on doorsill bench; chest panel COMPLETE
+11:18 — stepped out after completing chest panel; checked all three snares in still cold air; first and third snares empty; second east-slope snare had one hare; all three reset; hare in bark box outside door
