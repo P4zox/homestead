@@ -29828,3 +29828,7 @@ Outside, the frost is absolute and still. The pines will not move tonight. I wil
 
 The lamp is almost out of fuel for the night. I trim the wick to a bare glow, just enough to see the cabin by — the south wall peg where the vest hangs, full and heavy with the chest panel; the east wall where the marten pelt and twelfth hare pelt rest in the dark. Everything is in its place. I did not plan this day any particular way; I just kept stitching when there was stitching to do, and now the vest is whole. The chest panel covers collarbone to belly, four seams flat and tight. I will not fully understand what I have made until I put it on and walk into tomorrow morning's frost, but I know it is good work. I slip into the sleeping bag on the split-plank floor, coals shedding orange at the hearth. Outside the cabin it is deep winter. Inside it is mine, and warm, and enough.
 
+
+### 11:18 PM · Last Embers
+
+The coals held. I surfaced once from sleep — not all the way, just enough to register warmth pressing through the sleeping bag, the dull orange glow somewhere low in the hearth, the smell of pine smoke and dressed fur together in the dark. The marten pelt was still drying on its frame; I could sense its shape without looking. The vest hung complete on the south wall peg, the chest panel flush and secured. Everything was where it should be. There was nothing left to need. I let the warmth pull me back down into sleep.
