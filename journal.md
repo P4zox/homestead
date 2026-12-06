@@ -29806,3 +29806,11 @@ Now I am braiding cord by lamplight, two-ply bark lengths, the motion easy and f
 
 Frost absolute outside. The fire is banked low, the cabin holding its warmth. Full dark came early as it does now — by half-past five the treeline swallowed the last light. Inside there is the lamp, the cord running through my fingers, the quiet. A good kind of quiet. The kind that follows a day where the thing you set out to do actually got done.
 
+
+### 8:00 PM · Marten at Lamplight
+
+Lamp burning. I lifted the marten pelt from its frame—not to remove it, just to feel it, pressing my knuckle into the membrane where the haunches were thickest. The skin has firmed well, dried surface taut and pale under the lamp's reach. Still a touch of give at the chest where the pelt is widest, but by morning it should be even and ready for the awl. I ran a thumb along the edge seam where fur meets hide and it sat firm under my hand.
+
+The vest hangs on the south wall behind me, chest panel and all. I've been looking at it all evening without quite believing it's done. It has weight now—proper weight, the kind you feel when you lift it, not just the layers of a garment but everything that went into it, all the mornings and lamplight hours.
+
+I braided a few more cord lengths, let the fire work down to coals, and sat there not quite ready to sleep. Outside the frost is absolute. I'll bank the fire before lying down, and tomorrow at first light I'll bring the marten pelt to the board.
