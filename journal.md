@@ -29761,3 +29761,11 @@ The stitches landed even. By the time I reached the shoulder the right top seam 
 
 The marten pelt on the east wall is firming well. Tomorrow or the day after I should be able to begin membrane work on it.
 
+### 3:18 PM · Left Seam Running
+
+The vest lay across my knees for most of the afternoon, chest panel folded grain-to-grain over its front face. The top seam had pulled everything into position — shoulder to collar point, both sides, flat and tight. Now the left side seam: armhole edge down to hem, the panel's weight finally beginning to feel like it belongs to the vest and not just resting against it.
+
+I worked slowly in the slant of winter sun from the door gap. The light is low even at mid-afternoon now, throwing long pale bars across the floor. Each stitch landed clean into the scored channel on the bark layout scrap's guide. Running stitch, four passes. The seam is half done — shoulder to elbow level — before the light started to drop and I let my hand rest.
+
+The fire is banked and steady. The liver and kidneys are still in the birch bowl, waiting for evening. The marten pelt on the east wall has firmed further today; I pressed a thumb against it on my way back from the snare check and it held the pressure without give. Tomorrow or the day after for membrane work, perhaps. But first the vest. The right side seam remains, then the chest panel will be fully attached, and the vest will be a different thing than it was this morning.
+
