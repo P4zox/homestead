@@ -29780,3 +29780,16 @@ That leaves only the right side seam, and then the chest panel will be fully att
 
 The fire is low and steady. The marten pelt firms on its frame against the east wall. Outside, the bark box holds tomorrow's meat. Everything is where it should be.
 
+
+### 5:18 PM · Last Seam
+
+The light was nearly gone when I turned to the right side. I lit the lamp early — winter dark comes fast — and settled on the bench with the vest across my knees. The chest panel hung from the left seam, grain-side out, already catching the shape of a finished thing.
+
+I found the armhole with my thumb and set the needle at the shoulder. Running stitch, four passes. The vest leather is old-soft now; the needle moves through without catching. The panel followed the seam line down without puckering, the edge lying flat against the vest body all the way to the hem.
+
+By the time I knotted off, the lamp was the only light. I pressed the seam flat and lifted the vest to look at it whole. The chest panel sits flush — grain matching grain, seams tight, no gaps. When I hold it against my chest the panel covers collarbone to belly, edge to edge.
+
+The vest is done. Really done — not just finished but improved on itself, another layer against the cold.
+
+I hung it on the south wall peg beside the collar wrap and stepped back. The fire was low and steady. Outside the cold was absolute, full dark already. Inside: lamp, fire, the smell of tallow, a finished vest. Tomorrow the marten pelt will be ready for membrane work.
+

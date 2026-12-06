@@ -10,3 +10,5 @@
 14:18 — continued chest panel attachment at doorsill bench; right side of top seam run collar-point to shoulder, running stitch four passes; top seam complete both sides; panel pinned along full top edge, flat and secure; side seams remaining
 15:18 — began left side seam attachment of chest panel to vest; armhole-down, running stitch four passes; seam half done shoulder to elbow level before afternoon light dropped; fire banked; marten pelt firming further on east wall
 16:18 — continued left side seam from elbow to hem; running stitch four passes; seam flat and tight to hem; left side seam COMPLETE; right side seam remaining
+
+17:18 — began and completed right side seam of chest panel attachment; found armhole by lamplight; running stitch four passes shoulder to hem; seam flat and tight full length; chest panel attachment COMPLETE — all four seams done; vest lifted and checked whole; panel covers collarbone to belly, flush and secure; vest with chest panel COMPLETE; hung on south wall peg

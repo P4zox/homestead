@@ -2955,3 +2955,4 @@ Day 166 12:18 — skinned morning hare; twelfth pelt framed east wall; liver and
 2026-12-06 14:18 — Day 166 — completed top seam right side of chest panel attachment; both sides of top edge now pinned flat to vest
 2026-12-06 Day 166 15:18 — left side seam of chest panel begun, half done shoulder-to-elbow before afternoon light dropped; marten pelt firming on east wall
 Day 166, 2026-12-06, 16:18 — left side seam of chest panel attachment complete (elbow to hem); right side seam remaining
+2026-12-06 Day 166 17:18 — Right side seam of chest panel complete; vest with full chest panel COMPLETE; hung on south wall peg; lamp lit, full dark outside
