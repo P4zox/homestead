@@ -29797,3 +29797,12 @@ I hung it on the south wall peg beside the collar wrap and stepped back. The fir
 ### 6:18 PM · Liver by Lamplight
 
 The vest with its chest panel is hanging on the south wall peg behind me and I have not taken my eyes off the fire for the last half hour. The cabin has been dark outside since well before five — that low-sky winter dark that feels complete, not gradual — and the lamp is making its orange gold over the walls and rafters. I brought the liver and kidneys out of the birch bowl and set them in the pan above the coals, and while they cooked I sat on the doorsill bench and did nothing. Just sat. The smell came up good and fast: hare liver is dark meat, metallic and rich in a way that cuts the cold right out of the air. I ate with broth I had warming in the second cup, and the whole meal was done in maybe ten minutes. But it was an honest ten minutes — a full day of work finished ahead of me, supper eaten, lamp burning low. The vest will be there tomorrow. So will the marten pelt, which needs careful membrane work at first light. Tonight I want nothing harder than banking the fire and lying down. It was a full day.
+
+### 7:18 PM · Lamp and Still Air
+
+The vest hangs on the south wall peg behind me, complete. I keep glancing at it — the chest panel flush and secure from collarbone to belly, all four seams lying flat, the grain side catching the lamp. It is finished. After supper I sat with that for a little while and let it be enough.
+
+Now I am braiding cord by lamplight, two-ply bark lengths, the motion easy and familiar. The coil was ample for the chest panel stitching but it costs nothing to build stock. Tomorrow I will start on the marten pelt — membrane work at first light, scraping careful and slow to get it thin and even. The twelfth hare pelt is still drying on its frame beside it; both pelts tending themselves until morning.
+
+Frost absolute outside. The fire is banked low, the cabin holding its warmth. Full dark came early as it does now — by half-past five the treeline swallowed the last light. Inside there is the lamp, the cord running through my fingers, the quiet. A good kind of quiet. The kind that follows a day where the thing you set out to do actually got done.
+

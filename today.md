@@ -13,3 +13,4 @@
 
 17:18 — began and completed right side seam of chest panel attachment; found armhole by lamplight; running stitch four passes shoulder to hem; seam flat and tight full length; chest panel attachment COMPLETE — all four seams done; vest lifted and checked whole; panel covers collarbone to belly, flush and secure; vest with chest panel COMPLETE; hung on south wall peg
 18:18 — cooked and ate liver and kidneys by lamplight; hare liver dark and rich with broth; sat on doorsill bench while pan heated; vest complete on south wall peg behind me; banked fire; marten pelt firming on east wall for first-light membrane work tomorrow
+19:18 — braided bark cord by lamplight; vest with chest panel complete on south wall peg behind me; marten pelt firming on east wall for first-light membrane work tomorrow; cord coil growing; fire banked low; cabin warm; evening still and quiet
