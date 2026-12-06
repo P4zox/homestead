@@ -29705,3 +29705,14 @@ The third scored line sits two fingers below the second. I positioned the bone n
 
 Outside, the frost is still absolute, the air sharp. I can hear nothing except the fire ticking behind me and the sound of the thread drawing through. The marten pelt is firming on the east wall. The eleventh hare pelt still drying. Everything moves at its own pace. So does the chest panel.
 
+
+### 9:18 AM · Third Seam, Done
+
+The pale winter sun is fully up now, light coming flat and clear through the door gap — better for close work than the lamp-and-dawn mix I started with this morning. I have been at the chest panel since first light, and by mid-morning I have the third seam channel complete: running stitch, four passes, the needle tracing the scored guide line in the bark scrap without wavering.
+
+Three seams done. One remains.
+
+The panel is stiffening with each pass. It no longer folds the way a single pelt does — there is real body to it now, the two grain sides pressed flush and held fast, the edges aligned. When I lay it against the layout scrap, the shape is right: collar-to-hem, armhole-to-armhole, the chest piece beginning to announce itself in the joined fur. I pressed my palm across the face of it and felt the tension of three flat seams beneath. Good tension. The kind that holds through a winter.
+
+The marten pelt on the east wall is firming well. The eleventh hare is still drying — another day or two before membrane work begins. The fourth channel is scored and waiting in the bark scrap. One more run and the chest panel will be a finished piece, ready to stitch into the vest front.
+
