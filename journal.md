@@ -29814,3 +29814,12 @@ Lamp burning. I lifted the marten pelt from its frame—not to remove it, just t
 The vest hangs on the south wall behind me, chest panel and all. I've been looking at it all evening without quite believing it's done. It has weight now—proper weight, the kind you feel when you lift it, not just the layers of a garment but everything that went into it, all the mornings and lamplight hours.
 
 I braided a few more cord lengths, let the fire work down to coals, and sat there not quite ready to sleep. Outside the frost is absolute. I'll bank the fire before lying down, and tomorrow at first light I'll bring the marten pelt to the board.
+
+### 9:18 PM · Coals and Pelt Frames
+
+The fire is coals now, holding its warmth without asking anything of me. I let the lamp burn low while I did one final round of the pelt frames — the twelfth hare pelt still needs a day or two on the frame, drying even and steady on the east wall; the marten pelt pressing firm and taut, only the faintest give left at the chest. By first light it should be membrane-ready. I pressed it gently with two fingers and felt the resistance that means the work tomorrow will go well.
+
+The vest hangs on the south wall peg behind me, and I find myself glancing at it. Full chest panel now, four seams flat and tight. Vest, collar wrap, marten collar, mittens with wristbands, fur hat with marten ear covers, insoles, lap robe — the whole kit. I am genuinely warm this winter. That is not something I take for granted.
+
+Outside, the frost is absolute and still. The pines will not move tonight. I will bank the last of the fire and take this warmth to the sleeping bag, and wake to the marten pelt first thing.
+
