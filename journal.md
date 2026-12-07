@@ -29910,3 +29910,13 @@ I took it off the frame and laid it fur-down on the doorsill bench, weighted at 
 
 By mid-afternoon the membrane was clear and the pelt was back on its frame, grain-side down, stretched taut. It will finish drying through the last of the winter light. The marten pelt still holds its third tallow pass — I can see the slight sheen where the tallow sits at the surface, not yet sunk all the way in. Tomorrow morning it will be ready. For now the cabin is warm and both frames are doing their patient work on the east wall.
 
+### 4:18 PM · Marten, Nearly Done
+
+Three hours since I pressed the third coat in. I went to the east wall at four — the sky already pale and low, the sun a flat bar above the treeline before it drops behind the pines for good tonight. I pressed my thumb against the skin side of the marten pelt: no tackiness, no cool wet pull. Fully absorbed. All three passes in one day, and the skin has that warm-matte look across the whole surface, shoulder to haunch, no patch skipped.
+
+I ran the smoother over the grain side once more. Long strokes, spine outward. Nothing caught, no dry line, no resistance. The fur on the other side is thick and stands well. When I turned it briefly in the light — that low copper light only deep winter gives through the door gap — the guard hairs showed a reddish undertone I had not noticed before. Marten fur is different from hare. Denser in hand, warmer-looking somehow.
+
+I pegged it back skin-side out to set through the evening. By lamplight tonight I will know if it wants a fourth pass, or if three is enough. The hare pelts each held at three. The marten may do the same, or ask for more. I will see.
+
+Full dark in an hour. The fire is good. I will light the lamp before I need it.
+
