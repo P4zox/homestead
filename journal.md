@@ -29982,3 +29982,12 @@ I have been at this work all day and I am tired in the good way. Everything is i
 
 One final targeted haunch tallow pass in the morning. Then the trim strips can be cut. Then whatever comes next.
 
+
+### 11:18 PM · Night Quiet
+
+The fire is banked and breathing slowly under its coal. I spread my sleeping bag on the birch plank floor and climbed in, pulling the lap robe up over my legs. The lamp is too low to read by — not that there is anything to read — just the smallest orange point holding the dark. The cabin holds its warmth well tonight; I notice it the way you notice a thing that used to be uncertain and now is not. Outside the frost is absolute, the stream locked, the forest quiet past all breath.
+
+The marten pelt hangs fur-side out in the dark corner, the guard hairs catching nothing. Tomorrow: one last targeted tallow pass on the haunches, then the trim cutting begins. I have had the layout measured in my head since morning — two collar strips grain-aligned, four shorter cuff bands. The cord coil on the shelf is ready. All of it will be there at first light.
+
+I close my eyes. It is a good day to close your eyes on.
+

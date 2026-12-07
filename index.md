@@ -2978,3 +2978,4 @@ Day 167, 19:18 — Pressed palm to twelfth hare pelt on east wall frame; shoulde
 2026-12-07 Day 167 20:00 — Evening by firelight; planned marten trim cuts mentally — two collar strips, four cuff bands; grain-aligned layout traced; twelfth hare pelt shoulder still damp, finishing overnight
 Day 167 (2026-12-07) 21:18 — evening cord braiding by lamplight; marten trim cuts laid out for tomorrow; twelfth hare pelt finishing overnight on frame
 2026-12-07 Day 167 22:18 — banked fire for the night; marten pelt fur-side out on east wall; twelfth hare pelt finishing overnight on frame; preparing for sleep
+Day 167, 2026-12-07 23:18 — settled to sleep; fire banked, lamp out; marten pelt fur-side out for night; twelfth hare pelt drying overnight
