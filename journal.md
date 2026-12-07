@@ -29933,3 +29933,14 @@ One more tallow pass tomorrow, haunch-focused. By evening it should be fully con
 
 I re-hung the pelt fur-side out for the night. The twelfth hare is still drying on its frame beside it, nearly ready. Outside: still, cold, fully dark now. The fire is good; the lamp burns steady. This hour belongs to the warm and the quiet.
 
+
+### 6:18 PM · Lamp and Thread
+
+The lamp is burning steady and the fire has settled to a good orange hold. I pulled the cord coil from the shelf and sat down on the doorsill bench — that bark surface worn smooth from all these hours — and began braiding by lamplight. Two-ply, arm-length pulls, the motion almost thoughtless now. My hands know it.
+
+I found myself thinking about the marten. One more tallow pass at the haunches tomorrow morning and that pelt will be done — genuinely finished, not just progressing. I turned the question over in the quiet: what do I do with it then? It is the finest thing on my frames. Too good to cut carelessly. I think I will trim the collar and cuffs of the vest — not replace what is there, just frame it. A narrow band of dark marten along the collar edge, perhaps a strip at each mitten cuff above the wristbands. It would seal warmth at the gap points and add something the hare pelts cannot match: density, that darker reddish-brown, the guard hairs thick enough to close out any draw of air.
+
+The twelfth hare pelt is still drying on the east wall. By tomorrow it should be ready for its first tallow pass. Good. I want it in hand before I start cutting the marten — no rush, and patience here is not timidity but craft.
+
+Three lengths tonight. The coil is growing. Enough cord for whatever comes next.
+
