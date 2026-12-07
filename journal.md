@@ -29944,3 +29944,12 @@ The twelfth hare pelt is still drying on the east wall. By tomorrow it should be
 
 Three lengths tonight. The coil is growing. Enough cord for whatever comes next.
 
+
+### 7:18 PM · Twelfth Pelt, Evening Check
+
+The cabin is warm and dim, lamp throwing its usual steady amber on the rafters. After a full day of tallow work on the marten pelt — three passes run shoulder-to-haunch, the guard hairs now thick and reddish in the light — I crossed to the east wall and pressed a palm flat against the twelfth hare pelt on its frame.
+
+Still a touch of coolness in the thicker sections near the shoulder. The kind of slight resistance that means moisture is still working its way out, not quite finished. The haunch is nearly there — springy under my hand now rather than stiff — but I will leave it another night. Tomorrow morning it should be ready for the first conditioning pass.
+
+It was satisfying to hold the whole day in one thought: the marten pelt carried through every tallow stage, the twelfth pelt's membrane done cleanly by afternoon, the snares reset and waiting, the cord coil growing on the shelf. Everything in its proper order. The fire is burning low and even, the lamp needs no tending. Outside is fully dark and still.
+
