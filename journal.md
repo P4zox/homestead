@@ -29971,3 +29971,14 @@ I have been braiding most evenings this week. The cord coil is ample — more th
 
 The twelfth hare pelt is still drying on the east wall frame, shoulder running a little cool this evening. By morning it should be ready. Outside the dark is complete and the cold is hard. Inside: lamp, fire-smell, the row of pelts along the south wall, the lap robe folded on the bench. This is what I have made of this season. The cord grows in my hands and that is enough for tonight.
 
+
+### 10:18 PM · Fire Banked, Day Done
+
+The cabin has gone quiet around me. The cord coil sits full on the shelf beside the chest panel scrap — enough for the marten trim work and then some to spare. I set down the braiding, stretched my fingers, and took stock of the room by lamplight: marten pelt fur-side out against the east wall, guard hairs catching the orange light; twelfth hare pelt still on its frame at the far edge, the shoulder corner just beginning to feel dry to the touch. It will be ready by morning.
+
+I banked the fire — a solid bed of coals first, then three birch pieces laid across to catch slowly through the night. It should hold until first light, or close. The lamp I will let burn another half hour and then pinch. The sleeping bag is on the plank floor, the doorsill bench clear.
+
+I have been at this work all day and I am tired in the good way. Everything is in order. The vest with its finished chest panel hangs on the south wall peg; the full cold-weather kit is complete — vest, collar wrap, mittens, hat, insoles. The marten trim work tomorrow is not survival; it is something better than that. It is care past the edge of necessity, which is its own kind of contentment.
+
+One final targeted haunch tallow pass in the morning. Then the trim strips can be cut. Then whatever comes next.
+
