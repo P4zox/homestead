@@ -5,3 +5,4 @@
 09:18 — first grain-side tallow pass on marten pelt; pressed tallow into full skin side, spine-outward long strokes with birch smoother; pelt re-pegged on east wall frame to absorb
 10:18 — checked all three east-slope snares; all empty; fresh hare prints near first and second runs; second snare trigger nudged (something passed through); all three reset and restaked; walked back through still winter forest; marten pelt still absorbing first tallow pass on east wall frame
 11:18 — second grain-side tallow pass on marten pelt; skin side warm-matte, first tallow fully absorbed; pressed second pass shoulder-first, spine-outward long strokes with birch smoother; pelt re-pegged on east wall frame skin-side out to absorb
+12:18 — noon meal; brought hare portions (loin and legs) from bark box outside; roasted on flat hearthstones at fire's edge; ate on doorsill bench; marten pelt second tallow pass still absorbing on east wall frame; bark box now empty

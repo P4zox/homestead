@@ -29885,3 +29885,14 @@ The walk itself was worth it. The forest was very quiet. Pine boughs weighted wi
 
 The marten pelt had two hours to work the first tallow in. When I lifted it from the frame to check, the skin side had gone from slick to warm-matte — tallow absorbed, no wet shine left. The marten leather is different from hare: denser, with a closer grain, and it takes the tallow more slowly. I pressed a second pass in the same way — shoulder first, then down either side of the spine, long strokes pushing the tallow ahead of the smoother. The pelt softened another notch, that give-under-pressure you want in well-worked leather. Re-pegged it on the east wall frame, skin side out. By afternoon it should be ready for a third and final pass. The fire holds steady on the big birch rounds; the cabin is warm and still.
 
+
+### 12:19 PM · Noon Meal, Hare
+
+The second tallow pass still darkening the marten skin on the frame. The cabin holds warmth well this hour — birch rounds have burned down to a steady red heart of coals, good for slow cooking.
+
+I brought the hare portions in from the bark box outside. The lid rimed with frost, cold biting at my fingers through the mittens as I lifted it. The loin and both legs inside, still clean and pale from yesterday's work. I laid them on the flat hearthstones at the fire's edge, turning every few minutes with the handle of the wooden scoop. The smell rose slowly at first, then all at once — rich and particular, the smell of winter fat in a warm room.
+
+Ate on the doorsill bench at noon, bowl in my lap, the birch spoon warm in my hand. Outside through the half-open door: pale sun barely clearing the treeline, frost absolute on every surface, no sound except the soft crack of the fire settling. The marten pelt still absorbing behind me on its frame.
+
+It's good to have a warm noon meal. I don't always stop for it.
+

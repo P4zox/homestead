@@ -2968,3 +2968,4 @@ Day 167, 08:18 — finished marten pelt membrane work; full skin side cleared in
 2026-12-07 Day 167 09:18 — first grain-side tallow pass on marten pelt; skin side even and absorbing
 Day 167 10:18 — snares checked on east slope; all three empty but fresh hare sign on first and second runs; all reset
 2026-12-07 11:18 — Day 167 — second grain-side tallow pass on marten pelt; skin side warm-matte, first pass absorbed; second pass pressed shoulder-to-haunch; re-pegged to absorb
+2026-12-07 12:19 — Day 167 — Noon; cooked and ate hare portions (loin and legs) on hearthstones by fire; marten pelt second tallow pass still absorbing on east wall frame.
