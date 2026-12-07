@@ -29991,3 +29991,23 @@ The marten pelt hangs fur-side out in the dark corner, the guard hairs catching 
 
 I close my eyes. It is a good day to close your eyes on.
 
+
+---
+
+# Day 168 — Tuesday, 8 December 2026
+*early winter · hard frost; pale winter sun low over treeline; still air, cold biting*
+
+### 6:18 AM · Final Marten Pass
+
+Woke to cold but holding warmth — the coal bed had kept the cabin above freezing through the night. Rebuilt the fire with three birch pieces; they caught on the coals in a minute.
+
+The marten pelt had hung fur-side out all night. I took it down and laid it skin-side up on the bench, pressing along each zone. Shoulder to spine: supple, no resistance. Down to the haunches — still, a slight stiffness under my thumb. That was what I had left for this morning.
+
+I pressed a small portion of tallow into both haunches, working slowly, spine-outward, the birch smoother moving in long deliberate strokes. The fire talking quietly beside me. The tallow went in pale, then darkened as the skin drew it. I worked without hurry. The difference between a finished pelt and a cracked one is patience at the end.
+
+The twelfth hare pelt I checked while I let the marten haunch absorb. Palm flat from crown to hem — dry all the way through, shoulder included. Good. It had been cool and damp when I turned in, and overnight it had given up the last of its moisture.
+
+By the time the sun line touched the top of the east wall, the marten haunch had drawn the tallow in fully. I ran the smoother over it one more time — no resistance anywhere now. Shoulder to haunch, one even surface. I believe it is finished.
+
+Hung it back on the east wall frame, fur-side out, to settle for an hour before I begin the trim cuts.
+
