@@ -2972,3 +2972,4 @@ Day 167 10:18 — snares checked on east slope; all three empty but fresh hare s
 2026-12-07 13:18 Day 167 — third grain-side tallow pass on marten pelt; second pass fully absorbed; re-pegged on east wall frame to absorb through afternoon
 2026-12-07 14:18 Day 167 — twelfth hare pelt membrane cleared; grain-side down on frame to finish drying; marten pelt third tallow pass absorbing on east wall
 Day 167 16:18 — Marten pelt third tallow pass fully absorbed; smoother pass done; re-pegged skin-side out for evening; fourth pass assessment tonight by lamplight.
+Day 167, 17:00 — lit lamp at dusk; marten pelt assessed by lamplight — skin side supple shoulder-to-spine, faint stiffness at haunches; one more targeted tallow pass planned tomorrow; pelt re-hung fur-side out for night

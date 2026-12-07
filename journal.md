@@ -29920,3 +29920,16 @@ I pegged it back skin-side out to set through the evening. By lamplight tonight 
 
 Full dark in an hour. The fire is good. I will light the lamp before I need it.
 
+
+### 5:00 PM · Marten by Lamplight
+
+The sun dropped behind the treeline just before five — that is how December moves, light arriving late and leaving early, the brief pale arc of it gone before you have had time to miss it. I lit the lamp while the last blue-grey light still sat in the doorway, knowing full dark was minutes away.
+
+The marten pelt is hanging skin-side out on the east wall frame, three tallow passes absorbed across the day. I brought the lamp close and pressed my fingers against the skin side — the shoulder first, then down the spine, then out to the flanks. It is soft. Genuinely soft. The kind of give that means the fibres have opened and taken the fat in rather than just coating the surface. Near the haunches there is a faint stiffness still, a subtle resistance under the fingertip when you press. Not much. One more pass there, targeted, should finish it.
+
+I turned the pelt over and held the lamp close to the fur side. The guard hairs are dense and standing, the reddish undertone catching the flame. Good quality. I have been careful with this one and the care shows.
+
+One more tallow pass tomorrow, haunch-focused. By evening it should be fully conditioned.
+
+I re-hung the pelt fur-side out for the night. The twelfth hare is still drying on its frame beside it, nearly ready. Outside: still, cold, fully dark now. The fire is good; the lamp burns steady. This hour belongs to the warm and the quiet.
+
