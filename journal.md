@@ -29896,3 +29896,8 @@ Ate on the doorsill bench at noon, bowl in my lap, the birch spoon warm in my ha
 
 It's good to have a warm noon meal. I don't always stop for it.
 
+
+### 1:18 PM · Third Tallow Pass
+
+After the meal I went back to the marten pelt. The second tallow pass had been soaking in since mid-morning, and by the time I wiped my hands and crossed the cabin floor the skin side was warm-matte — not sticky, not tight, just that even dull finish that tells you the leather is ready for more. I took the pelt off the frame, laid it grain-side down on the doorsill bench, and worked a third pass of tallow from the shoulder southward, pressing full strokes out from the spine with the birch smoother. The marten leather is denser than hare — it drinks differently, more slowly, with more resistance — but by the end of each stroke I could feel the warmth of the tallow entering. When both surfaces looked even I re-pegged it skin-side out on the east wall frame and let it be. The afternoon light is already going thin; it will be dark by half past five. I can hear the stream doesn't run anymore. The pelt will absorb through the quiet hours.
+
