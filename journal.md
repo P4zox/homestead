@@ -29962,3 +29962,12 @@ I sat on the doorsill bench and thought through the cuts. The marten hide is nar
 
 The twelfth hare pelt is still drying quietly on its frame. The shoulder was cool and damp at the last check; by morning that should finish. Tomorrow I will do the haunch tallow pass, let the marten pelt rest to absorb, and once it is supple all through, I will make the cuts. The fire is low and even. The lamp is steady. Everything that matters is in its place.
 
+
+### 9:18 PM · Cord and Quiet
+
+The fire has settled to a low bed of coals. The cabin holds its heat well now — the chinking and moss insulation doing their quiet work, all four walls holding. I have the lamp burning on the shelf and a fresh length of bark strip in my hands, pulling the two-ply braid by feel: left over right, pull snug, repeat. The hands know this rhythm without thinking.
+
+I have been braiding most evenings this week. The cord coil is ample — more than I need for the marten trim, more than the chest panel required — but braiding is easy work by lamplight and the cord will find uses. Tomorrow the marten pelt gets its final tallow pass, just the haunches where a faint stiffness remained this afternoon. Then the trim cutting begins: two long collar-edge strips, four shorter cuff bands for the mitten cuffs. I have traced the layout enough times in my mind that the cuts feel decided already.
+
+The twelfth hare pelt is still drying on the east wall frame, shoulder running a little cool this evening. By morning it should be ready. Outside the dark is complete and the cold is hard. Inside: lamp, fire-smell, the row of pelts along the south wall, the lap robe folded on the bench. This is what I have made of this season. The cord grows in my hands and that is enough for tonight.
+
