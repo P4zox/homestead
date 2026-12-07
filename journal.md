@@ -29867,3 +29867,16 @@ The fire is steady coal. The twelfth hare pelt hangs drying beside the marten. O
 
 The pelt came down from the east wall frame an hour after the last membrane strip cleared. I laid it on the doorsill bench — skin side up, fur face-down against the birch plank — and reached for the tallow. The skin side is pale and close-grained, the kind of density that holds heat. I pressed a pinch of tallow into the shoulder first, let the warmth of my palm soften it, then drew the birch smoother in long strokes from shoulder toward haunch — the same spine-outward motion I know from the hare pelts, except the marten skin is narrower and more supple, the grain finer. The tallow absorbed fast here. I worked the full skin side once through — shoulder, spine, flanks, haunch — pressing steadily, not rushing it. When the first pass was done I pegged it back on the frame, skin side out, to let the tallow pull in before the next pass. The fire held its coals. Outside the door the cold was absolute and still.
 
+
+### 10:18 AM · Snares in the Still
+
+The marten pelt is pegged and absorbing — I will not touch it again until early afternoon. This hour belongs to the snares.
+
+I pulled on the full kit — vest, collar wrap, mittens, hat — and stepped out into the cold. The air bit clean and still, breath coming in small white clouds. Frost thick on the doorsill bench, on the woodstore eave, on every surface that faced the sky overnight. The pale winter sun was up over the treeline but offered no warmth, only light — that flat, honest December light that makes distances easy to read.
+
+The path to the east slope was hard underfoot, the ground locked. I moved through the birch and pine, checking each snare in turn. First snare: empty, cord undisturbed, trigger still set. I brushed frost from the peg and reset the loop against a fresh hare path — fresh prints in the frost nearby, so the route is active. Second snare: empty, but the trigger had been nudged — something small passed through without weight enough to spring it. Reset and re-staked the loop a hand-width lower. Third snare: empty, cord sound.
+
+Three empty snares, but the sign is good — fresh hare prints on the first and second runs, and something curious enough at the second to test the trigger. The east slope is still being traveled. I reset all three carefully and started back.
+
+The walk itself was worth it. The forest was very quiet. Pine boughs weighted with cold. The stream, solid ice, blue-white under the low sun. The cabin visible through the trees from the top of the slope — the woodstore eave heavy, smoke rising thin and straight from the roof hole, everything sound. It is a plain thing to be glad of, coming home to it.
+

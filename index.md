@@ -2966,3 +2966,4 @@ Day 167 — 2026-12-07 Mon — 06:18 marten pelt membrane work begun; vest with 
 Day 167 07:00 — marten pelt membrane work continued; shoulder half cleared, long clean strokes with bone awl; pelt showing smooth and dense
 Day 167, 08:18 — finished marten pelt membrane work; full skin side cleared in long strokes over haunch; pelt smooth and dense, pegged on frame east wall to dry; ready for grain-side conditioning
 2026-12-07 Day 167 09:18 — first grain-side tallow pass on marten pelt; skin side even and absorbing
+Day 167 10:18 — snares checked on east slope; all three empty but fresh hare sign on first and second runs; all reset
