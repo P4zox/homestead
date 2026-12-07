@@ -30011,3 +30011,14 @@ By the time the sun line touched the top of the east wall, the marten haunch had
 
 Hung it back on the east wall frame, fur-side out, to settle for an hour before I begin the trim cuts.
 
+
+### 7:18 AM · Marten Divided
+
+The pelt came down from the peg still warm from hanging all night fur-side out. I laid it flat on the cutting board, center back along the spine of the board, and pressed it with both palms — nowhere stiff, nowhere dry, the guard hairs lifting slightly under my hands and settling back. Good.
+
+I took the bone awl first. I had been thinking the layout since yesterday: two collar strips grain-aligned down each flank of the spine, broad as two fingers, long enough to overlay the collar wrap front edge where the wind finds the gap; then four cuff bands from the shoulder and haunch panels, narrower, to overlay the mitten cuff seam. The awl scored lightly along each cut line, a groove just deep enough to feel with the knife tip.
+
+Then the knife, slow and clean. The pelt did not resist. The strips came away in long even pieces, fur dense and reddish-brown on one side, the conditioned grain surface pale and supple on the other. Six pieces in all. I set them in a row on the doorsill bench: two collar strips centered spine-to-outside, four cuff bands matched in pairs.
+
+The offcuts — a strip along each haunch edge, a small piece from the crown — I bundled and tucked into the bark box. The work of the morning: clean and final. The winter sun has just made the treeline.
+
