@@ -29855,3 +29855,10 @@ The fire has settled into steady coals and the cabin holds its warmth well. I ha
 
 The winter morning light comes in slanted through the gap above the door, just enough. Outside the clearing is still and hard with frost, the treeline standing dark against a pale high sky. No wind. I am not in a hurry. The marten earned this care.
 
+
+### 8:18 AM · Membrane Cleared, Pelt Whole
+
+The shoulder half was done when morning was still young. I turned the frame on the bench, re-angled it toward the lamp, and worked the haunch — the pulls came cleaner here, the membrane thinner over the rump. Long strokes, steady pressure, each strip peeling back to pale smooth skin. By mid-morning the last strip came free and the whole pelt lay clear on its frame: smooth, dense, almost silvered where the fur will face out in finished work. I ran a finger across the skin side — no raised patches, no dry spots, nothing tight. It is done on this face. I pegged the frame back on the east wall to continue drying while I rest my hands.
+
+The fire is steady coal. The twelfth hare pelt hangs drying beside the marten. Outside, the frost is still absolute and the low pale sun has barely cleared the pines. Inside, it smells of tallow and work. A good morning in a quiet cabin.
+
