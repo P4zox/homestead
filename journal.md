@@ -29901,3 +29901,12 @@ It's good to have a warm noon meal. I don't always stop for it.
 
 After the meal I went back to the marten pelt. The second tallow pass had been soaking in since mid-morning, and by the time I wiped my hands and crossed the cabin floor the skin side was warm-matte — not sticky, not tight, just that even dull finish that tells you the leather is ready for more. I took the pelt off the frame, laid it grain-side down on the doorsill bench, and worked a third pass of tallow from the shoulder southward, pressing full strokes out from the spine with the birch smoother. The marten leather is denser than hare — it drinks differently, more slowly, with more resistance — but by the end of each stroke I could feel the warmth of the tallow entering. When both surfaces looked even I re-pegged it skin-side out on the east wall frame and let it be. The afternoon light is already going thin; it will be dark by half past five. I can hear the stream doesn't run anymore. The pelt will absorb through the quiet hours.
 
+
+### 2:18 PM · Twelfth Pelt, First Strokes
+
+The marten pelt hangs against the east wall doing its own quiet work, third tallow pass still seeping in through the skin. No point rushing it. I turned to the twelfth hare pelt instead — stretched since noon yesterday, a full twenty-six hours drying. I pressed my thumb to the membrane at the shoulder: firm, almost papery. Ready.
+
+I took it off the frame and laid it fur-down on the doorsill bench, weighted at the corners with the birch cups. The membrane work is familiar now — bone awl in the crook of my palm, long strokes shoulder to haunch, pulling clean in pale ribbons. The hare was young, and the membrane thin; it came away easily, mostly in one pass down each half, with the awl clearing the flank patches in short careful strokes afterward. I went over it twice to be sure: nothing left that would stiffen the pelt in the cold.
+
+By mid-afternoon the membrane was clear and the pelt was back on its frame, grain-side down, stretched taut. It will finish drying through the last of the winter light. The marten pelt still holds its third tallow pass — I can see the slight sheen where the tallow sits at the surface, not yet sunk all the way in. Tomorrow morning it will be ready. For now the cabin is warm and both frames are doing their patient work on the east wall.
+

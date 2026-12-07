@@ -7,3 +7,4 @@
 11:18 — second grain-side tallow pass on marten pelt; skin side warm-matte, first tallow fully absorbed; pressed second pass shoulder-first, spine-outward long strokes with birch smoother; pelt re-pegged on east wall frame skin-side out to absorb
 12:18 — noon meal; brought hare portions (loin and legs) from bark box outside; roasted on flat hearthstones at fire's edge; ate on doorsill bench; marten pelt second tallow pass still absorbing on east wall frame; bark box now empty
 13:18 — third grain-side tallow pass on marten pelt; second pass fully absorbed — skin side warm-matte; pressed third pass tallow shoulder-first, spine-outward long strokes with birch smoother; pelt re-pegged skin-side out on east wall frame to absorb through afternoon
+14:18 — twelfth hare pelt membrane cleared; membrane came away in long clean strokes shoulder to haunch; pelt re-stretched grain-side down on frame to finish drying; marten pelt third tallow pass still absorbing on east wall
