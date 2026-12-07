@@ -2965,3 +2965,4 @@ Day 166, 20:18 — evening: checked marten pelt by lamplight; membrane firm and 
 Day 167 — 2026-12-07 Mon — 06:18 marten pelt membrane work begun; vest with chest panel complete on south wall peg
 Day 167 07:00 — marten pelt membrane work continued; shoulder half cleared, long clean strokes with bone awl; pelt showing smooth and dense
 Day 167, 08:18 — finished marten pelt membrane work; full skin side cleared in long strokes over haunch; pelt smooth and dense, pegged on frame east wall to dry; ready for grain-side conditioning
+2026-12-07 Day 167 09:18 — first grain-side tallow pass on marten pelt; skin side even and absorbing

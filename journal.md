@@ -29862,3 +29862,8 @@ The shoulder half was done when morning was still young. I turned the frame on t
 
 The fire is steady coal. The twelfth hare pelt hangs drying beside the marten. Outside, the frost is still absolute and the low pale sun has barely cleared the pines. Inside, it smells of tallow and work. A good morning in a quiet cabin.
 
+
+### 9:18 AM · Tallow Into Marten
+
+The pelt came down from the east wall frame an hour after the last membrane strip cleared. I laid it on the doorsill bench — skin side up, fur face-down against the birch plank — and reached for the tallow. The skin side is pale and close-grained, the kind of density that holds heat. I pressed a pinch of tallow into the shoulder first, let the warmth of my palm soften it, then drew the birch smoother in long strokes from shoulder toward haunch — the same spine-outward motion I know from the hare pelts, except the marten skin is narrower and more supple, the grain finer. The tallow absorbed fast here. I worked the full skin side once through — shoulder, spine, flanks, haunch — pressing steadily, not rushing it. When the first pass was done I pegged it back on the frame, skin side out, to let the tallow pull in before the next pass. The fire held its coals. Outside the door the cold was absolute and still.
+
