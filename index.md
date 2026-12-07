@@ -2975,3 +2975,4 @@ Day 167 16:18 — Marten pelt third tallow pass fully absorbed; smoother pass do
 Day 167, 17:00 — lit lamp at dusk; marten pelt assessed by lamplight — skin side supple shoulder-to-spine, faint stiffness at haunches; one more targeted tallow pass planned tomorrow; pelt re-hung fur-side out for night
 2026-12-07 Day 167 18:18 — braided cord by lamplight; planned marten pelt trim work (collar and cuff strip after final tallow pass tomorrow)
 Day 167, 19:18 — Pressed palm to twelfth hare pelt on east wall frame; shoulder still slightly cool, haunch nearly dry and springy; leaving overnight for tomorrow's first conditioning pass.
+2026-12-07 Day 167 20:00 — Evening by firelight; planned marten trim cuts mentally — two collar strips, four cuff bands; grain-aligned layout traced; twelfth hare pelt shoulder still damp, finishing overnight

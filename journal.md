@@ -29953,3 +29953,12 @@ Still a touch of coolness in the thicker sections near the shoulder. The kind of
 
 It was satisfying to hold the whole day in one thought: the marten pelt carried through every tallow stage, the twelfth pelt's membrane done cleanly by afternoon, the snares reset and waiting, the cord coil growing on the shelf. Everything in its proper order. The fire is burning low and even, the lamp needs no tending. Outside is fully dark and still.
 
+
+### 8:00 PM · Planning the Marten Trim
+
+The evening has settled deep. The marten pelt hangs fur-side out on the east wall frame — patient and dark in the lamplight. I know there is still a faint stiffness in the haunch; one more tallow pass tomorrow will finish it, and after that comes the careful work: cutting narrow trim strips for the vest collar and the mitten cuffs. I have been turning it over in my mind while the fire burns low.
+
+I sat on the doorsill bench and thought through the cuts. The marten hide is narrow — I will need to plan each strip to run with the grain. Two long strips for the collar edge, even and straight. Four shorter bands for the cuffs, two per wrist. The rest of the hide I will keep whole as long as I can; there is not much surplus. I rough-sketched the layout mentally, tracing the pelt shape with one finger on the bench wood. It fits, if I am careful.
+
+The twelfth hare pelt is still drying quietly on its frame. The shoulder was cool and damp at the last check; by morning that should finish. Tomorrow I will do the haunch tallow pass, let the marten pelt rest to absorb, and once it is supple all through, I will make the cuts. The fire is low and even. The lamp is steady. Everything that matters is in its place.
+
