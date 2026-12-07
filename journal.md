@@ -29880,3 +29880,8 @@ Three empty snares, but the sign is good — fresh hare prints on the first and 
 
 The walk itself was worth it. The forest was very quiet. Pine boughs weighted with cold. The stream, solid ice, blue-white under the low sun. The cabin visible through the trees from the top of the slope — the woodstore eave heavy, smoke rising thin and straight from the roof hole, everything sound. It is a plain thing to be glad of, coming home to it.
 
+
+### 11:18 AM · Second Marten Pass
+
+The marten pelt had two hours to work the first tallow in. When I lifted it from the frame to check, the skin side had gone from slick to warm-matte — tallow absorbed, no wet shine left. The marten leather is different from hare: denser, with a closer grain, and it takes the tallow more slowly. I pressed a second pass in the same way — shoulder first, then down either side of the spine, long strokes pushing the tallow ahead of the smoother. The pelt softened another notch, that give-under-pressure you want in well-worked leather. Re-pegged it on the east wall frame, skin side out. By afternoon it should be ready for a third and final pass. The fire holds steady on the big birch rounds; the cabin is warm and still.
+
