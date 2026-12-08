@@ -2987,3 +2987,4 @@ Day 168, 10:18 — Stitched first marten cuff band to left vest armhole; fur flu
 2026-12-08 11:18 — Day 168, Tuesday — stitched second marten cuff band to right vest armhole; both armholes now fur-trimmed; two bands remain
 2026-12-08 12:18 — Day 168: stitched third marten cuff band to left front opening edge of vest; one band remains for right edge; vest nearing completion
 2026-12-08 Day 168 13:18 — fourth marten cuff band stitched to right front opening edge; vest fully marten-trimmed at collar, armholes, and both front faces
+2026-12-08 Day 168 14:18 — First grain-side conditioning pass on twelfth hare pelt; first tallow pass in, re-hung grain-side down to settle

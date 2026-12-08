@@ -30072,3 +30072,10 @@ When I tied off the last knot and bit the cord clean, I held the vest up to the 
 
 I hung it back on the south wall peg. The twelfth hare pelt is still on the frame, waiting for its grain-side conditioning passes. That work is still ahead. But the vest is done.
 
+
+### 2:18 PM · First Tallow Pass
+
+The vest is finished. I held it up against the door light this afternoon — collar strips dense and soft at the neck, armhole bands flush and round, front facing trimmed clean from lapel to lapel. It has taken most of the week, and the marten gave it a weight the plain hare fur never had.
+
+With nothing left to stitch on it, I turned to the twelfth hare pelt. It has been waiting since morning on its frame — springy and dry, the membrane gone, the grain side pale and even. I took it down, laid it flat on the cutting board, and worked the first tallow pass in. Spine-outward strokes with the birch smoother, shoulder first, pressing the fat in rather than spreading it across the surface. The pelt took it steadily. By the time I had covered it twice over there was no pooling anywhere — it had all gone in. I re-hung it grain-side down on the frame to let the first pass settle before evening.
+
