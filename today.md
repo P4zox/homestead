@@ -13,3 +13,4 @@
 17:18 — brought cold-stored hare inside; jointed on cutting board; banked fire higher; hare cooking in birch bowl on hearthstones; lamp low, lap robe across knees; evening meal underway
 18:18 — ate evening meal; hare broth pulled from hearthstones after one hour, joints clean, broth dark and good; ate by lamplight with lap robe across chest; bones set on bark scrap for morning; lamp trimmed and burning low; lying down to rest
 19:18 — rested under lap robe and sleeping bag by low lamp; reflected on completed marten-trimmed vest hanging on wall; fire banked; twelfth hare pelt one conditioning pass remaining for morning
+20:18 — rose from rest; lifted eleventh hare pelt from east frame (fully dry after three days); first grain-side conditioning pass by lamplight — full tallow surface, spine-outward long strokes with birch smoother; absorbed steadily, no pooling; pelt softened through pass; re-hung grain-side down on frame to set overnight; two passes remain

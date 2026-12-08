@@ -30128,3 +30128,7 @@ It was a long run of work. The marten gave me collar and cuffs and opening trim,
 
 The twelfth pelt still has one pass in the morning. That is easy work, a known thing. Tonight I am just still. Outside, the stream is locked under ice and the pines stand black against a hard sky. Inside, there is warmth and a robe across my chest and something finished hanging on the wall. That is enough.
 
+
+### 8:18 PM · Lamp and Tallow
+
+Rose from rest around eight. The cabin was warm and still, fire settled to a steady burn, lamp burning low but even. The eleventh hare pelt has been hanging on the east wall frame since Day 165 — three full days — and when I lifted it down it had dried tight, grain side pulled hard across the frame. Good dry. No membrane left, the stretch had held. I settled cross-legged on the floor plank with the pelt across my knees and worked a full tallow pass in long spine-outward strokes. The first application took well — pulling into the hide slowly and evenly, no dry patches resisting, no pooling at the edges. By the end the pelt had softened noticeably: membrane side more supple, grain side beginning to give. I re-hung it grain-side down on the frame to let the first pass set overnight. Two more passes to come — perhaps both tomorrow, flanking the twelfth pelt's final conditioning. The vest hangs on its peg across the room, marten collar and cuffs catching the lamplight, the whole thing finished and ready. Outside: absolute still, dead cold, the stream locked. In here: warm, good work done, everything I need.
