@@ -30048,3 +30048,8 @@ The bone awl came first, working around the curve — ten holes on each side, pa
 
 Three cuff bands remain on the bench. The left armhole has its trim now; the right armhole is next.
 
+
+### 11:18 AM · Second Band, Right Side
+
+The right armhole took the same rhythm as the left — awl along the edge, ten holes per side, bark cord running through each pair with four passes of the bone needle. The marten fur sits flush at the rim now, membrane tucked in, dense and tidy. Both armholes are framed in fur to match the collar at the neckline, and the vest is starting to look like a finished thing rather than a work in progress. I held it up after and turned it once in the lamplight: the marten darkens where it meets the hare, guard hairs catching the glow. Two cuff bands remain on the bench. I will think tonight about where they go — perhaps a strip at the hem edge, or doubled at the wrists once I see how it hangs on the body.
+

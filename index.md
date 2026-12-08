@@ -2984,3 +2984,4 @@ Day 168 · 07:18 — marten pelt trim cuts complete; two collar strips and four 
 Day 168, 2026-12-08 08:18 — stitched first marten collar strip to vest neckline; marten fur flush, dense at throat
 2026-12-08 Day 168 09:18 — Second marten collar strip stitched to vest neckline; both collar strips complete; four cuff bands remain; twelfth hare pelt awaiting grain-side conditioning
 Day 168, 10:18 — Stitched first marten cuff band to left vest armhole; fur flush at edge, three cuff bands remain.
+2026-12-08 11:18 — Day 168, Tuesday — stitched second marten cuff band to right vest armhole; both armholes now fur-trimmed; two bands remain

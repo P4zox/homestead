@@ -4,3 +4,4 @@
 08:18 — stitched first marten collar strip to vest neckline (running stitch four passes, bark cord, awl-punched holes; marten fur flush at collar edge, soft side inward; second collar strip and four cuff bands remain)
 09:18 — stitched second marten collar strip to vest neckline (running stitch four passes, bark cord; awl-punched; fur flush at collar edge, soft side inward; both collar strips now complete; four cuff bands remain on doorsill bench)
 10:18 — stitched first marten cuff band to left vest armhole (running stitch four passes, bark cord, awl-punched ten holes per side; marten fur at armhole edge flush and flat, membrane inward; three cuff bands remain on doorsill bench)
+11:18 — stitched second marten cuff band to right vest armhole (running stitch four passes, bark cord, awl-punched ten holes per side; marten fur flush at armhole edge, membrane inward; both armholes now fur-framed; two cuff bands remain on doorsill bench)
