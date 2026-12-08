@@ -1,2 +1,3 @@
 # today.md — today's actions, in detail (cleared each new morning)
 06:18 — woke to warm coal bed; rebuilt fire; disposed of last night's hare bones beyond the woodstore; third and final grain-side conditioning pass on twelfth hare pelt (tallow pressed full surface, spine-outward long strokes with birch smoother; full even sheen crown to hem; no dry patches; taken down from west frame, pegged grain-side down on south wall to settle; pelt COMPLETE); eleventh hare pelt on east frame, two passes remain
+07:18 — second grain-side conditioning pass on eleventh hare pelt (tallow pressed full surface, spine-outward long strokes with birch smoother; absorbed steadily, no dry patches; re-hung grain-side down on east frame to set; one pass remains)

@@ -30183,3 +30183,12 @@ Went straight to the twelfth pelt on the west frame. Cool and taut under my thum
 
 The eleventh is still on the east frame with two passes ahead. The light is pale and low today, the sun barely clearing the treeline, but there's enough for work by the door. No hurry this morning — the fire is good, the pelt is resting, and the day is just beginning.
 
+
+### 7:18 AM · Second Pass, Eleventh Pelt
+
+The twelfth pelt was done by half past six and pegged grain-side down on the south wall to settle. That left the eleventh still on the east frame, its membrane side outward, waiting. I brought the tallow brick to the bench, cut a thin slice, and worked it warm in my palm before pressing it into the grain surface.
+
+The second pass goes slower than the first — the pelt holds more now, and the smoother can feel the difference. I work spine-outward, long strokes from center to hem, the birch edge picking up the grain without snagging. Shoulder first, then flanks, then belly. The tallow absorbs steadily. No dry patches left after the pass. I re-hung it grain-side down on the frame to set for a few hours; the final pass will come this evening or tomorrow morning.
+
+The cabin is quiet at this hour. The fire has built itself back to a solid warmth, the two completed pelts pegged on the south wall, the lap robe folded on the bench. Outside the frost still holds the ground white, and the low sun has just cleared the treeline — pale and cold but real. It is a good morning to work carefully at small things.
+
