@@ -30143,3 +30143,16 @@ The eleventh pelt is on the east frame with its first pass settling in; two pass
 
 I braid until my eyes want to close. The lamp will burn a little longer on its own.
 
+
+### 10:18 PM · Lamp to Night
+
+The fire has been burning low for a couple of hours now, coals thick and orange behind the stones. I banked it one last time — pressed the coals in and set a half-round birch piece at the back so it catches slow. It will hold through till morning if I packed it right.
+
+The twelfth pelt is still on the west frame, grain-side down in the dark. I ran my thumb along the edge where it hangs — cool and taut, the way a well-set pelt is before the final pass. One more conditioning run tomorrow and it is done. Then the eleventh follows, two passes remaining there.
+
+The vest is on the south peg. Even by low lamp it looks substantial — the marten collar a dense band at the neck, the cuff trim at armhole and front edge all sitting flush. I tried it on once this afternoon after the last piece was stitched and just stood in the cabin wearing it. It was quiet and I was warm. That was enough.
+
+Trimmed the lamp wick down to a low blue flame. Something about that small adjustment at the end of a day — it is the last deliberate thing I do before I stop thinking. The lamp holds its light; I pull the sleeping bag up and the lap robe over; the fire keeps the worst cold at arm's length. Outside it is hard frost and full dark.
+
+A good day. The marten work is done.
+
