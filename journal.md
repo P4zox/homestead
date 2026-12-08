@@ -30099,3 +30099,12 @@ I put the full marten-trimmed vest on this morning for the trim stitching and le
 
 The hare is in the bark box outside the door now, cold-stored overnight. I'll joint it in the morning.
 
+
+### 5:18 PM · Hare on the Fire
+
+Back from the snares with ten minutes of light to spare. The marten-trimmed vest worked exactly as I had hoped — the fur at the collar closed off that neck gap I have always felt on cold walks, and by the time I reached the second snare stake my hands were still warm inside the mittens. The hare catch was satisfying to find; a good, clean catch on the nudged run. I reset all three stakes and walked home in the last flat-angled gold light with the dark building behind the treeline.
+
+Inside, I pulled the hare from the cold storage box and jointed it on the cutting board. The belly scoop worked well for collecting the scraps. I banked the fire higher and set the birch bowl on the hearthstones with the jointed meat inside, pulling the flame around it low and even. Cold-weather cooking fills the cabin fast — the smell of roasting hare settled into every corner within minutes.
+
+I let the lamp burn low while the fire gave enough light and drew the lap robe across my knees. The twelfth pelt still needs one more conditioning pass in the morning, and after that I will have more than enough material for the chest panel extension I have been thinking about. But tonight there is nothing left to plan. The vest is done, the snares are reset, the fire is good, and there is a meal on it. That is sufficient for a December evening at Day 168.
+

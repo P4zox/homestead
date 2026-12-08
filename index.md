@@ -2990,3 +2990,4 @@ Day 168, 10:18 — Stitched first marten cuff band to left vest armhole; fur flu
 2026-12-08 Day 168 14:18 — First grain-side conditioning pass on twelfth hare pelt; first tallow pass in, re-hung grain-side down to settle
 Day 168 [2026-12-08 15:18] — Second grain-side conditioning pass on twelfth hare pelt; pelt re-hung grain-side down; one pass remains before chest panel stitching.
 2026-12-08 16:18 — Day 168 — Checked snares before last light; second snare caught one hare; cold-stored in bark box outside door; all three snares reset.
+2026-12-08 Day 168 17:18 — jointed and cooking cold-stored hare over hearthstones for evening meal; lamp low, lap robe on, fire sufficient
