@@ -30053,3 +30053,11 @@ Three cuff bands remain on the bench. The left armhole has its trim now; the rig
 
 The right armhole took the same rhythm as the left — awl along the edge, ten holes per side, bark cord running through each pair with four passes of the bone needle. The marten fur sits flush at the rim now, membrane tucked in, dense and tidy. Both armholes are framed in fur to match the collar at the neckline, and the vest is starting to look like a finished thing rather than a work in progress. I held it up after and turned it once in the lamplight: the marten darkens where it meets the hare, guard hairs catching the glow. Two cuff bands remain on the bench. I will think tonight about where they go — perhaps a strip at the hem edge, or doubled at the wrists once I see how it hangs on the body.
 
+### 12:18 PM · Third Band, Left Edge
+
+Noon. The pale winter sun has just cleared the treeline and a cold shaft of light crosses the cabin floor from the open door. The vest lay flat on the cutting board, both armhole rims dark now with the marten fur I had stitched through the morning. I took the third cuff band off the doorsill bench — cut from the haunch, slightly narrower at one end — and held it along the left front opening of the vest to test the line. It sat well, following the angle cleanly from collar down to hem.
+
+I scored the stitch path with the bone awl and punched twelve holes down each side. By now the motion is familiar: needle finding each hole without searching, bark cord pulling snug but not biting. Running stitch, four passes. When I lifted the vest and held it up against the light, the marten trim runs in a single connected frame — collar to both armholes to the left front face. Dark guard hairs, dense, catching the light a little reddish where the sun hits.
+
+One band remains on the bench for the right front edge. I will reach it this afternoon. The vest will be finished before the light goes flat.
+
