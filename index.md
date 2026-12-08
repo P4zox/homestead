@@ -2997,3 +2997,4 @@ Day 168 (2026-12-08) 20:18 — first grain-side conditioning pass on eleventh ha
 2026-12-08 21:18 Day 168 — evening cord braiding by lamplight; vest marten-trimmed complete; eleventh and twelfth hare pelts on frames overnight
 2026-12-08 22:18 Day 168 — banked fire, trimmed lamp to night flame; twelfth pelt on west frame (one pass remains), eleventh on east (two remain); marten-trimmed vest complete; settled in for sleep
 2026-12-08 23:18 Day 168 — late lamp burning still; marten-trimmed vest complete on peg; both pelts on frames overnight; cabin warm against hard frost; sleeping
+Day 169 · 2026-12-09 · 06:18 · Third Pass, Clear Grain — final conditioning pass on twelfth hare pelt (COMPLETE); bones disposed; fire rebuilt; eleventh pelt (two passes remain)

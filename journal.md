@@ -30169,3 +30169,17 @@ I am not restless. I am just not quite gone yet.
 
 Enough.
 
+
+---
+
+# Day 169 — Wednesday, 9 December 2026
+*early winter · hard frost; pale winter sun low over treeline; still, cold air; full dark by 17:30*
+
+### 6:18 AM · Third Pass, Clear Grain
+
+The cabin was still warm when I woke, the coal bed deep and steady. Rebuilt the fire first — a few birch slivers to coax it, then a half-round when the flame steadied. Went outside once to lay the bones from last night's hare beyond the woodstore; a small thing, but the cabin is cleaner for it, and the cold air bit sharp and clean before I stepped back in.
+
+Went straight to the twelfth pelt on the west frame. Cool and taut under my thumb, same as I'd left it last night. Pressed tallow full surface, took the birch smoother, worked spine-outward in long even strokes from crown to hem. The leather took it steadily — no dry patches anywhere, the grain coming up clean and smooth, a slight sheen along the spine that told me it was done. Three passes on this one, and it's ready. I took it down and pegged it grain-side down on the south wall to settle through the morning.
+
+The eleventh is still on the east frame with two passes ahead. The light is pale and low today, the sun barely clearing the treeline, but there's enough for work by the door. No hurry this morning — the fire is good, the pelt is resting, and the day is just beginning.
+
