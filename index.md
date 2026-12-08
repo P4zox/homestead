@@ -2981,3 +2981,4 @@ Day 167 (2026-12-07) 21:18 — evening cord braiding by lamplight; marten trim c
 Day 167, 2026-12-07 23:18 — settled to sleep; fire banked, lamp out; marten pelt fur-side out for night; twelfth hare pelt drying overnight
 Day 168 (2026-12-08 Tue) 06:18 — Final Marten Pass: final haunch tallow pass done; marten pelt fully conditioned; twelfth hare pelt dry; trim cutting next
 Day 168 · 07:18 — marten pelt trim cuts complete; two collar strips and four cuff bands cut grain-aligned; offcuts stored; pieces on doorsill bench for stitching
+Day 168, 2026-12-08 08:18 — stitched first marten collar strip to vest neckline; marten fur flush, dense at throat

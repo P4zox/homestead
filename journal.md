@@ -30022,3 +30022,13 @@ Then the knife, slow and clean. The pelt did not resist. The strips came away in
 
 The offcuts — a strip along each haunch edge, a small piece from the crown — I bundled and tucked into the bark box. The work of the morning: clean and final. The winter sun has just made the treeline.
 
+
+### 8:18 AM · First Collar Strip
+
+The marten strips from yesterday's cutting have been lying on the doorsill bench since before dawn — two clean lengths from the spine flanks, grain-aligned, two fingers wide. All morning I'd known the next step without having to think about it.
+
+I took the vest down from its peg after the fire had steadied. The chest panel is still new enough that the cord shows faint wax from the tallow; the seams lie flat and unmarked. I held the first collar strip against the neckline — the reddish guard hairs against pale hare, a little overlap at the collar fold, and I could see at once how it would sit.
+
+Bone awl first: five holes along each side of the collar edge, spaced even. Then bark cord on the needle and a running stitch, four passes, drawing it snug without puckering the hem. The marten fur wants to lie inward at the neck — soft against the throat, dense enough that no draft will find the gap there.
+
+Done in something under an hour. The vest hangs back on its peg with the first collar strip sewn, the fur flush and flat from shoulder to shoulder along the neckline. One strip done. One more to run, then the four cuff bands.

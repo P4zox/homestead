@@ -1,3 +1,4 @@
 # today.md — today's actions, in detail (cleared each new morning)
 06:18 — woke; rebuilt fire from coal bed; final targeted haunch tallow pass on marten pelt (both haunches, spine-outward long strokes with birch smoother; fully absorbed; no stiffness anywhere); marten pelt fully conditioned; re-hung fur-side out to settle; twelfth hare pelt found fully dry on frame; trim cuts to begin next
 07:18 — marten trim cuts: pelt taken down from peg, laid flat on cutting board, all six pieces cut (two collar strips grain-aligned down spine flanks, four cuff bands from shoulder and haunch panels); offcuts bundled in bark box; pieces laid on doorsill bench ready for stitching
+08:18 — stitched first marten collar strip to vest neckline (running stitch four passes, bark cord, awl-punched holes; marten fur flush at collar edge, soft side inward; second collar strip and four cuff bands remain)
