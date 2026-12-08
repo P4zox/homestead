@@ -30079,3 +30079,12 @@ The vest is finished. I held it up against the door light this afternoon — col
 
 With nothing left to stitch on it, I turned to the twelfth hare pelt. It has been waiting since morning on its frame — springy and dry, the membrane gone, the grain side pale and even. I took it down, laid it flat on the cutting board, and worked the first tallow pass in. Spine-outward strokes with the birch smoother, shoulder first, pressing the fat in rather than spreading it across the surface. The pelt took it steadily. By the time I had covered it twice over there was no pooling anywhere — it had all gone in. I re-hung it grain-side down on the frame to let the first pass settle before evening.
 
+
+### 3:18 PM · Second Pass, Twelfth Pelt
+
+The vest is done and hanging on its peg. I have looked at it three or four times this afternoon already — the marten trim runs clean from collar to hem, dense reddish guard hairs at both armholes and the front opening faces, the collar strips sitting flush and even. It is the best piece I have made. It took all morning and into early afternoon to stitch everything into place, but it held steady and the work felt right.
+
+The twelfth hare pelt is patiently waiting. I took it down from the frame, laid it on the cutting board. The first tallow absorbed cleanly last hour — no pooling, no uneven patches — which means it is ready for the second pass. I work a small amount into my palm and start at the shoulder again, spine-outward in long strokes with the birch smoother. The pelt yields a little more this time, the grain opening under pressure the way conditioned leather does. I move through the flanks and into the rump, letting each stroke settle before the next. No resistance left by the time I reach the hem.
+
+I re-hung it grain-side down on the frame. One pass remains in the morning. After that, it will join the ninth and tenth on the shelf, ready for chest panel stitching — nine, ten, and twelve, three pelts waiting in line. The winter is long, but the work is ahead of it.
+
