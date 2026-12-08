@@ -30156,3 +30156,16 @@ Trimmed the lamp wick down to a low blue flame. Something about that small adjus
 
 A good day. The marten work is done.
 
+
+### 11:18 PM · Late Lamp, Nearly Sleep
+
+The lamp is down to its last flutter. I left the wick low but it is burning still, and I am not entirely asleep. Hard frost tonight — no sound at all from outside, not even a branch settling. The cold has pressed the whole world flat and quiet. The cabin holds.
+
+The vest hangs on its peg. I can just make out the marten collar from here, the guard hairs catching even this last thread of light. All four cuff bands done before afternoon, snares checked in fading light, one young hare caught and eaten, cord braided by lamplight. It was a full day.
+
+The twelfth pelt is on its frame, one pass remaining. The eleventh has two to go. No hurry. Winter is long and the mornings come. Everything that needs to be in its place is in its place.
+
+I am not restless. I am just not quite gone yet.
+
+Enough.
+
