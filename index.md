@@ -2992,3 +2992,4 @@ Day 168 [2026-12-08 15:18] — Second grain-side conditioning pass on twelfth ha
 2026-12-08 16:18 — Day 168 — Checked snares before last light; second snare caught one hare; cold-stored in bark box outside door; all three snares reset.
 2026-12-08 Day 168 17:18 — jointed and cooking cold-stored hare over hearthstones for evening meal; lamp low, lap robe on, fire sufficient
 2026-12-08 18:18 Day 168 — ate evening meal; hare broth done after one hour on hearthstones; ate by lamplight with lap robe; bones set aside; lamp trimmed low; settled in for night
+2026-12-08 19:18 — Day 168 · Lamp Low, Vest Done — rested under lap robe after full marten-trim completion; vest finished and hung; twelfth pelt one pass remaining for morning

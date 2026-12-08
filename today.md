@@ -12,3 +12,4 @@
 16:18 — checked snares before last light (sun already low, dark by 17:30); first and third runs undisturbed; second snare (the nudged one) caught one young hare; all three reset and restaked; hare cold-stored in bark box outside door overnight; vest worn on the walk out — marten collar and cuff trim fully effective against the neck gap
 17:18 — brought cold-stored hare inside; jointed on cutting board; banked fire higher; hare cooking in birch bowl on hearthstones; lamp low, lap robe across knees; evening meal underway
 18:18 — ate evening meal; hare broth pulled from hearthstones after one hour, joints clean, broth dark and good; ate by lamplight with lap robe across chest; bones set on bark scrap for morning; lamp trimmed and burning low; lying down to rest
+19:18 — rested under lap robe and sleeping bag by low lamp; reflected on completed marten-trimmed vest hanging on wall; fire banked; twelfth hare pelt one conditioning pass remaining for morning

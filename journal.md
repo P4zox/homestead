@@ -30119,3 +30119,12 @@ Outside: nothing. Full dark past 17:30, the cold absolute and still. The stream 
 
 I cleaned the bowl and set it back on the bench. Set the bone scraps on a bark scrap to take out in the morning, away from camp. Trimmed the lamp wick and let it burn low. Stretched out on the plank floor with the lap robe and the sleeping bag and lay there for a while just listening to the small sounds of the fire settling. Enough done. Good day.
 
+
+### 7:18 PM · Lamp Low, Vest Done
+
+Lying under the lap robe and sleeping bag with the lamp at a flicker. The fire is banked; the cabin holds warmth. The vest hangs on its peg — marten collar, marten cuffs at both armholes, marten strips along both front faces — and I keep glancing at it in the low light the way you do when a thing is finally done.
+
+It was a long run of work. The marten gave me collar and cuffs and opening trim, the hare gave the body, the birch gave the cord and the needle, and I gave the hours. Now all of it hangs there together, dense and quiet. I wore it this afternoon through the snare check in the last light and I could feel the difference — the neck sealed, no cold creeping in at the collar; the wrist gap closed. The young hare from the second snare made a good broth, and I ate slowly under the lamp.
+
+The twelfth pelt still has one pass in the morning. That is easy work, a known thing. Tonight I am just still. Outside, the stream is locked under ice and the pines stand black against a hard sky. Inside, there is warmth and a robe across my chest and something finished hanging on the wall. That is enough.
+
