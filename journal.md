@@ -30032,3 +30032,10 @@ I took the vest down from its peg after the fire had steadied. The chest panel i
 Bone awl first: five holes along each side of the collar edge, spaced even. Then bark cord on the needle and a running stitch, four passes, drawing it snug without puckering the hem. The marten fur wants to lie inward at the neck — soft against the throat, dense enough that no draft will find the gap there.
 
 Done in something under an hour. The vest hangs back on its peg with the first collar strip sewn, the fur flush and flat from shoulder to shoulder along the neckline. One strip done. One more to run, then the four cuff bands.
+
+### 9:18 AM · Second Strip Flush
+
+The second marten collar strip went on without trouble. I laid the vest flat on the cutting board, matched the strip to the left side of the neckline — mirror of the first — fur-side down, soft side inward, edge flush. The awl punched clean through both layers, the bone needle followed, and I ran the bark cord in four passes with the same tension as the first strip. When I lifted the vest and pressed the collar flat, both strips meet close at center-front, dense and even from shoulder to shoulder. The marten fur has a slight life the hare pelts don't — guard hairs catching the pale winter light that comes through the door. The throat of this vest is going to be very warm.
+
+Four cuff bands wait on the doorsill bench. The twelfth hare pelt hangs dry and springy on the east wall, ready for its first grain-side conditioning pass. I'll decide between them after a cup of tea and a moment by the fire.
+
