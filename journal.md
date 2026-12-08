@@ -30061,3 +30061,14 @@ I scored the stitch path with the bone awl and punched twelve holes down each si
 
 One band remains on the bench for the right front edge. I will reach it this afternoon. The vest will be finished before the light goes flat.
 
+
+### 1:18 PM · Last Band Tied
+
+The last marten cuff band had been lying on the doorsill bench since morning — a strip of dense reddish fur, two fingers wide, curled slightly at the edges from drying. I had been working toward this moment all day: collar at eight, left armhole at ten, right armhole at eleven, left front face at noon. One piece left.
+
+I picked it up after midday. Right front opening edge, mirroring the left one I had done an hour before. Awl-punched twelve holes per side along both edges, then threaded the bone needle with fresh bark cord and started the first pass, pulling each loop tight, keeping the spacing even. Four passes. Same as every other piece on this vest.
+
+When I tied off the last knot and bit the cord clean, I held the vest up to the lamp and looked at it whole. Collar, both armholes, both front faces — all bound in marten. It is heavier than when I started, and warmer; I can feel the difference just holding it. The kind of garment that earns its weight.
+
+I hung it back on the south wall peg. The twelfth hare pelt is still on the frame, waiting for its grain-side conditioning passes. That work is still ahead. But the vest is done.
+
