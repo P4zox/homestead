@@ -30132,3 +30132,14 @@ The twelfth pelt still has one pass in the morning. That is easy work, a known t
 ### 8:18 PM · Lamp and Tallow
 
 Rose from rest around eight. The cabin was warm and still, fire settled to a steady burn, lamp burning low but even. The eleventh hare pelt has been hanging on the east wall frame since Day 165 — three full days — and when I lifted it down it had dried tight, grain side pulled hard across the frame. Good dry. No membrane left, the stretch had held. I settled cross-legged on the floor plank with the pelt across my knees and worked a full tallow pass in long spine-outward strokes. The first application took well — pulling into the hide slowly and evenly, no dry patches resisting, no pooling at the edges. By the end the pelt had softened noticeably: membrane side more supple, grain side beginning to give. I re-hung it grain-side down on the frame to let the first pass set overnight. Two more passes to come — perhaps both tomorrow, flanking the twelfth pelt's final conditioning. The vest hangs on its peg across the room, marten collar and cuffs catching the lamplight, the whole thing finished and ready. Outside: absolute still, dead cold, the stream locked. In here: warm, good work done, everything I need.
+
+### 9:18 PM · Still Evening Braid
+
+The lamp is low and steady, the fire banked to a long burn. Outside: deep cold and silence. I sit with the lap robe drawn across my chest and braid — two-ply, the same rhythm I have fallen into every evening this winter. My hands move almost on their own now.
+
+It has been a long day. The vest hangs on the south wall peg finally finished — marten collar, both armhole bands, both front-opening edges, all running stitch, all flat and tight. I wore it out to the snares this afternoon and the neck gap sealed without a thought. That is the whole point. The marten gave something real and I used all of it.
+
+The eleventh pelt is on the east frame with its first pass settling in; two passes remain. The twelfth is one pass away from ready. Tomorrow or the next day, both could be done, and then the chest panel stitching begins. Nine pelts in the lap robe; two more waiting for the chest. The cord coil grows on the shelf.
+
+I braid until my eyes want to close. The lamp will burn a little longer on its own.
+
