@@ -30108,3 +30108,14 @@ Inside, I pulled the hare from the cold storage box and jointed it on the cuttin
 
 I let the lamp burn low while the fire gave enough light and drew the lap robe across my knees. The twelfth pelt still needs one more conditioning pass in the morning, and after that I will have more than enough material for the chest panel extension I have been thinking about. But tonight there is nothing left to plan. The vest is done, the snares are reset, the fire is good, and there is a meal on it. That is sufficient for a December evening at Day 168.
 
+
+### 6:18 PM · Supper by Lamplight
+
+The hare had been on the hearthstones an hour by the time I pulled the birch bowl toward me. The broth had gone dark and fragrant — something in the bone joints releasing, the smell close and good in the cold cabin air. I ate sitting cross-legged on the floor with the lap robe pulled up to my chest, lamp guttering low on the shelf behind me. The joints came apart cleanly; I ate them with my hands the way you do when no one is watching and there is no reason to be otherwise.
+
+The vest sat on my shoulders the whole time, and I kept noticing the collar trim — the way the marten fur held the warmth at my throat without bulk. The stitching from this morning already feels settled, as if it has always been there. That is the best a thing can do: become ordinary.
+
+Outside: nothing. Full dark past 17:30, the cold absolute and still. The stream locked under ice. No wind. The kind of night that presses against the walls and finds nothing to push through.
+
+I cleaned the bowl and set it back on the bench. Set the bone scraps on a bark scrap to take out in the morning, away from camp. Trimmed the lamp wick and let it burn low. Stretched out on the plank floor with the lap robe and the sleeping bag and lay there for a while just listening to the small sounds of the fire settling. Enough done. Good day.
+
