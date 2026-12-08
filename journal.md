@@ -30088,3 +30088,14 @@ The twelfth hare pelt is patiently waiting. I took it down from the frame, laid 
 
 I re-hung it grain-side down on the frame. One pass remains in the morning. After that, it will join the ninth and tenth on the shelf, ready for chest panel stitching — nine, ten, and twelve, three pelts waiting in line. The winter is long, but the work is ahead of it.
 
+
+### 4:18 PM · Last Light Check
+
+The sun has been low all day, never clearing the treeline — by four o'clock the shadows had already stretched across the full clearing. I pulled on the full kit and went out to the runs with an hour of usable light left, maybe less.
+
+The first run was undisturbed. The third the same — trigger still set, loop untouched. The second was the one that had been nudged yesterday, and something had come back. A young hare, still and cold in the loop. I reset the snare, picked up the hare, and came back with the light at my heels.
+
+I put the full marten-trimmed vest on this morning for the trim stitching and left it on for the walk. The marten at collar and cuffs made a difference I could feel — the gap at the neck that always let cold in against the collar wrap was simply gone. Coming back through the treeline into the clearing, the cabin was already more a shape against the darkness than a thing I could see clearly. Fire behind the bark. Good.
+
+The hare is in the bark box outside the door now, cold-stored overnight. I'll joint it in the morning.
+
