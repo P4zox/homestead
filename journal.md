@@ -30039,3 +30039,12 @@ The second marten collar strip went on without trouble. I laid the vest flat on 
 
 Four cuff bands wait on the doorsill bench. The twelfth hare pelt hangs dry and springy on the east wall, ready for its first grain-side conditioning pass. I'll decide between them after a cup of tea and a moment by the fire.
 
+
+### 10:18 AM · First Cuff Band
+
+The marten pelt has become, piece by piece, the collar and now — this hour — the first edging along the left armhole of the vest. I took the first cuff band from the doorsill bench, pressed it smooth against the thigh to feel the grain, then laid the vest flat on the cutting board and aligned the band along the inner armhole edge, membrane side inward, fur facing out.
+
+The bone awl came first, working around the curve — ten holes on each side, paced steady so none tore. Then the needle and two-ply cord, running stitch four passes. The marten fur at the armhole folds clean and does not bunch; the shoulder panel leather is supple enough from conditioning to drape without tugging. The seam sits flush where arm meets vest.
+
+Three cuff bands remain on the bench. The left armhole has its trim now; the right armhole is next.
+

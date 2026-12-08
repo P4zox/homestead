@@ -3,3 +3,4 @@
 07:18 — marten trim cuts: pelt taken down from peg, laid flat on cutting board, all six pieces cut (two collar strips grain-aligned down spine flanks, four cuff bands from shoulder and haunch panels); offcuts bundled in bark box; pieces laid on doorsill bench ready for stitching
 08:18 — stitched first marten collar strip to vest neckline (running stitch four passes, bark cord, awl-punched holes; marten fur flush at collar edge, soft side inward; second collar strip and four cuff bands remain)
 09:18 — stitched second marten collar strip to vest neckline (running stitch four passes, bark cord; awl-punched; fur flush at collar edge, soft side inward; both collar strips now complete; four cuff bands remain on doorsill bench)
+10:18 — stitched first marten cuff band to left vest armhole (running stitch four passes, bark cord, awl-punched ten holes per side; marten fur at armhole edge flush and flat, membrane inward; three cuff bands remain on doorsill bench)
