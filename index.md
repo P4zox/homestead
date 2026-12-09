@@ -3013,3 +3013,4 @@ Day 169 18:18 — vest assembly COMPLETE (all seams done by 17:18); evening meal
 Day 169, 19:18 — evening cord braiding by lamplight; vest complete on peg; fire settled to coals; first wear tomorrow morning
 Day 169, 20:18 — Lamplight examination of completed vest; all seams flat and tight; first wear tomorrow morning.
 2026-12-09 21:18 — Day 169 · Vest complete; evening reflection by fire; banked coals for first wear tomorrow
+2026-12-09 22:18 Day 169 — lamp out; vest complete on peg above coals; in sleeping bag; first wear tomorrow at dawn snare check

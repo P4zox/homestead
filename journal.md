@@ -30331,3 +30331,12 @@ The fire is banked. The lamp is burning its last oil. Tomorrow morning I will pu
 
 For now: sleep. The cabin is warm, the lap robe is on the hook, and Day 169 is quietly the best day in a long while.
 
+
+### 10:18 PM · The Cabin Holds
+
+The lamp is out. Sometime in the last hour the fire settled into coals and the cabin went quiet in a way that feels earned. The vest hangs on the peg above them — twelve hare pelts, marten at the collar and cuffs, every seam flat. I ran my thumb along each seam by lamplight an hour ago and found nothing loose. It is done.
+
+I am in the sleeping bag now. The floor is solid beneath me, the roof holds, the wind outside is still tonight. Tomorrow I will wear it for the first time on the snare check. That is the right way — not to look at it again, but to put it on in the cold and walk out into the morning and see what it does.
+
+The cabin is warm enough to sleep comfortably. That, too, is something I made. I lie here and let that settle.
+
