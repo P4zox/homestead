@@ -30311,3 +30311,12 @@ I pulled out the cord coil and braided by lamplight. No particular urgency, just
 
 Tomorrow morning I will put the vest on for the first time and walk the snare line. The cold at that hour will tell me whether all those weeks of work held together.
 
+
+### 8:18 PM · Vest by Lamplight
+
+The cabin is quiet now. The fire has settled to a low orange pulse, and the lamp holds its small circle of gold. I lifted the vest from its peg above the fire — just to feel it. The weight surprised me again, as it always does with something you've built piece by piece: each pelt lighter than nothing on its own, and together somehow substantial. I turned it in my hands, running a thumb along the marten collar. The fur there is still the finest thing I own. Dense and dark, soft in a way the hare never quite is. I found each seam by feel — the chest panel joins, the shoulder lines, both side edges, the shoulder connections I finished just this afternoon — all flat, all tight. Nothing shifted. Nothing will.
+
+Tomorrow I'll walk the snare line in it for the first time. That's when I'll know if it's enough. But tonight, turning it in the lamplight with the seams smooth under my fingers and the marten trim warm against my palm, it looks like it might be.
+
+I hung it back above the fire. The lamp is low but steady. I'll be asleep before long.
+
