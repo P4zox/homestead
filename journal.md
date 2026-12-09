@@ -30269,3 +30269,12 @@ The seam is flat and firm. Both side seams closed now. The back panel spans the 
 
 The light today has been low and clean, the kind of pale winter sun that makes the snow bright on the slope. Tomorrow the shoulders; tonight the lap robe and the fire.
 
+
+### 4:18 PM · Left Shoulder Seam
+
+The light today dies early — I could see the treeline softening in the last hour, sky going that pale iron color it does in hard winter. I took the vest down from its peg and carried it to the door while there was still good grey light coming in. Both side seams are solid, the back panel hanging flat. The shoulder is the last structural join before the whole back section is done.
+
+I measured the top edge of the back panel against the left shoulder of the vest body, membrane-to-membrane. Awled holes four per hand-width from the neck seam outward to the armhole — eight holes total, clean and even. Set the bark cord and ran the stitch four passes, drawing the edges snug. When I tied off and held the vest up against the doorframe, the left shoulder sat square and flat. The seam takes no pull or pucker. One shoulder solid.
+
+The right side wants the same treatment. The light is nearly gone now — full dark will come by 17:30 — but the lamp will be enough for a short seam run. I have bark cord ready. The fire has been slow and good all afternoon; the cabin is warm. The vest hangs back on its peg, left shoulder flush, the back panel a full piece of the garment now instead of a thing I am adding to it.
+
