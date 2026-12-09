@@ -30349,3 +30349,25 @@ Tomorrow I will put it on for the first time before the snare check. I have been
 
 The fire settles. The cold presses at the door and finds no way through. I let my eyes close.
 
+
+---
+
+# Day 170 — Thursday, 10 December 2026
+*early winter · hard frost; pale winter sun low over treeline; still air, cold biting*
+
+### 6:18 AM · First Wear
+
+The cabin was still warm from banked coals when I woke. The vest hung exactly where I'd left it — above the fire on its peg, the marten collar dark against the birch wall. I lifted it down. The hide was warm from the night. I pulled it over my shoulders.
+
+It fit. The chest panel came down flush, the side seams held without pulling, and the marten trim at the collar settled in a soft ring around my throat. I stood there in the quiet cabin for a moment, just feeling the weight of it.
+
+Then I went out.
+
+The cold met my face right away — brutal at half past six in December, all bright frost and no mercy. But the vest held. The hare fur came between me and the wind the moment I stepped out from under the eave. The marten collar sealed at my jaw. My hands, in mittens, barely noticed. I walked the snare circuit and found myself paying attention to other things: the pale light on the iced stream, the way my breath rose clean and even, the creak of frozen ground underfoot.
+
+All three snares were empty. I reset them without hurry.
+
+Walking back across the clearing, I paused at the woodstore. Birch and pine eave-high under the shelter. Frost on the east bench mulch. The cabin tallow-sealed and solid against the winter light. And the vest warm and present across my back — the thing I'd been building toward, stitch by stitch, through all those evenings.
+
+This is what readiness feels like. I had forgotten it was possible to not feel cold.
+
