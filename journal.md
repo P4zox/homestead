@@ -30196,3 +30196,14 @@ The cabin is quiet at this hour. The fire has built itself back to a solid warmt
 ### 8:18 AM · Third Pass, Eleventh Pelt
 
 The eleventh pelt was cold on the east frame when I lifted it down — even a few steps from the fire the air bites. I pressed tallow into the grain side by touch more than sight, working from shoulder down, spine to flank. Long strokes with the birch smoother, slow and even. The pelt took it without protest, the hide warming slightly in my hands as it absorbed. No dry patches this time — the first two passes did their work. By the last strokes the grain side held that full even sheen I look for: soft resistance, slight give, the whole surface alive rather than stiff. I hung it grain-side down on the south wall beside the twelfth. Two pelts now settled and ready. I do not have a name yet for what they will become — only that my hands are warmer this winter than last, and that the work will show me where to go next.
+
+### 9:18 AM · Two Pelts, One Plan
+
+The two pelts have been grain-side down on the south wall since morning — the eleventh since eight, the twelfth since before first light. When I unpin them now, the grain sides come up dry and smooth-set, the tallow absorbed in full. I hold each up to the door-gap light and run a thumb from crown to hem: even sheen, no soft patches, no roughness. Both are done.
+
+I have been turning the vest over in my mind for a few days. The chest panel closes the front against wind; the marten collar and cuffs seal neck and wrists. But the back stays only the original hides — good, but not layered. In deep winter cold finds every thin place, and the shoulder blades are where I feel it most when I am bent over the fire or sitting at the bench.
+
+Two pelts makes a back panel possible. I take the vest down from its peg and lay it flat on the cutting board, back-side up. The span is wider than the chest: shoulder to shoulder about nine hand-widths, collar to hem about seven. I find a bark scrap large enough and score the outline with the bone awl — nine-wide by seven-tall, two panels side by side, a center seam running spine-length. The measurements sit right. I leave the layout scrap pinned under the lamp and rehang the vest.
+
+Nothing is cut yet. But the shape of the work is clear, and that is enough for one morning hour.
+

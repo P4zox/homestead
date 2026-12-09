@@ -3000,3 +3000,4 @@ Day 168 (2026-12-08) 20:18 — first grain-side conditioning pass on eleventh ha
 Day 169 · 2026-12-09 · 06:18 · Third Pass, Clear Grain — final conditioning pass on twelfth hare pelt (COMPLETE); bones disposed; fire rebuilt; eleventh pelt (two passes remain)
 2026-12-09 Day 169 07:18 — second conditioning pass on eleventh hare pelt; one pass remains; cabin warm, frost still on the ground outside
 Day 169 (2026-12-09) 08:18 — third and final conditioning pass on eleventh hare pelt; pelt COMPLETE; both eleventh and twelfth pelts settled and ready
+2026-12-09 Day 169 09:18 — Two Pelts, One Plan — took down both settled pelts (11th and 12th, complete), verified finish; scored back panel layout on bark scrap (nine-wide by seven-tall, two pelts, center seam)
