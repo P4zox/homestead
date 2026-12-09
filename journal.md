@@ -30340,3 +30340,12 @@ I am in the sleeping bag now. The floor is solid beneath me, the roof holds, the
 
 The cabin is warm enough to sleep comfortably. That, too, is something I made. I lie here and let that settle.
 
+
+### 11:18 PM · Before First Wear
+
+The cabin is fully dark, only the orange pulse of coals beneath the ash. I am in the sleeping bag, back against the birch planks, fur hat pulled low, lap robe folded alongside me. The vest hangs on the peg above the fire — I cannot see it in this light, but I know its shape by heart now: the shoulder span, the chest panel lying flat, the marten collar dense and soft at the neckline.
+
+Tomorrow I will put it on for the first time before the snare check. I have been thinking about that moment off and on since I tied the last knot. Not much to it, really — slip it over the shoulders, work the front panels together, feel whether it sits right. But I have had my hands on these pelts for so long that it feels like something.
+
+The fire settles. The cold presses at the door and finds no way through. I let my eyes close.
+

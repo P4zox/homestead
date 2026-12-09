@@ -16,3 +16,4 @@
 20:18 — lifted completed vest from peg; examined by lamplight; ran thumb along each seam (chest panel joins, shoulder lines, side edges, collar and cuff trim); all flat and tight; marten collar dense and warm; hung back above fire; lamp low and steady; preparing for sleep
 21:18 — sat by dying fire; vest hanging complete above coals; ran through tomorrow plan (first wear, snare check at dawn); fire banked well; lamp guttering; settling toward sleep
 22:18 — lamp out; in sleeping bag; vest hanging complete above fire coals; fire banked; first wear tomorrow morning snare check; sleep
+23:18 — in sleeping bag; cabin dark; coals settling under ash; vest complete on peg above fire; lay still, let eyes close; first wear tomorrow morning snare check
