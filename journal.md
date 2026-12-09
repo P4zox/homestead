@@ -30302,3 +30302,12 @@ There is a plain satisfaction in finishing a thing you set out to make. I did no
 
 The fire is banked well. The lamp burns low. The cabin is very quiet and very warm.
 
+
+### 7:18 PM · Lamplight, Loose Ends
+
+The meal is done. The hare broth sat warm in my stomach and I stayed by the fire longer than I needed to, just watching the flames. The vest hangs above me on the peg — all twelve pelts stitched and trimmed, marten at the collar and cuffs and both front faces — and I keep glancing up at it. It does not feel entirely real yet that it is finished.
+
+I pulled out the cord coil and braided by lamplight. No particular urgency, just the rhythm of it: two-ply, arm's length by arm's length. The fire had settled to coals by then and the cabin was warm and quiet. My hands know this motion now.
+
+Tomorrow morning I will put the vest on for the first time and walk the snare line. The cold at that hour will tell me whether all those weeks of work held together.
+
