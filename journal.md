@@ -30192,3 +30192,7 @@ The second pass goes slower than the first — the pelt holds more now, and the 
 
 The cabin is quiet at this hour. The fire has built itself back to a solid warmth, the two completed pelts pegged on the south wall, the lap robe folded on the bench. Outside the frost still holds the ground white, and the low sun has just cleared the treeline — pale and cold but real. It is a good morning to work carefully at small things.
 
+
+### 8:18 AM · Third Pass, Eleventh Pelt
+
+The eleventh pelt was cold on the east frame when I lifted it down — even a few steps from the fire the air bites. I pressed tallow into the grain side by touch more than sight, working from shoulder down, spine to flank. Long strokes with the birch smoother, slow and even. The pelt took it without protest, the hide warming slightly in my hands as it absorbed. No dry patches this time — the first two passes did their work. By the last strokes the grain side held that full even sheen I look for: soft resistance, slight give, the whole surface alive rather than stiff. I hung it grain-side down on the south wall beside the twelfth. Two pelts now settled and ready. I do not have a name yet for what they will become — only that my hands are warmer this winter than last, and that the work will show me where to go next.
