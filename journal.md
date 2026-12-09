@@ -30249,3 +30249,12 @@ I brought the vest down from its peg and held both pieces together: the back pan
 
 By early afternoon the left side seam was half done — running stitch four passes, bark cord, needle finding each hole clean in the grey winter light that slanted in at the door. I tied off at the midpoint and hung the whole assembly back on its peg. Right side next, then shoulders. The vest grows heavier in my hands with each piece added.
 
+
+### 2:18 PM · Left Seam Done
+
+Pickup up the left side seam from the midpoint tie-off — the light near the door still sufficient, pale winter sun holding steady at this hour. I ran the stitch four passes from the halfway mark down to the hem corner, keeping tension even, each pass crossing the last. When the final knot cinched tight and I held the seam flat between my fingers, it did not give. That seam is done.
+
+The back panel hangs now on the peg beside the vest, the spine seam and left side both closed. The right side seam is what remains. After that, the shoulder joins, and the back panel will be part of the vest — a full rear wall of fur between myself and the cold.
+
+The cabin is warm. The woodstore is deep. I am not in a hurry, but I am steady.
+
