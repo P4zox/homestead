@@ -3009,3 +3009,4 @@ Day 169 (2026-12-09 14:18) — Back panel left side seam completed; right side s
 2026-12-09 15:18 Day 169 — right side seam of back panel complete; both side seams closed; shoulder attachment next
 2026-12-09 Day 169 16:18 — back panel left shoulder seam complete; right shoulder seam next
 2026-12-09 17:18 | Day 169 | Right shoulder seam complete — back panel fully attached, vest assembly closed; lamplight, last of winter afternoon
+Day 169 18:18 — vest assembly COMPLETE (all seams done by 17:18); evening meal: hare from cold storage, broth by fire; vest hung on peg above fire for first time

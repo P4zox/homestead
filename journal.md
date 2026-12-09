@@ -30291,3 +30291,14 @@ Right shoulder seam: complete. Back panel fully attached. The vest is closed.
 
 I hung it on its peg above the fire for the first time assembled whole. It turned slowly in the warm air. I ate the last of yesterday's hare with the lap robe across my knees and watched it turn. Tomorrow I will put it on and not take it off until spring.
 
+
+### 6:18 PM · Vest Done, Hare Broth
+
+The last knot was tied an hour ago — the right shoulder seam, by lamplight, the needle threaded with care in that slow amber glow. And then the vest was done. I hung it on the peg above the fire and stood back and looked at it for a long moment: marten collar thick and even at the neckline, cuff bands flush at both armholes and both front faces, twelve hare pelts from clearing to seam. All of it, made here.
+
+I kept looking at it while I brought the hare in from cold storage and set the birch bowl over the coals. The broth came up slowly, good and dark. I ate with the lap robe across my knees and the lamp steady on the shelf tray. The wind pressed at the bark roof tonight — not hard, but present — and the cabin held it without any question.
+
+There is a plain satisfaction in finishing a thing you set out to make. I did not rush this. I let each piece be what it needed to be: conditioned properly, stitched tight, every seam flat and firm. Now it hangs whole on its peg. Tomorrow I will wear it for the first time, out to the snares, into the cold. I think it will hold the warmth.
+
+The fire is banked well. The lamp burns low. The cabin is very quiet and very warm.
+
