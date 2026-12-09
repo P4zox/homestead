@@ -30229,3 +30229,14 @@ I stood a moment in the brush before turning back. Something had come through ov
 
 Back at the cabin in twenty minutes. The fire had held to a steady bed of coals while I was out. I added two birch splits and let it climb. The cold-stored hare from yesterday is still in the bark box outside the door — tonight I will eat well regardless. The back panel seam is waiting on the shelf. I will take it up again by lamplight.
 
+
+### 12:18 PM · Center Seam Done
+
+After the snare check I ate cold from the bark box — the last of yesterday's hare, still good, the chill keeping it. Then I carried the half-finished back panel to the door and sat on the doorsill bench where the noon light falls furthest in.
+
+The second half of the center seam went steady. The holes were already awled, so it was simply needle, cord, pull, repeat — running stitch four passes, the same rhythm as the first half. I picked up from the midpoint tie-off without trouble and worked south to the hem. When I reached the end I turned back twice, knotted, and bit the cord.
+
+I ran my thumb down both sides of the join. Flat, tight, no gap, no pucker. The two pelts are one piece now — nine hands wide, seven tall, membrane-to-membrane the full spine length. I held it up against the door frame to get a sense of it and it looked right: deep and broad, more than enough to cover the back of the vest from collar to hem with room to spare.
+
+Folded it once along the center seam and set it on the doorsill bench beside the bark layout scrap. The panel is ready for side seams. The fire is banked low; the cabin is warm. Outside the light is thin and pale, the trees still against hard frost. A good noon.
+
