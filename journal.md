@@ -30218,3 +30218,14 @@ Then needle and cord. The first stitch pulled the two skins together at the top;
 
 I reached the halfway point and paused — thread tied off, seam checked flat, no puckering. It is holding well. The two pelts are becoming one piece, the center spine disappearing into the stitch line. I will finish the second half this evening by lamplight.
 
+
+### 11:18 AM · Snares at Midday
+
+I pulled on my mittens and stepped out just past mid-morning. The sun had cleared the treeline and sat low and pale over the pines — bright enough to make the frost on the grass blades glitter, cold enough that my breath was still a plume the whole walk out. The snare line is fifty paces into the brush, three loops set along the run where the sign is thickest.
+
+All three empty today. No catch, no disturbance — the sticks had not been knocked, the loops still hung open. I checked each one carefully anyway, pressing the trigger twigs to feel their tension, tracing the bark cord back to the staked anchor. The first loop had been fraying at the half-hitch; I cut it back a finger-width and rethreaded it with fresh cord from the coil in my vest pocket. The splice is clean now, the loop hangs true.
+
+I stood a moment in the brush before turning back. Something had come through overnight — there was a small depression in the frost where a shape had crouched and turned, maybe a raven, maybe just the light playing tricks with the shadows. The hare are still running this line; the signs say so. Today they went elsewhere.
+
+Back at the cabin in twenty minutes. The fire had held to a steady bed of coals while I was out. I added two birch splits and let it climb. The cold-stored hare from yesterday is still in the bark box outside the door — tonight I will eat well regardless. The back panel seam is waiting on the shelf. I will take it up again by lamplight.
+
