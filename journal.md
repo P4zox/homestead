@@ -30258,3 +30258,14 @@ The back panel hangs now on the peg beside the vest, the spine seam and left sid
 
 The cabin is warm. The woodstore is deep. I am not in a hurry, but I am steady.
 
+
+### 3:18 PM · Right Side Seam
+
+The left side holds firm, a clean spine of cord from corner to hem. I took the vest down from its peg, opened it out on the cutting board, and laid the back panel right side up — right edge exposed, alignment marks lined. Membrane to membrane, corner matched to the vest opening face. The awl work went steadily in the cold air near the door: four holes per hand-width, corner to hem, same spacing as every seam this week.
+
+Threaded the bone needle, started from the top corner. Four passes, the cord doubling back, tension held even throughout. At the hem corner I drew the final pass through, knotted it tight, trimmed the tail short.
+
+The seam is flat and firm. Both side seams closed now. The back panel spans the full width of the vest — center seam running the spine, left and right sides drawn in. Three seams done. Only the shoulder attachment remains before this vest is whole.
+
+The light today has been low and clean, the kind of pale winter sun that makes the snow bright on the slope. Tomorrow the shoulders; tonight the lap robe and the fire.
+
