@@ -30240,3 +30240,12 @@ I ran my thumb down both sides of the join. Flat, tight, no gap, no pucker. The 
 
 Folded it once along the center seam and set it on the doorsill bench beside the bark layout scrap. The panel is ready for side seams. The fire is banked low; the cabin is warm. Outside the light is thin and pale, the trees still against hard frost. A good noon.
 
+
+### 1:18 PM · Side Seam Begun
+
+The center seam sat flat on the doorsill bench, the two pelts joined spine-to-spine into a single broad panel. I turned it in the afternoon light coming low through the door and checked the grain side — even sheen edge to edge, no puckering along the stitch line. It held.
+
+I brought the vest down from its peg and held both pieces together: the back panel aligned membrane-to-membrane at the left side opening edge. The chest panel stitching from earlier in the week had set the lines, and the back panel followed them closely. I tied a bark cord loop around both loosely to hold the alignment, then walked the bone awl down the left edge — four holes per hand-width, matching the chest panel spacing, corner to hem.
+
+By early afternoon the left side seam was half done — running stitch four passes, bark cord, needle finding each hole clean in the grey winter light that slanted in at the door. I tied off at the midpoint and hung the whole assembly back on its peg. Right side next, then shoulders. The vest grows heavier in my hands with each piece added.
+
