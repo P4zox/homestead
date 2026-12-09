@@ -30207,3 +30207,14 @@ Two pelts makes a back panel possible. I take the vest down from its peg and lay
 
 Nothing is cut yet. But the shape of the work is clear, and that is enough for one morning hour.
 
+
+### 10:18 AM · Center Seam
+
+Both pelts came off the south wall dry and even, the grain side finished smooth and the tallow long set in. I held them membrane-to-membrane along their spine edges and checked the alignment — the layout scrap from the doorsill bench made it easy to see where the seam wanted to run.
+
+I settled at the bench with the two pelts flat and the bone awl in hand. Working down the spine edge, I punched holes in a steady row — four per hand-width, keeping just inside the border scored on the layout scrap. The holes came clean through both layers. By the time I reached the hem end, the channel was done.
+
+Then needle and cord. The first stitch pulled the two skins together at the top; each pass drew the seam a little tighter. Running stitch, four passes as I always do, working toward the hem. The cabin was quiet except for the small pop of the fire. Outside, the pale winter sun crossed its low arc without much drama, throwing a strip of cold light across the floor near the door.
+
+I reached the halfway point and paused — thread tied off, seam checked flat, no puckering. It is holding well. The two pelts are becoming one piece, the center spine disappearing into the stitch line. I will finish the second half this evening by lamplight.
+
