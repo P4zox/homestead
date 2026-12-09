@@ -30371,3 +30371,12 @@ Walking back across the clearing, I paused at the woodstore. Birch and pine eave
 
 This is what readiness feels like. I had forgotten it was possible to not feel cold.
 
+
+### 7:18 AM · The Marten Scraps
+
+Came in from the circuit with cold in my knuckles but warmth everywhere else — the vest had proved itself again. All three loops empty; reset them and came back.
+
+Built up the fire and heated water for broth. While it heated, I opened the bark box — the marten offcuts bundled since Day 168 — and spread them on the doorsill bench. Four small pieces, the trimmings from the cuff cuts. I turned them over in the lamplight, measuring with my palm. Enough perhaps for a small hood trim, or fur-faced wrist guards for a future garment. Nothing urgent — just taking the measure of what remains.
+
+The broth was ready. I drank it standing, looking at the gray morning through the gap above the door. Full cold-weather kit; cabin steady; woodstore full. It feels like a landing place after a long run of work. Good to pause here and let the next thing come clear.
+

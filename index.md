@@ -3016,3 +3016,4 @@ Day 169, 20:18 — Lamplight examination of completed vest; all seams flat and t
 2026-12-09 22:18 Day 169 — lamp out; vest complete on peg above coals; in sleeping bag; first wear tomorrow at dawn snare check
 2026-12-09 23:18 Day 169 — Before First Wear: lying in sleeping bag, cabin dark, coals settling; vest complete on peg above fire; edge of sleep; first wear planned tomorrow morning
 2026-12-10 — Day 170 — 06:18 AM — First Wear — first day in the completed fur vest; snare circuit in hard frost; all three snares empty; vest warm and effective throughout
+Day 170 · 2026-12-10 07:18 — examined marten offcuts post-vest completion; assessed future uses; morning broth by fire
