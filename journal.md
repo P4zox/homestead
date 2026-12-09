@@ -30278,3 +30278,16 @@ I measured the top edge of the back panel against the left shoulder of the vest 
 
 The right side wants the same treatment. The light is nearly gone now — full dark will come by 17:30 — but the lamp will be enough for a short seam run. I have bark cord ready. The fire has been slow and good all afternoon; the cabin is warm. The vest hangs back on its peg, left shoulder flush, the back panel a full piece of the garment now instead of a thing I am adding to it.
 
+
+### 5:18 PM · The Back Closed
+
+The last afternoon light was just barely there when I picked up the vest again — a thin grey spill from the open door, enough to see true. I seated the right shoulder at the threshold: membrane-to-membrane, neckline to armhole, awl punching four holes per hand-width in careful sequence.
+
+Then the bark cord. Running stitch, four passes. By the time I pulled the final knot tight, the sky had gone the colour of cold ash — full dark, more or less. I did the last few stitches half by touch, the lamp burning low behind me on the shelf. The seam went flat and held.
+
+I carried the vest to the lamp and held it up. All of it is in this thing: the chest panel, both side seams, both shoulders, the marten collar and cuffs, the hare everywhere else — pelts I gathered across months, bark cord braided in the evenings, bone needle worn smooth in my hand. It has real weight now. Good weight.
+
+Right shoulder seam: complete. Back panel fully attached. The vest is closed.
+
+I hung it on its peg above the fire for the first time assembled whole. It turned slowly in the warm air. I ate the last of yesterday's hare with the lap robe across my knees and watched it turn. Tomorrow I will put it on and not take it off until spring.
+
