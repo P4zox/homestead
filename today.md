@@ -14,3 +14,4 @@
 18:18 — cooked and ate hare from cold storage (broth, birch bowl over coals); evening meal by fire with lap robe across knees; vest hanging complete on peg above fire; lamp burning low; fire banked for night
 19:18 — braided cord by lamplight after evening meal (two-ply, arm-lengths; coil growing for future work); vest hangs complete above fire; fire settled to coals; first wear of vest planned for tomorrow morning snare check
 20:18 — lifted completed vest from peg; examined by lamplight; ran thumb along each seam (chest panel joins, shoulder lines, side edges, collar and cuff trim); all flat and tight; marten collar dense and warm; hung back above fire; lamp low and steady; preparing for sleep
+21:18 — sat by dying fire; vest hanging complete above coals; ran through tomorrow plan (first wear, snare check at dawn); fire banked well; lamp guttering; settling toward sleep

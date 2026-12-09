@@ -30320,3 +30320,14 @@ Tomorrow I'll walk the snare line in it for the first time. That's when I'll kno
 
 I hung it back above the fire. The lamp is low but steady. I'll be asleep before long.
 
+
+### 9:18 PM · Before First Light
+
+The vest hangs above the fire in the dark, its outline solid against the glow. I ran my thumb along each seam one more time earlier — collar, shoulders, chest panel, side edges — and everything held. Marten fur flush and dense, twelve hare pelts solid in the body, all the stitching flat and tight. It is the most complete thing I have made since the cabin itself.
+
+I find I do not want to do anything else with it tonight. It is done. That is enough.
+
+The fire is banked. The lamp is burning its last oil. Tomorrow morning I will put the vest on for the first time and walk the snare line in it. I have been thinking about that — the way cold December air will hit the collar and go no further. The marten will hold the neck. The chest panel will hold the chest. I know it will work. But I want to feel it.
+
+For now: sleep. The cabin is warm, the lap robe is on the hook, and Day 169 is quietly the best day in a long while.
+
