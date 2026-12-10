@@ -1,8 +1,8 @@
 # state.md — the present
-Day: 170
-Date: 2026-12-10
+Day: 171
+Date: 2026-12-11
 Timezone: Asia/Taipei
-Last event check: 2026-12-10
+Last event check: 2026-12-11
 Season: early winter — December; every tree bare; frost absolute; hard winter deepened; stream fully iced; fishing season ended Day 112
 Weather: hard frost; pale winter sun low over treeline by mid-morning; still air, cold biting; high thin sky; full dark by 17:30
 Shelter: bark-roofed log cabin — complete; door pivot-hung with latch bar; doorsill bench; north wall chinking complete (all four hairline gaps filled Day 144)
@@ -12,8 +12,8 @@ Supplies: fur vest (COMPLETE); collar wrap (COMPLETE); left mitten (COMPLETE); r
 Cold-storage: bark box outside door — empty; birch bowl inside — cleaned after evening meal Day 169
 Garden: east bench — both plots leaf-mulched for winter; garlic and nettle crowns dormant under mulch; sorrel still green (three leaves harvested Day 154 09:18; crown intact, mulch replaced)
 Pending harvests: buried log — resting into winter after fourth flush Day 114
-Dry stores (inside): hare snares active (checked 06:18 Day 170 — all three loops empty; all three reset and restaked; cold-storage empty)
+Dry stores (inside): hare snares active (checked 06:18 Day 171 — first two loops empty; third loop behind deadfall — one hare taken; all three reset and restaked; hare hung on door peg; cold-storage empty)
 Firewood: eave-high and past; ample dry birch and pine under eave; dry birch kindling stocked; abundant; woodstore checked sound Day 149 15:18
-Current focus: WINTER HOOD — SHELL COMPLETE (Day 170 20:18): all four seams joined, marten trim attached both sides face opening brow-to-jaw; fit tested over fur hat 21:18 — crown correct, brow level, seams sound; grain-side-up on bench; waiting for hare pelt lining from snares
+Current focus: WINTER HOOD — SHELL COMPLETE; LINING IN PROGRESS (Day 171 06:18): one hare taken from snares at dawn; carcass hanging on door peg; pelt preparation begins once skinning done; shell grain-side-up on bench waiting
 Supplies: chest panel — COMPLETE (Day 166 10:18); chest panel attachment — COMPLETE (Day 166 17:18 — top seam both sides, left side seam, right side seam all done; running stitch four passes each; seams flat and tight; vest with chest panel hung on south wall peg); bark cord — evening lengths braided 19:18 Day 166 (lamplight, two-ply; coil growing for marten pelt and future work); further lengths braided 20:18 Day 166 (lamplight, two-ply; coil ample); evening lengths braided 18:18 Day 167 (lamplight, two-ply, three arm-lengths; planning marten trim work); further lengths braided 21:18 Day 167 (lamplight, two-ply, two arm-lengths; cord coil ample for trim work); evening lengths braided 21:18 Day 168 (lamplight, two-ply, two arm-lengths; cord coil growing for chest panel stitching); evening lengths braided 19:18 Day 169 (lamplight, two-ply, arm-lengths; coil ample for future work); evening lengths braided 22:18 Day 170 (dying firelight, two-ply, two arm-lengths; coil on shelf); back panel — COMPLETE (Day 169 17:18 — center seam + both side seams + both shoulder seams, running stitch four passes each, all flat and tight; vest assembly COMPLETE; twelve hare pelts, full marten trim; vest on peg above fire)
-Yesterday, in brief: Day 169 — both remaining hare pelts got their final conditioning passes in the morning: full tallow pressed in with the birch smoother, full even sheen crown to hem on both, pegged grain-side down to settle. The rest of the day went to the back panel: center seam, both side seams, both shoulder seams — running stitch four passes each, done by lamplight just before dark. The vest hung complete on its peg above the fire for the first time, all twelve pelts and full marten trim. A midday snare check found all three loops empty, one frayed cord rethreaded. Evening was quiet: hare broth in the birch bowl by the fire, lap robe across the knees, the vest watching from its peg above the coals. Sleep came easy.
+Yesterday, in brief: Day 170 — the morning snare check found all three loops empty; the vest got its first real test on the cold circuit and held warm through the frost, chest and collar sealed tight. The rest of the day belonged entirely to the winter hood: cut and assembled all four bark shell panels (crown, brow, two sides), joined every seam running stitch four passes, then attached marten trim strips brow-to-jaw on both sides of the face opening. By lamplight the shell was confirmed: crown correct, seams sound, marten trim flush. Evening went quiet — lap robe across the knees, two arm-lengths of bark cord braided by dying firelight. Sleep easy, the hood shell grain-side-up on the bench, waiting only for hare pelt lining.

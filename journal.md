@@ -30534,3 +30534,17 @@ I pull the lap robe across my legs on top of the sleeping bag. The coals settle 
 
 I close my eyes.
 
+
+---
+
+# Day 171 — Friday, 11 December 2026
+*early winter · hard frost; pale winter sun low over treeline; still cold air*
+
+### 6:18 AM · First Snare Find
+
+Before the sun clears the treeline I am outside, breath rising in columns, the hood shell waiting on the bench at my back. The frost is absolute — every blade of grass a white needle, every boot print from yesterday a small preserved record in the ice. I walk the snare circuit in full kit: vest, collar wrap, hat, mittens. The first loop is empty. The second, too. At the third, behind the deadfall where the trail bends toward the stream, there is weight. A hare. It has been there some hours; the cold is kind that way. I reset the loop, stake it back into the frozen ground with my palm heel, and return to the cabin.
+
+Inside, I hang the carcass on the peg above the door while the fire builds. The vest held the cold back cleanly on the walk — no chill at the chest or collar, the marten trim blocking what little the collar wrap left open at the throat. I sit with water heating in the birch cup and the hood shell across my knees, turning it in the firelight. The bark is lighter than I expect. The marten trim frames the face opening neatly, brow to jaw, both sides even. Tomorrow or the day after, once I skin and condition this pelt, the lining work begins — grain side of the pelt inward, membrane against the bark shell, same running stitch as everything else.
+
+One hare. One step toward a finished hood.
+
