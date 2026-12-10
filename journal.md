@@ -30420,3 +30420,12 @@ With the frame confirmed, I turned to the next problem: the outer shell panels. 
 
 The frame and the scored strip together on the doorsill bench. The shape is becoming real.
 
+
+### 12:18 PM · Crown Panel, Cut Free
+
+Noon light came through the door gap at a low angle, throwing the scored lines on the bark strip into clear shadow — good cutting light. I brought the strip to the cutting board and took the knife to the crown panel outline, letting the bone awl channels guide the blade rather than fighting them. Short strokes, steady pressure. The panel came free in one piece: gently arched at the crown, flat across the brow edge where it will join the front band. No splits, no ragged edges at the corners.
+
+I held it over the bark frame on the doorsill bench. The fit is close — the crown panel spans the full arch width with a finger's spare on each side for stitching allowance, which is exactly what I wanted. The curve of the panel follows the frame curve without buckling. That matters; a panel that fights the frame will pull the whole hood out of shape once the cord tightens.
+
+Set the crown panel grain-side-up beside the frame to rest. Next is the brow panel — a flatter, wider strip that will bridge from the crown panel down to the marten trim edge. I want to score it before the light shifts. Good progress for noon.
+
