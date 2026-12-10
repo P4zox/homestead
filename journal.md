@@ -30514,3 +30514,12 @@ The crown arched cleanly over the hat crown. The brow panel sat level across the
 
 The lining is what is left. Once a snare gives me something I will begin — the pelt work is straightforward now, the template already in my head. Tonight I know the shell is right. I set it back on the bench, pulled the lap robe across my knees, and sat by the coals with tomorrow in mind: snare check at first light, lining work if anything is caught. The lamp held steady. The cold pressed at the door and did not get in.
 
+
+### 10:18 PM · Last Light, Hood Done
+
+The lamp is burning low and I let it. I picked up the hood one more time by its brow panel and turned it slowly — four seams all sound, marten fur framing the face opening brow-to-jaw on both sides, crown arched without a sag. It looked like what it is: a finished thing waiting on its lining. I set it back on the bench, grain-side-up, and left it there.
+
+I banked the fire with the two largest birch rounds from the eave stack. It will hold until morning. I braided a couple of arm-lengths of cord in the last of the firelight — no particular project, just keeping the hands moving while the cabin settled to its night warmth. The lap robe was across my knees, the vest hung above the coals, and the hood sat quiet on the bench.
+
+Tomorrow the snares may have something. If they do, the lining goes in fast. If they do not, there is other tending. Either way the shell is ready, and I am glad of it.
+
