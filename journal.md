@@ -30548,3 +30548,14 @@ Inside, I hang the carcass on the peg above the door while the fire builds. The 
 
 One hare. One step toward a finished hood.
 
+
+### 7:18 AM · Skinning by Lamplight
+
+The water I set to heat at dawn was steaming by the time I hung up my kit and steadied myself at the bench. I took the hare down from the door peg — a solid animal, pelt thick and well-grown for winter — and started the skinning work while the light was still pale at the window gap.
+
+It goes faster now than it once did. The knife finds the right lines almost on its own: leg to leg across the belly, then slow at the shoulders where the pelt wants to tear if you hurry it. I kept the strokes close and even. The carcass went into the bark box outside the door once stripped, cold and clean and covered. The pelt I stretched over the flat board and pressed the edges down with cordwood sticks against the bench slats so it stays taut while it firms.
+
+The membrane will want scraping once it sets. I left it grain-side-down against the bench, drying in the still air of the cabin. The hood shell waits grain-side-up on the other end of the bench — patient, as things here tend to be. When the pelt firms up and I have the scraper angle right, the lining work can start.
+
+Ate a small meal from yesterday's store. Lamp burning low. Good morning.
+
