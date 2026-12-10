@@ -3020,3 +3020,4 @@ Day 170 · 2026-12-10 07:18 — examined marten offcuts post-vest completion; as
 Day 170, 08:18 — Decided marten offcuts: two strips for hood forward-edge trim, two in reserve; planned winter hood (bark frame + hare pelts once snares produce + marten trim) as next major project.
 Day 170 (2026-12-10) 09:18 — Scored and bent hood bark frame; set arch-down on doorsill bench to dry; lamp inside curve to hold shape; marten trim strips ready on shelf
 2026-12-10 10:18 Day 170 — Added bark brace across hood frame base; arch holding curve; frame back on bench with lamp to finish drying
+2026-12-10 11:18 — Day 170 — Hood bark frame confirmed set; crown panel scored on fresh inner bark strip; shell work begun

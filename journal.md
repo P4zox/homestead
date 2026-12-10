@@ -30411,3 +30411,12 @@ I set a second piece of inner bark across the base of the arch, brace-width, and
 
 There is nothing to rush. The hare pelts are still out in snares becoming whatever they will become. The marten trim strips wait on the shelf, patient. For now the frame just needs time and warmth.
 
+
+### 11:18 AM · Frame Sets, Panels Begin
+
+Checked the hood bark frame mid-morning. The arch held clean when I lifted the lamp — no spring-back, no creep toward flat. Two hours under warmth with the brace lashed across the base was enough; the curve has taken. I ran a fingernail along the inside of the arch and felt the stiffness that means it has dried into its shape. Set the lamp aside and left the frame on the doorsill bench to finish cooling at room temperature, brace still on.
+
+With the frame confirmed, I turned to the next problem: the outer shell panels. The hood shell needs two pieces — a crown panel and a brow panel — cut from inner bark and shaped to follow the arch. I pulled a fresh strip of inner bark from the shelf reserve and held it against the frame, marking sweep and depth with the bone awl. The crown panel should run from center-back over the arch to the brow line; the brow panel will be a narrower band that cups the forehead and anchors the marten forward-edge trim. I scored the outline of the crown panel on the bark strip — a gentle dome, wider at the top, narrowing to shoulders — and set it flat on the cutting board to let the score lines guide the cut this afternoon.
+
+The frame and the scored strip together on the doorsill bench. The shape is becoming real.
+
