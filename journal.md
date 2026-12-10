@@ -30464,3 +30464,14 @@ When I hold the joined pieces up to the frame, the right side follows the crown 
 
 The light is still pale and low but steady. I will keep going while there is enough of it.
 
+
+### 4:18 PM · Second Seam Set
+
+The doorsill bench holds all four panels in order, the crown and right side already joined by this morning's seam. A pale band of winter light still crosses the bench — the sun drops behind the treeline by 17:30, so I work while I have it.
+
+The left side panel goes in next. I lay it grain-to-grain with the crown, membrane inward, and sight along the margin to check that the curve mirrors the right side. It does. Ten holes per margin with the bone awl, spaced even, then the cord runs through — running stitch, four passes, working heel to toe of the arc. The seam pulls flush as I draw the final pass and knot off.
+
+I hold the joined shell up to the frame. Crown flanked by both sides now, two arcs rising symmetrically from the base. It is beginning to look like something you would put on your head. Two more seams — both sides down to the brow panel — and the shell will be closed.
+
+The lamp is burning steady. Outside the air is still. I will try one more seam before full dark if my hands stay warm enough.
+
