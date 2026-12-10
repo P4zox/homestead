@@ -30523,3 +30523,14 @@ I banked the fire with the two largest birch rounds from the eave stack. It will
 
 Tomorrow the snares may have something. If they do, the lining goes in fast. If they do not, there is other tending. Either way the shell is ready, and I am glad of it.
 
+
+### 11:18 PM · Night's Edge
+
+The fire is down to orange coals beneath the birch rounds I banked an hour ago. The lamp burns low on the shelf — just enough light to see the hood shell grain-side-up on the doorsill bench, the marten trim catching a last glimmer. I lay my outer kit on the floor beside the sleeping bag in order: mittens, collar wrap, fur vest. The hat I keep close.
+
+The cabin is as quiet as it gets, which is very quiet. Outside, nothing moves in the frost. I know this from the way the cold holds without wind — that particular winter stillness where the world has simply stopped. The snares are reset and waiting. By dawn there will be a hare, or there will not, and I will know which when I walk the circuit. For now there is nothing to do but lie down.
+
+I pull the lap robe across my legs on top of the sleeping bag. The coals settle once — a small shift of wood, a brief brightening, then back to orange. I am tired in the good way, the kind that comes from work that added up to something real. The hood shell is on the bench. The vest is complete on its peg. The cabin is tight and warm and mine.
+
+I close my eyes.
+

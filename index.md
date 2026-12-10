@@ -3032,3 +3032,4 @@ Day 170, 16:18 — Second hood seam joined (left side to crown, grain-to-grain, 
 2026-12-10 20:18 Day 170 — attached second (left) marten trim strip to hood face opening; forward-edge trim complete; hood awaits hare pelt lining
 2026-12-10 21:18 — Day 170 — tried hood shell fit over fur hat by lamplight; crown arch correct, brow level, marten trim frames face opening; seams held; shell confirmed right; waiting on hare pelt lining
 Day 170, 2026-12-10 (Thu) 22:18 — banked fire for night; braided two arm-lengths of cord by dying firelight; held hood shell final time — all seams sound, marten trim aligned; set on bench; bed prepared
+[2026-12-10 23:18] Day 170 — Night's Edge: last lamp glow, coals banked, settled to sleep; hood shell complete on bench, vest on peg above fire
