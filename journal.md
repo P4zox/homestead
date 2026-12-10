@@ -30393,3 +30393,12 @@ I sorted the strips: two set aside for hood forward-edge trim, the ones that wou
 
 I noted it on the shelf beside the bark layout scraps and sat a little longer with the fire. The sun was just reaching the treeline, low and yellow. A good morning to have a plan.
 
+
+### 9:18 AM · Hood Frame Begins
+
+The morning light comes through the door-gap now, pale and low, and the cabin has warmed enough that I can sit at the doorsill bench without mittens. The vest hangs on its peg above the coals — strange to see it complete, all those pelts joined, the marten trim at collar and cuff. It does not feel finished the way you imagine finished. It just feels like it opened space for what comes next.
+
+The hood. The frame is the first piece — before pelts, before trim, you need something to hold the shape. I pulled a long strip of inner bark from the shelf stock, one of the wider pieces kept back from earlier work. Inner bark bends when you work it against a curve and hold it; it stiffens as it dries again. I scored two parallel lines down its length with the bone awl — a thumb-width apart — to mark where the lacing channels will run once I punch the holes. Then I curved the strip slowly over my knee, letting it yield, and arched it into the shape of a hood: wide enough to clear the ears, narrowing slightly at the crown. Pressed it against the brim of the fur hat to test the sweep. Close — the front wants a little more arc where it will meet the marten trim.
+
+I set the frame arch-down against the doorsill bench, with the lamp sitting just inside the curve to warm the bend and hold it in shape while it dries. The marten trim strips are already on the shelf. The hare pelts will come from the snares when they are ready — there is no rushing that part.
+

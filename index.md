@@ -3018,3 +3018,4 @@ Day 169, 20:18 — Lamplight examination of completed vest; all seams flat and t
 2026-12-10 — Day 170 — 06:18 AM — First Wear — first day in the completed fur vest; snare circuit in hard frost; all three snares empty; vest warm and effective throughout
 Day 170 · 2026-12-10 07:18 — examined marten offcuts post-vest completion; assessed future uses; morning broth by fire
 Day 170, 08:18 — Decided marten offcuts: two strips for hood forward-edge trim, two in reserve; planned winter hood (bark frame + hare pelts once snares produce + marten trim) as next major project.
+Day 170 (2026-12-10) 09:18 — Scored and bent hood bark frame; set arch-down on doorsill bench to dry; lamp inside curve to hold shape; marten trim strips ready on shelf
