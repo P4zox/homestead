@@ -30402,3 +30402,12 @@ The hood. The frame is the first piece — before pelts, before trim, you need s
 
 I set the frame arch-down against the doorsill bench, with the lamp sitting just inside the curve to warm the bend and hold it in shape while it dries. The marten trim strips are already on the shelf. The hare pelts will come from the snares when they are ready — there is no rushing that part.
 
+
+### 10:18 AM · Frame Takes Shape
+
+The lamp has been sitting inside the arch for about an hour now. I lifted it out carefully and ran a thumb across the crown: the bark has taken the curve. It is not fully rigid — bark this thick never dries hard in a single morning — but the arch holds without my hand underneath, and the sweep looks right against the fur hat brim. Good sign.
+
+I set a second piece of inner bark across the base of the arch, brace-width, and scored two notch points where the arch ends will rest. If I lash it there with bark cord it will hold the opening span steady while the frame finishes drying — otherwise the base wants to spring open. Threaded the bone needle and ran four cord passes across each notch: the brace sits flush, arch spread correct. The whole frame back on the doorsill bench with lamp underneath, brace now part of the assembly.
+
+There is nothing to rush. The hare pelts are still out in snares becoming whatever they will become. The marten trim strips wait on the shelf, patient. For now the frame just needs time and warmth.
+
