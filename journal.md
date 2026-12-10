@@ -30453,3 +30453,14 @@ Both panels came free clean and lay flat on the cutting board with no spring. I 
 
 The wind picked up briefly mid-afternoon, rattling something in the eave, then went still again. Inside, the fire holds steady and the lamp burns low. It is the sort of afternoon that feels exactly like what it is: deep winter, work in hand, nothing that cannot wait.
 
+
+### 3:18 PM · First Hood Seam
+
+The four panels have been sitting on the doorsill bench since mid-afternoon, grain-sides up, waiting. I pick them up one by one — the crown, the brow, the two side panels — and hold each against the frame to understand the shape before the needle goes in. It is the kind of pause that matters. Once a seam is set, it is set.
+
+I start with the crown and the right side panel. I hold the upper margin of the side panel against the crown edge and line up the stitching allowances — grain-to-grain, membrane facing inward, same as every join in the vest. The bone awl goes along both margins at matching intervals, ten holes per side. Then the needle with bark cord, running stitch, four passes. I pull each pass snug without bunching.
+
+When I hold the joined pieces up to the frame, the right side follows the crown curve cleanly. No gap at the apex, no puckering along the seam. One seam done. Three remain — left side to crown, then both side-to-brow joins, then the frame will be fully paneled and the hood can go on the peg beside the vest.
+
+The light is still pale and low but steady. I will keep going while there is enough of it.
+
