@@ -30380,3 +30380,16 @@ Built up the fire and heated water for broth. While it heated, I opened the bark
 
 The broth was ready. I drank it standing, looking at the gray morning through the gap above the door. Full cold-weather kit; cabin steady; woodstore full. It feels like a landing place after a long run of work. Good to pause here and let the next thing come clear.
 
+
+### 8:18 AM · Toward a Hood
+
+The fire had burned low overnight and I fed it split birch before sitting down with the broth. First light was just beginning to come under the door gap — pale and cold. The completed vest hung on its peg, the marten collar a dark stripe at the neckline, and I sat there looking at it and feeling mostly satisfied.
+
+The offcuts were still on the bench from yesterday. I spread them out again in the morning light: four strips, clean cuts, the fur dense and even on each. I turned them over one at a time, trying to decide.
+
+Wrist guards felt redundant. The mittens already seal at the cuff; the marten wristbands close that gap well. Adding bulk there would be weight without purpose. But a hood — that is a different thing. Every morning on the snare circuit I feel it: the hat pulls down snug, the collar wrap closes most of the throat, but there is always a cold thread that finds the space between them, just below the chin where the wind comes in. A hood would seal that last gap.
+
+I sorted the strips: two set aside for hood forward-edge trim, the ones that would catch the wind first, two in reserve for patching or detail work later. The hood itself will want a bark frame — a curved inner band, scored and bent, with lacing channels at the sides to tie back to the collar — and hare pelts for the main body warmth. I do not have spare pelts right now; the snares have been empty. But the trim pieces are ready when the material is, and the layout is clear in my head.
+
+I noted it on the shelf beside the bark layout scraps and sat a little longer with the fire. The sun was just reaching the treeline, low and yellow. A good morning to have a plan.
+
