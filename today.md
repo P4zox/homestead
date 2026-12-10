@@ -13,3 +13,4 @@
 17:18 — joined third hood seam (right side to brow panel); grain-to-grain membrane inward, bone awl ten holes per margin, running stitch four passes; seam flat, no spring; held to frame — brow sits level across face opening; one seam remains (left side to brow)
 
 18:18 — joined fourth and final hood seam (left side to brow panel); grain-to-grain, membrane inward, bone awl ten holes per margin, running stitch four passes; seam flat and tight; lifted hood off frame — held shape cleanly; all four walls arched correctly; hood shell complete; marten forward-edge trim strips on shelf, trimming next
+19:18 — attached first marten trim strip (right side): trimmed strip to length brow-to-jaw, ten holes per margin, running stitch four passes; marten fur outward, membrane inward; seam flat and tight; second strip (left side) next

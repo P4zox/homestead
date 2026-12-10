@@ -30490,3 +30490,14 @@ The marten trim strips are still on the shelf, waiting for the forward edge. Tha
 
 It is a good evening to have finished something.
 
+
+### 7:18 PM · Marten at the Brow
+
+The hood shell is off the frame and sitting on the bench beside me — four bark panels arching into one clean shape. I have been looking at the two marten strips on the shelf since morning: flanking cuts, grain-aligned, two fingers wide. They belong along the forward edge, brow to jaw, to close the gap that wind would find.
+
+I trimmed the first strip to length against the right side of the hood opening — from brow center down the cheek panel to the jaw corner, leaving a small overlap at both ends for fold-and-tuck. Ten holes punched per margin along the hood inner brow edge with the bone awl, strip laid inner edge to inner edge, membrane side in. Four passes of running stitch in bark cord. The marten fur faces outward; when it is worn, the fur will press forward against the cheek and curl any wind away from the face opening. The seam went flat and tight without trouble.
+
+Right side done. The left strip is waiting on the shelf. By tomorrow morning both edges will be sealed and the hood will be ready to wear — over the fur hat or alone on calmer days.
+
+The cabin is warm. The lamp holds steady. I can hear nothing outside but the cold.
+
