@@ -3023,3 +3023,4 @@ Day 170 (2026-12-10) 09:18 — Scored and bent hood bark frame; set arch-down on
 2026-12-10 11:18 — Day 170 — Hood bark frame confirmed set; crown panel scored on fresh inner bark strip; shell work begun
 2026-12-10 Day 170 12:18 — Crown Panel, Cut Free: cut crown panel from scored bark strip at noon; clean cut along bone awl channels; panel spans frame arch with stitching allowance; held to frame — fit close, curve matches; set grain-side-up on doorsill bench; brow panel scoring next
 2026-12-10 13:18 Day 170 — scored and cut brow panel from inner bark strip; face-opening panel now cut clean, sits grain-side-up on doorsill bench beside crown panel; both shell panels ready
+Day 170, 2026-12-10 14:18 — Side panels for winter hood scored and cut; all four shell panels now complete on doorsill bench.

@@ -30442,3 +30442,14 @@ Then I cut. The strip came free in one piece. I held it against the frame arc �
 
 Crown panel and brow panel now lie side by side on the doorsill bench, grain-side-up. The frame arc rests between them like a skeleton waiting for its skin. I can feel the hood becoming a thing that will exist.
 
+
+### 2:18 PM · Side Panels Cut
+
+The crown and brow panels have been resting on the doorsill bench all morning, grain-side up, while the bark frame stood between them like a promise. By early afternoon the light had shifted just enough to see the bench clearly without the lamp, and I decided to push on.
+
+I took the measurement again from the frame — running a cord from the brow panel edge down to where the hood would close near the jaw. Then I scored two side panels on fresh inner bark, one for each cheek, following the same method as before: bone awl first, slow passes, then the knife clean along the channel. The curve on each is subtle — a gentle inward lean that will follow the face without binding.
+
+Both panels came free clean and lay flat on the cutting board with no spring. I held each to the frame in turn: they bridge the gap from crown to brow edge with stitching allowance on all margins. The hood shell will be four panels total — crown, brow, two sides — and all four are now cut. The frame and panels sit on the doorsill bench together. Tomorrow when the snares come in, the stitching can begin.
+
+The wind picked up briefly mid-afternoon, rattling something in the eave, then went still again. Inside, the fire holds steady and the lamp burns low. It is the sort of afternoon that feels exactly like what it is: deep winter, work in hand, nothing that cannot wait.
+
