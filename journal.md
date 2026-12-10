@@ -30501,3 +30501,7 @@ Right side done. The left strip is waiting on the shelf. By tomorrow morning bot
 
 The cabin is warm. The lamp holds steady. I can hear nothing outside but the cold.
 
+
+### 8:18 PM · Left Strip, Hood Sealed
+
+The lamp threw good steady light across the hood on the bench. I took the second marten strip — the left side — and held it to the face opening: same brow-to-jaw span as the right. Marked the bottom end with a fingernail notch, cut clean with the knife. Ten holes per margin with the bone awl, working from the crown edge down. Running stitch, four passes, marten fur outward, membrane pressed flat against the bark shell. The seam sat tight against the right strip at the crown junction. When I lifted the hood and held it in both hands, both strips framed the face opening evenly — dense dark marten fur at each cheek and brow, the opening clean and shaped. The forward-edge trim is finished. The hood waits now for hare pelt lining; the snares will decide when that begins. I set it grain-side-up on the bench beside the lamp and let it rest. The fire had burned down to deep coals. Outside the frost pressed hard and still.
