@@ -3027,3 +3027,4 @@ Day 170, 2026-12-10 14:18 — Side panels for winter hood scored and cut; all fo
 Day 170 15:18 — Began hood assembly; stitched first seam (crown panel + right side panel); grain-to-grain running stitch four passes; seam flat and clean against frame arc.
 Day 170, 16:18 — Second hood seam joined (left side to crown, grain-to-grain, running stitch four passes); two seams remain (both side-to-brow); hood shell taking shape
 2026-12-10 17:18 Day 170 — joined third hood seam (right side to brow), grain-to-grain, running stitch four passes; brow level on frame; one seam remains
+2026-12-10 18:18 Day 170 — Last Seam Closed: fourth hood seam (left side to brow) joined; hood shell lifted off frame and holds shape; all four seams complete; marten trim next

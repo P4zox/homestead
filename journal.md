@@ -30480,3 +30480,13 @@ The lamp is burning steady. Outside the air is still. I will try one more seam b
 
 The afternoon light faded over the treeline before I even noticed — full dark by half-past five now, and the lamp is doing the work. I spread everything on the doorsill bench: frame, four shell panels, the two seams already joined sitting in an arch. For the third I brought the brow panel up to the right side margin. Grain-to-grain, membrane inward, bone awl ten holes per margin, running stitch four passes. The needle found each hole clean in the lamplight. The seam pulled flat, no spring, no pucker. I held the whole assembly to the frame — brow level across the face opening, right arc sitting flush. One seam remains: left side to brow, and the hood shell will be closed. After that, lining, then the marten trim strips already waiting on the shelf, then a cord channel at the hem. The cold outside is settling early tonight, frost starting down before dark. Inside the fire is good.
 
+### 6:18 PM · Last Seam Closed
+
+The fourth seam went in by lamplight — left side to brow, same method as all the others: grain to grain, membrane inward, bone awl ten holes per margin, running stitch four passes. The cord drew tight without protest and the bark sat flat at the join. No spring, no gap.
+
+When I lifted the hood off the frame and held it up to the lamp, it held its shape. The brow stayed level. The sides swept back from it correctly. The crown arched over the whole. I turned it slowly in both hands and pressed my thumb along each seam in turn — crown-to-right, crown-to-left, right-to-brow, left-to-brow — and everything was solid. The frame did its work and I do not need it anymore.
+
+The marten trim strips are still on the shelf, waiting for the forward edge. That is tomorrow morning or the last thing tonight if the lamp holds and my hands are willing. But first I sat with the finished shell in my lap and let the feeling settle. Outside: frost absolute, full dark since half past five, temperature still dropping. Inside: lamp steady, fire banked low, the completed vest hanging on its peg above the coals, the lap robe across my knees, the hood in my hands.
+
+It is a good evening to have finished something.
+
