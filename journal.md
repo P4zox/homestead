@@ -30429,3 +30429,16 @@ I held it over the bark frame on the doorsill bench. The fit is close — the cr
 
 Set the crown panel grain-side-up beside the frame to rest. Next is the brow panel — a flatter, wider strip that will bridge from the crown panel down to the marten trim edge. I want to score it before the light shifts. Good progress for noon.
 
+
+### 1:18 PM · Brow Panel Cut
+
+The crown panel was already lying grain-side-up beside the frame on the doorsill bench when I sat down — a clean arch of inner bark holding its curve well. The brow panel was next.
+
+The brow panel runs along the face opening of the hood: flatter than the crown, broader at the center to frame the forehead, narrowing slightly toward the sides where it will seam to the crown. I measured the opening span against the frame with my thumb — nine thumb-widths across — and gauged the width I needed along the front arc.
+
+I pulled a fresh inner bark strip from the reserve shelf, a good flat piece without curl, and set it on the cutting board. Scored the outline with the bone awl: a gentle inward curve at the upper edge to meet the crown panel join line, two-finger width at the side ends, broader through the center. I went over each line twice to make the channels deep enough to follow cleanly with the knife.
+
+Then I cut. The strip came free in one piece. I held it against the frame arc — the fit is good. It bridges the full face opening with stitching allowance at both sides and along the top seam where it joins the crown.
+
+Crown panel and brow panel now lie side by side on the doorsill bench, grain-side-up. The frame arc rests between them like a skeleton waiting for its skin. I can feel the hood becoming a thing that will exist.
+
