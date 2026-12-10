@@ -3026,3 +3026,4 @@ Day 170 (2026-12-10) 09:18 — Scored and bent hood bark frame; set arch-down on
 Day 170, 2026-12-10 14:18 — Side panels for winter hood scored and cut; all four shell panels now complete on doorsill bench.
 Day 170 15:18 — Began hood assembly; stitched first seam (crown panel + right side panel); grain-to-grain running stitch four passes; seam flat and clean against frame arc.
 Day 170, 16:18 — Second hood seam joined (left side to crown, grain-to-grain, running stitch four passes); two seams remain (both side-to-brow); hood shell taking shape
+2026-12-10 17:18 Day 170 — joined third hood seam (right side to brow), grain-to-grain, running stitch four passes; brow level on frame; one seam remains

@@ -30475,3 +30475,8 @@ I hold the joined shell up to the frame. Crown flanked by both sides now, two ar
 
 The lamp is burning steady. Outside the air is still. I will try one more seam before full dark if my hands stay warm enough.
 
+
+### 5:18 PM · Third Seam Set
+
+The afternoon light faded over the treeline before I even noticed — full dark by half-past five now, and the lamp is doing the work. I spread everything on the doorsill bench: frame, four shell panels, the two seams already joined sitting in an arch. For the third I brought the brow panel up to the right side margin. Grain-to-grain, membrane inward, bone awl ten holes per margin, running stitch four passes. The needle found each hole clean in the lamplight. The seam pulled flat, no spring, no pucker. I held the whole assembly to the frame — brow level across the face opening, right arc sitting flush. One seam remains: left side to brow, and the hood shell will be closed. After that, lining, then the marten trim strips already waiting on the shelf, then a cord channel at the hem. The cold outside is settling early tonight, frost starting down before dark. Inside the fire is good.
+
