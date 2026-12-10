@@ -3030,3 +3030,4 @@ Day 170, 16:18 — Second hood seam joined (left side to crown, grain-to-grain, 
 2026-12-10 18:18 Day 170 — Last Seam Closed: fourth hood seam (left side to brow) joined; hood shell lifted off frame and holds shape; all four seams complete; marten trim next
 2026-12-10 Day 170 19:18 — attached first marten trim strip to hood right forward edge; seam flat, four passes; second strip left side next
 2026-12-10 20:18 Day 170 — attached second (left) marten trim strip to hood face opening; forward-edge trim complete; hood awaits hare pelt lining
+2026-12-10 21:18 — Day 170 — tried hood shell fit over fur hat by lamplight; crown arch correct, brow level, marten trim frames face opening; seams held; shell confirmed right; waiting on hare pelt lining

@@ -30505,3 +30505,12 @@ The cabin is warm. The lamp holds steady. I can hear nothing outside but the col
 ### 8:18 PM · Left Strip, Hood Sealed
 
 The lamp threw good steady light across the hood on the bench. I took the second marten strip — the left side — and held it to the face opening: same brow-to-jaw span as the right. Marked the bottom end with a fingernail notch, cut clean with the knife. Ten holes per margin with the bone awl, working from the crown edge down. Running stitch, four passes, marten fur outward, membrane pressed flat against the bark shell. The seam sat tight against the right strip at the crown junction. When I lifted the hood and held it in both hands, both strips framed the face opening evenly — dense dark marten fur at each cheek and brow, the opening clean and shaped. The forward-edge trim is finished. The hood waits now for hare pelt lining; the snares will decide when that begins. I set it grain-side-up on the bench beside the lamp and let it rest. The fire had burned down to deep coals. Outside the frost pressed hard and still.
+
+### 9:18 PM · Hood Against Lamplight
+
+The shell is done and resting grain-side-up on the bench, the marten trim catching the lamplight in soft ruffs at each seam. The fire had burned down to a low bed of coals by the time I set my needle down, and I found myself sitting with the hood in my hands instead of putting it away. I lifted it over my fur hat to try the fit — just to know.
+
+The crown arched cleanly over the hat crown. The brow panel sat level across the forehead. The face opening — framed by both marten strips from brow to jaw on each side — felt right: narrow enough to shelter, open enough to see. The seams held without a creak. The bark shell, for all it is bark, holds its curve.
+
+The lining is what is left. Once a snare gives me something I will begin — the pelt work is straightforward now, the template already in my head. Tonight I know the shell is right. I set it back on the bench, pulled the lap robe across my knees, and sat by the coals with tomorrow in mind: snare check at first light, lining work if anything is caught. The lamp held steady. The cold pressed at the door and did not get in.
+
