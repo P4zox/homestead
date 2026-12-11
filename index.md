@@ -3052,3 +3052,4 @@ Day 171, 21:18 — bone needle sharpened on river stone by lamplight; kit comple
 2026-12-11 Day 171 22:18 — banked coals for the night, lamp turned low; full winter kit complete and in its places; settled in for sleep
 Day 171, 23:18 — lying in sleeping bag; coals banked low; full winter kit complete and field-tested; settling toward sleep
 Day 172 (2026-12-12, Sat) 06:18 — Morning snare round: all three loops empty; full winter kit field-tested in hard frost; water on coals; next project open
+Day 172, 07:18 — carved and drove east wall birch peg; winter hood given its own hook above the shelf

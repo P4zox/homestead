@@ -30744,3 +30744,14 @@ The walk was cold and clear and not uncomfortable. The hood sealed the face open
 
 The winter is established. The layering system is finished. What to build next is still an open question, sitting quietly on the bench beside the warming water. A good kind of open. I will let the light come up and see what the day suggests.
 
+
+### 7:18 AM · Pegs and Low Light
+
+The return from the snares was quick — frost thick on every stem, three loops untouched, three loops reset. Back inside before the sun had cleared the treeline, water already heating on the coals. I stripped the mittens off and sat at the doorsill bench while the warmth worked back through my fingers.
+
+Thin broth helped. I held the birch cup and looked at the south wall — the hat, the hood, the vest with its marten trim, the mittens on a bark cord loop. A full wall now. The east side above the shelf still has bare log.
+
+I spent this hour cutting a fork-shaped peg from a dry birch branch out of the woodstore: the kind where a small branch once split at a natural angle, the fork shaved clean, the throat smoothed, the back face flattened so it seats flush. Forty minutes of quiet knife work, small chips on the doorsill floor. When it was done I drove it above the shelf with the back of the axe — three light taps, seated flush — and hung the hood there. Its own peg. Nothing sharing what it no longer needs to.
+
+The cabin looks more like itself now. Everything found a place.
+
