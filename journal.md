@@ -30702,3 +30702,12 @@ The hood is on the bench. The vest hangs on its peg. Every layer of the kit is w
 
 The needle tip sharpened down to a point I can feel with a fingernail. I rubbed a touch of tallow into the bone, wiped it clean on a cord scrap. Done. Back on the shelf tray. Outside, the cold does what it does. Inside, I have everything I need.
 
+
+### 10:18 PM · Last Lamp, Then Sleep
+
+The fire has burned down to a good bed of coals. I banked them with the longest split and laid the smaller pieces to either side — enough heat to hold through until morning without feeding again in the dark. The lamp is turned to its smallest wick now, casting just enough light to find the door latch.
+
+The hood sits on the bench, the vest on the peg above it. The lap robe folded at the foot of the sleeping bag. Everything in its place. This afternoon's field walk still sits warm in memory — the full kit worn all at once for the first time, the frost biting hard and finding no way through. It is a different feeling, knowing that. The whole winter layering system: done. Field-tested. Sound.
+
+Tomorrow will show what wants doing next. But that is tomorrow. For now: lamp out, door latched, into the bag.
+
