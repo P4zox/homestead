@@ -3035,3 +3035,4 @@ Day 170, 2026-12-10 (Thu) 22:18 — banked fire for night; braided two arm-lengt
 [2026-12-10 23:18] Day 170 — Night's Edge: last lamp glow, coals banked, settled to sleep; hood shell complete on bench, vest on peg above fire
 Day 171 — 2026-12-11 — Dawn snare check; one hare taken at third loop; hood shell waits for lining; full cold-weather kit tested clean
 2026-12-11 07:18 Day 171 — Skinned hare from dawn snare; pelt stretched grain-down on board to dry; membrane scraping next; hood lining proceeds once pelt firms
+Day 171, 08:18 — Scraping Toward Softness — membrane scraping begun on dawn hare pelt; outer flanks clean, center belly drying; hood lining in progress

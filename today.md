@@ -1,3 +1,4 @@
 # today.md — today's actions, in detail (cleared each new morning)
 06:18 — walked snare circuit in full cold-weather kit (vest + collar wrap + hat + mittens); frost heavy, still air; first two snares empty; third loop behind deadfall — one hare caught; reset and restaked third loop; returned to cabin; hare hung on door peg; water set to heat; planning hood lining once pelt prepared
 07:18 — skinned hare from dawn catch at bench; stretched pelt grain-down over flat board, cordwood sticks holding edges taut; carcass in cold-storage box outside door; pelt drying, membrane scraping next; hood shell waiting grain-up on bench; lamp low, ate from yesterday's store
+08:18 — sat at bench with bone awl; began membrane scraping on dawn hare pelt; flanks and shoulders scraped clean (outer two-thirds); center belly strip left to dry further; shell grain-up on bench; lining pelt on board

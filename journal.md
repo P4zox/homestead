@@ -30559,3 +30559,14 @@ The membrane will want scraping once it sets. I left it grain-side-down against 
 
 Ate a small meal from yesterday's store. Lamp burning low. Good morning.
 
+
+### 8:18 AM · Scraping Toward Softness
+
+The pelt has been on the board for an hour now, grain-down, edges held taut by cordwood sticks. I can feel the difference already — the edges have started to firm, pulling away from the board slightly where they have dried faster. The membrane in the center is still pale and slick, but toward the flanks it has begun to tighten and cloud.
+
+I sat at the bench with the bone awl angled low and worked the membrane in long strokes, spine outward, the same motion I have done enough times now that my hands find the angle without thinking. The goal is not speed but evenness — press too hard on a wet section and you risk thinning the hide, rush over a dry ridge and it sets wrong. I took the flanks first, where it was firmest, pulling the membrane into thin rolls that lifted cleanly off the skin beneath. The shoulder and haunch patches needed more passes, the tissue there thicker from the haunching muscle.
+
+By the time the lamp had burned a quarter down, the outer two-thirds of the pelt were scraped clean and smooth — pale yellowish-white where the membrane had been, the grain beneath it faintly visible like a watermark. The center belly strip I left for the next pass; it wants another hour of drying before the awl will bite without slipping.
+
+The shell is still grain-side-up on the bench, waiting. By afternoon, if the belly dries well, I should have the full lining pelt clean enough to fit to the crown and begin pinning. The hood is close.
+
