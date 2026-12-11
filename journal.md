@@ -30641,3 +30641,18 @@ Held the hood up in the lamplight. Crown seam, both side seams, all solid. Linin
 
 It fits. It is done. The hood joins the vest, the mittens, the collar — a full winter layering now. Something settles in knowing there is nothing left to make for the cold. I set it on the bench beside the lamp and watched the flame for a moment before banking the fire for the evening.
 
+
+### 4:18 PM · First walk, full kit
+
+The hood sits differently when you are actually wearing everything at once — not testing a piece in lamplight, not fitting a seam, but wearing the whole of it out into cold air. I pulled on the vest, settled the collar wrap, fit the hat over my ears, drew the mittens on, and then slid the hood over the top. The marten trim settled flush around my face. I stood just inside the door and breathed once.
+
+Then I went out.
+
+The frost was absolute and the low sun had already dropped behind the treeline to the south, leaving the clearing in that flat cold light that comes in the hour before dark. My breath came out white and was gone. The ground rang underfoot. I walked the full circuit — east bench edge, past the dormant garden plots, down to where the stream face is now solid ice, back up along the woodstore eave, around to the door again. Ten minutes, maybe a little more.
+
+The kit held. The chest panel blocked the wind at the front. The collar wrap met the hood hem without a gap. The marten trim caught on nothing. The ear covers did exactly what I stitched them for. The mittens stayed warm throughout.
+
+I stopped at the door before going back inside. The sky was turning that particular winter violet above the treeline — dark would come in an hour. I was not cold. I had not been cold once.
+
+That is the whole thing, done. Everything I have made this winter, worn together, tested against the actual cold, and it held.
+
