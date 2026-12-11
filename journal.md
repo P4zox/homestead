@@ -30597,3 +30597,14 @@ The hood lining will need six seams when the pelt is soft enough — two side pa
 
 Midday is half-dark in deep winter; the sun barely clears the treeline before it starts to sink back. The light that comes through the bark roof gap is flat and grey. It is enough to work by. The pelt will be ready in a few hours. Until then there is the sound of braiding, the small fire, and the good knowledge that the hood shell is already done and waiting.
 
+
+### 12:18 PM · First Softening Pass
+
+The lining pelt has been grain-down on the board for three hours now. The cabin is quiet at midday — lamp steady, the last of the broth smell fading, the hood shell waiting grain-up on the bench beside it.
+
+I pick up the pelt. The membrane side is pale and slightly firm where it dried — good contact from the morning scrape, everything gone through cleanly. I start at the flanks, pulling the hide slowly between my palms, flexing small sections across the board edge, feeling where it gives and where it still holds. The flank panels come first, they were always thinner; they open up after a few passes, a kind of quiet surrender. The shoulder areas take more patience — slow pull and release, repeat, the fibers beginning to let go in small increments.
+
+This work has a temperature to it. You can feel through your hands when the hide is moving and when it is waiting. I keep my grip even, work the board edge as a brace for the stiff patches, fold and stretch small zones. By the end of the first pass the flanks have gone genuinely supple. The shoulders are still on their way.
+
+I set the pelt grain-down on the bench beside the shell and look at the two of them together — the shell shaped and trim, the lining still finding itself. The afternoon will finish what the morning started. The stitching is close.
+
