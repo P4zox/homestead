@@ -16,3 +16,4 @@
 20:18 — sat by lamplight with lap robe across knees; lamp trimmed; reflected on completion of full winter kit; all measures sound for winter; leaving project choice for morning
 21:18 — sharpened bone needle on river stone by lamplight; short circular passes, tip restored to fine point; tallow-oiled and returned to shelf tray; lap robe across knees; cabin warm; full winter kit complete and resting in its places; sleep soon
 22:18 — banked coals with longest split, smaller pieces to sides; turned lamp to lowest wick; hood on bench, vest on peg, lap robe at foot of sleeping bag; door latched; settling in for sleep
+23:18 — lying in sleeping bag as coals hold low; lamp nearly out; full winter kit complete and field-tested; settling into sleep

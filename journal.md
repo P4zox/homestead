@@ -30711,3 +30711,14 @@ The hood sits on the bench, the vest on the peg above it. The lap robe folded at
 
 Tomorrow will show what wants doing next. But that is tomorrow. For now: lamp out, door latched, into the bag.
 
+
+### 11:18 PM · Still Night
+
+Lying in the sleeping bag now, the lamp nearly out. The coals have dropped to a low orange glow — I banked them well, enough to hold warmth until morning without asking anything more of them. The cabin is quiet in the way it gets when the wind dies and the frost sets in deep outside.
+
+I keep returning to the thought of the hood on the bench. That was the last piece. The whole kit is done now — vest and chest panel, collar wrap with the marten collar, mittens with the wristbands, the fur hat with its ear covers, and the hood stitched through fully this afternoon. I wore everything together on the clearing circuit this evening and felt, for a little while, actually prepared. Not comfortable — the frost does not allow that — but ready. Sealed. That is what winter asks for and that is what the kit provides.
+
+Tomorrow is open. No particular project waiting, no deadline pressing. I will walk the snares at six, eat, and let the morning suggest what comes. There may be something in the woodstore that wants attention, or the beginning of a thought toward spring. But that is tomorrow.
+
+For now: the coals, the dark, the hood on the bench, and sleep.
+
