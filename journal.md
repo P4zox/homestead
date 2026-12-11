@@ -30617,3 +30617,16 @@ Then I went back over the full pelt a second time — flanks, shoulders, belly i
 
 The hood shell waits grain-up on the bench, cord coil beside it. Tonight by lamplight I should be able to lay the lining against it and begin the first seam. The hood is close — a few seams, a cord drawstring, and it is done.
 
+
+### 2:18 PM · Crown Seam Set
+
+The lining pelt had been lying grain-down on the board for an hour, pegged flat with air underneath. When I unpinned it at mid-afternoon and held it up to the pale window light, it moved freely — no creaking, no stiff patches, the belly strip as pliant as the flanks. Ready.
+
+I laid the shell grain-side-up on the bench, opened the face opening wide, and fed the lining membrane-side-in until the two pelts nested together — crown against crown, face edge against face edge. The marten trim brow strip lay just outside the lining edge, as it should. I pinched the crown flat between thumb and forefinger and threaded the bone needle with a full arm-length of bark cord.
+
+The crown seam is the hardest to place cleanly. I set it with a pilot hole first — bone awl through both layers at the apex, square to the spine line, then needle through, cord drawn snug. From there I ran a close running stitch down the crown ridge toward the face opening, four passes each direction, pulling even tension after every third hole. When I reached the brow junction the seam lay flat, no puckering, lining flush against shell interior.
+
+Afternoon light held long enough to finish the crown and begin the left side descent. I worked by window until the sun dropped below the treeline — maybe 16:30 by feel — then lit the lamp and kept going another half-pass by its steadier glow before stopping to rest my eyes. Tomorrow this side seam will close, then the right.
+
+The hood is becoming itself. I can hold it open and see inside: grain-side shell, smooth membrane lining, marten trim at the border. Cold will not find a way through here.
+
