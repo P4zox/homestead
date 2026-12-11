@@ -30675,3 +30675,12 @@ Dinner done, lamp burning, lap robe across knees. I braided two arm-lengths of c
 
 Tomorrow I will decide what comes next. The snares keep running and the carcass from today is eaten. Something to do with food most likely, or another craft for the deep cold ahead. The winter is long. There is time, and I am warm.
 
+
+### 7:18 PM · Kit Complete, Evening Still
+
+The lamp is burning steady, the wick trimmed clean from last night. Hood on the bench, lap robe across my knees. I keep picking the hood up not to check anything — just to hold it. Shell and lining joined, marten trim flush along both sides of the face opening. Done.
+
+The whole kit is here now: vest on the wall, collar wrap and mittens folded below, fur hat and hood on the bench. I took it all out this afternoon and walked the full frost circuit and nothing was missing. That is the shape of a finished thing — nothing to work around, nothing felt only by its absence.
+
+There is a particular quiet that settles when a long project closes. Not relief exactly. Something more like arriving. I am going to let that sit tonight. The cord coil is ample, the fire is low and even. I will look at what comes next in the morning.
+
