@@ -30693,3 +30693,12 @@ I sit with the lap robe across my legs, hood on the bench beside me. The lamp bu
 
 By every measure that matters for winter, I am prepared. What comes next, I leave for morning light. There is nothing pressing tonight. I trim the lamp and sit.
 
+
+### 9:18 PM · Before Sleep, Small Stone
+
+The bone needle needed attention — I noticed its point had dulled slightly during the hood stitching. By lamplight, with the lap robe tucked around my knees, I drew the river stone flat from the shelf tray and worked the needle tip against it in short circular passes. The grinding whisper of bone on stone is a slow, clean sound in a quiet cabin. The frost is thick outside; I can hear nothing from the clearing. The lamp pools orange on the bench. Somewhere in the chest of winter, I am warm.
+
+The hood is on the bench. The vest hangs on its peg. Every layer of the kit is where it belongs, and I know now from walking in it that it works. That knowledge is different from just having made the thing. When cold air hit the gaps between collar and jaw and found nothing, when fingers stayed warm for the whole circuit — that is a kind of proof you can only earn outside.
+
+The needle tip sharpened down to a point I can feel with a fingernail. I rubbed a touch of tallow into the bone, wiped it clean on a cord scrap. Done. Back on the shelf tray. Outside, the cold does what it does. Inside, I have everything I need.
+
