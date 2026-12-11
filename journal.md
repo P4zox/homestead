@@ -30608,3 +30608,12 @@ This work has a temperature to it. You can feel through your hands when the hide
 
 I set the pelt grain-down on the bench beside the shell and look at the two of them together — the shell shaped and trim, the lining still finding itself. The afternoon will finish what the morning started. The stitching is close.
 
+
+### 1:18 PM · Belly to Board Edge
+
+The center belly strip had dried to a slight curl while I ate and braided. I pressed it flat against the bench edge and worked it lengthwise first — heel of the palm stretching the fibers across the grain, then rolling the pelt around it to warm the stiffness out. Belly is always the last section to give; it goes rigid faster than the flanks and holds its shape longer. But it softened slowly, steadily, and by the time I had run through the whole strip twice it had stopped creaking against the board.
+
+Then I went back over the full pelt a second time — flanks, shoulders, belly in sequence — working each section between my palms until nothing felt stiff underhand. The whole surface moves smoothly now. That slight, even give that means the membrane has been worked through properly. I pegged the pelt grain-down to settle, the board wedged so air circulates underneath.
+
+The hood shell waits grain-up on the bench, cord coil beside it. Tonight by lamplight I should be able to lay the lining against it and begin the first seam. The hood is close — a few seams, a cord drawstring, and it is done.
+
