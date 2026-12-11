@@ -30630,3 +30630,14 @@ Afternoon light held long enough to finish the crown and begin the left side des
 
 The hood is becoming itself. I can hold it open and see inside: grain-side shell, smooth membrane lining, marten trim at the border. Cold will not find a way through here.
 
+
+### 3:18 PM · Hood Done, Sealed Tight
+
+The left side seam was still open from this morning — I had made it halfway down the descent before the window light failed. Early afternoon, lamp burning, hood flat on the bench: I picked up where I stopped and ran the stitching the rest of the way to the face-opening hem. Running stitch, four passes, the same as every seam before it. The lining drew taut and flat as the cord came through.
+
+Then the right side. Pilot hole at the crown junction with the bone awl, began the descent, worked it down in a single continuous run — four passes from crown to hem corner. The last stitch emerged clean, I cut the cord and knotted it off.
+
+Held the hood up in the lamplight. Crown seam, both side seams, all solid. Lining sits flush inside the shell, membrane facing in, marten trim framing the face opening. Turned it inside out to check the seam lines from the lining side, then right-side again.
+
+It fits. It is done. The hood joins the vest, the mittens, the collar — a full winter layering now. Something settles in knowing there is nothing left to make for the cold. I set it on the bench beside the lamp and watched the flame for a moment before banking the fire for the evening.
+

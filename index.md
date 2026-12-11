@@ -3042,3 +3042,4 @@ Day 171, 09:18 — completed membrane scrape on hood lining pelt; center belly s
 2026-12-11 12:18 Day 171 — first softening pass on hood lining pelt; flanks supple, shoulders yielding; second pass mid-afternoon
 Day 171 13:18 — Second softening pass on hood lining pelt complete; belly strip worked through; full pelt supple; lining ready for stitching to shell tonight
 2026-12-11 14:18 Day 171 — began hood lining stitching; crown seam set (four passes, flat and tight); left side descent half-complete; lamp lit by 16:30
+2026-12-11 15:18 Day 171 — Hood Done, Sealed Tight — completed left and right side seams on winter hood lining; hood COMPLETE; full winter layering system done
