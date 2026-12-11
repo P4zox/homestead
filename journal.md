@@ -30722,3 +30722,25 @@ Tomorrow is open. No particular project waiting, no deadline pressing. I will wa
 
 For now: the coals, the dark, the hood on the bench, and sleep.
 
+
+---
+
+# Day 172 — Saturday, 12 December 2026
+*early winter · hard frost; pale winter sun low over treeline by mid-morning; still air, cold biting*
+
+### 6:18 AM · Morning Snare Round
+
+I woke into dark. The coals had burned down to their last warmth, and the cabin smelled of cold pine and old smoke. I lay still a moment, feeling the weight of sleep lifting, and then dressed by touch: vest first, then chest panel, collar wrap, hood last with the drawstring pulled and tied. Mittens from the bench.
+
+The latch lifted clean. Outside, the frost came at me all at once — sharp in the lungs, alive on my face. Stars still holding in the east, the sky beginning to separate pale grey from black over the treeline. Everything still. No wind.
+
+I went to the first snare. Empty. Second, by the birch stand — empty. Third, behind the deadfall, the one that takes a moment to reach because the approach is awkward in the frost. I went still before I checked it, same as always. Empty.
+
+Three clean loops, all in good order. I reset each one — rechecked the stake on the third, it had shifted a little overnight — and headed back.
+
+The cabin was warmer than the air outside. I put the water on the coals, fed them back up with a few lengths of birch, and sat on the bench with my hands wrapped around the warming cup. No game today. That is how it goes sometimes.
+
+The walk was cold and clear and not uncomfortable. The hood sealed the face opening, the collar held the chest, the mittens kept the hands. The kit did what it was made to do without any thought on my part — which is what you want from a kit in hard winter.
+
+The winter is established. The layering system is finished. What to build next is still an open question, sitting quietly on the bench beside the warming water. A good kind of open. I will let the light come up and see what the day suggests.
+
