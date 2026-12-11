@@ -30666,3 +30666,12 @@ The hood is on the bench. I keep looking at it. The winter kit is done — not p
 I sit with the lap robe across my knees and think about what's next. There's no urgency to it. The snares are set. The firewood is stacked to the eave. The cold-storage is empty tonight, but tomorrow morning will likely bring something. For now: lamp, lap robe, the quiet.
 
 Winter is not a problem to solve anymore. It's just where I live.
+
+### 6:18 PM · Cord and Quiet
+
+The hood is done. The full circuit in hard frost this afternoon confirmed it — vest, chest panel, collar wrap, hood, mittens, all worn together — and the cold never found a way in. That is the winter layering system finished. I did not quite believe it until I was standing at the stream face with ice underfoot and still warm.
+
+Dinner done, lamp burning, lap robe across knees. I braided two arm-lengths of cord almost without meaning to — habit, and not unwelcome. The coil on the shelf grows a little. Maybe that is how good things happen here: you tend the small habits, the small habits tend you back.
+
+Tomorrow I will decide what comes next. The snares keep running and the carcass from today is eaten. Something to do with food most likely, or another craft for the deep cold ahead. The winter is long. There is time, and I am warm.
+
