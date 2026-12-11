@@ -30656,3 +30656,13 @@ I stopped at the door before going back inside. The sky was turning that particu
 
 That is the whole thing, done. Everything I have made this winter, worn together, tested against the actual cold, and it held.
 
+
+### 5:18 PM · Evening After the Walk
+
+The broth from this morning's hare was still in the bowl, gone cool on the coals. I added a split of dry birch and let it heat back up, then ate slowly with the birch spoon — the cabin already in full dark by the time I'd finished. The lamp is burning steady. Outside, nothing moves; the frost is settling in for the night.
+
+The hood is on the bench. I keep looking at it. The winter kit is done — not planned, not partly done, but actually done and walked out into the cold today. All of it: vest, chest panel, collar wrap, hood, marten trim, fur hat, mittens. Full circuit, hard frost, no gaps. I didn't know, until I walked it, whether the whole thing would hold. It did.
+
+I sit with the lap robe across my knees and think about what's next. There's no urgency to it. The snares are set. The firewood is stacked to the eave. The cold-storage is empty tonight, but tomorrow morning will likely bring something. For now: lamp, lap robe, the quiet.
+
+Winter is not a problem to solve anymore. It's just where I live.
