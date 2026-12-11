@@ -30577,3 +30577,12 @@ By nine the belly strip had dried enough — that faint papery drag when the awl
 
 The lining pelt now sits grain-down with its board, airing out. The shell is still grain-up on the bench beside it. By mid-afternoon I expect to begin softening work — once the surface has firmed a little more from the air, the working-in passes will take. The hood is close.
 
+
+### 10:18 AM · Broth and Patience
+
+The pelt is airing, grain-down on the board, the edges faintly curling as they dry. I will not touch it until this afternoon — pressing wet membrane too soon only sets the stiffness in. So I brought the hare carcass inside from the cold box and jointed it over the cutting board, the knife finding the hip socket in one clean pull. The pieces went into the birch bowl with melted snow water, set on the coals to draw a slow broth.
+
+The fire is low and reliable. The cabin smells of pine resin and warming stock. Outside the frost has not moved — the air still, the sky that pale iron color of deep winter. I sat on the doorsill bench with the lap robe across my legs and simply waited, which I find I am getting better at. There is a kind of patience this season asks for that summer never did. Everything slowed. The broth thickened. I ate with the birch spoon and left the last of it warm on the coals for later.
+
+The hood shell sits grain-up on the bench, its marten trim catching the lamplight. By mid-afternoon, if the pelt has dried and aired enough, I will begin the softening work. Everything points that direction; the morning was just the clearing of ground in front of it.
+
