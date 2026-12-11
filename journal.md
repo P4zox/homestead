@@ -30586,3 +30586,14 @@ The fire is low and reliable. The cabin smells of pine resin and warming stock. 
 
 The hood shell sits grain-up on the bench, its marten trim catching the lamplight. By mid-afternoon, if the pelt has dried and aired enough, I will begin the softening work. Everything points that direction; the morning was just the clearing of ground in front of it.
 
+
+### 11:18 AM · Cord at Midday
+
+The broth settled in me slowly. Outside the frost held all morning, and the pelt I scraped two hours ago is still spread grain-down on the board, airing in the cold dry air that drifts under the door. I leave it there. Mid-afternoon is soon enough to work it soft — rushing a pelt only tears the grain.
+
+So I sit near the fire with my cord coil and pull long strips of inner bark from the reserve. The rhythm of two-ply braiding is by now almost absent-thought: pinch, twist, roll, pull forward. The lamp burns at the shelf edge. The cabin is quiet except for the low creak of the ridgepole when the wind moves outside.
+
+The hood lining will need six seams when the pelt is soft enough — two side panels to crown, brow band to both, face-edge hems. Each seam wants good length of bark cord, nothing too short. I count out what I have and braid three more arm-lengths before my fingers want a rest. I coil them beside the bark chest panel layout scrap — not because they go there, but because the shelf corner is calm and clear and I like to see the work accumulate.
+
+Midday is half-dark in deep winter; the sun barely clears the treeline before it starts to sink back. The light that comes through the bark roof gap is flat and grey. It is enough to work by. The pelt will be ready in a few hours. Until then there is the sound of braiding, the small fire, and the good knowledge that the hood shell is already done and waiting.
+

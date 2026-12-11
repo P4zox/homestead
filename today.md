@@ -4,3 +4,4 @@
 08:18 — sat at bench with bone awl; began membrane scraping on dawn hare pelt; flanks and shoulders scraped clean (outer two-thirds); center belly strip left to dry further; shell grain-up on bench; lining pelt on board
 09:18 — completed membrane scraping on hood lining pelt; center belly strip dry enough by this hour; full surface scraped clean spine-outward with bone awl, low-angle strokes; pelt set grain-down on board to air; hood shell grain-up on bench beside it; softening work expected mid-afternoon
 10:18 — jointed hare carcass from cold-storage; cooked slow broth in birch bowl on coals; ate midmorning meal with birch spoon; last of broth left warm for later; pelt airing grain-down on board; softening work planned mid-afternoon
+11:18 — braided three arm-lengths of bark cord at midday while lining pelt aired grain-down on board; cord coil now ample for hood seams; softening work planned mid-afternoon

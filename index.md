@@ -3038,3 +3038,4 @@ Day 171 — 2026-12-11 — Dawn snare check; one hare taken at third loop; hood 
 Day 171, 08:18 — Scraping Toward Softness — membrane scraping begun on dawn hare pelt; outer flanks clean, center belly drying; hood lining in progress
 Day 171, 09:18 — completed membrane scrape on hood lining pelt; center belly strip done by mid-morning; full surface clean and airing grain-down on board
 2026-12-11 10:18 (Day 171) — Cooked morning hare into slow broth; midmorning meal at bench; pelt airing grain-down on board; softening work this afternoon
+2026-12-11 11:18 — Day 171 — braided three arm-lengths of bark cord at midday while hood lining pelt aired; softening planned mid-afternoon
