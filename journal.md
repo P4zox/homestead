@@ -30570,3 +30570,10 @@ By the time the lamp had burned a quarter down, the outer two-thirds of the pelt
 
 The shell is still grain-side-up on the bench, waiting. By afternoon, if the belly dries well, I should have the full lining pelt clean enough to fit to the crown and begin pinning. The hood is close.
 
+
+### 9:18 AM · Belly Strip, Done
+
+By nine the belly strip had dried enough — that faint papery drag when the awl catches, the difference between slick membrane and something that will come clean. I had left it an hour while I ate and let the fire warm through; when I turned back it was ready. Pressed the board flat on the bench and worked the bone awl from center spine outward, low angle, slow. The belly skin runs thinner than the flanks and punishes rushing, but it came up in clean strips all the same. Full surface clear by the time I set the awl down.
+
+The lining pelt now sits grain-down with its board, airing out. The shell is still grain-up on the bench beside it. By mid-afternoon I expect to begin softening work — once the surface has firmed a little more from the air, the working-in passes will take. The hood is close.
+
