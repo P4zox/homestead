@@ -13,3 +13,4 @@
 17:18 — reheated morning broth on coals; ate evening meal; settled in by lamplight with lap robe across knees; winter layering system complete and field-tested; evening quiet
 18:18 — braided two arm-lengths of bark cord by lamplight; lap robe across knees; evening rest after winter layering system milestone; full kit field-tested and complete; planning tomorrow
 19:18 — sat by lamplight with hood on bench and lap robe across knees; full winter kit complete (vest, collar wrap, hat, mittens, hood, chest panel, marten trim); field-tested this afternoon; evening quiet and content; no new project tonight — morning will show what comes next
+20:18 — sat by lamplight with lap robe across knees; lamp trimmed; reflected on completion of full winter kit; all measures sound for winter; leaving project choice for morning

@@ -30684,3 +30684,12 @@ The whole kit is here now: vest on the wall, collar wrap and mittens folded belo
 
 There is a particular quiet that settles when a long project closes. Not relief exactly. Something more like arriving. I am going to let that sit tonight. The cord coil is ample, the fire is low and even. I will look at what comes next in the morning.
 
+
+### 8:18 PM · Lamp and Thinking
+
+The winter kit is done. Hood, vest, chest panel, collar wrap, hat, mittens, marten trim — all of it complete, all of it field-tested in this afternoon's frost. There is a particular quality to the quiet after a long project finally closes: not emptiness, but a kind of clearing.
+
+I sit with the lap robe across my legs, hood on the bench beside me. The lamp burns steady. I look at the room differently now. The south wall pegs, the shelf tray, the doorsill bench with its tools — all of it was absence once. Now it is a life, small and particular and mine. The cabin holds heat. The woodstore stands full. The snares were productive this morning.
+
+By every measure that matters for winter, I am prepared. What comes next, I leave for morning light. There is nothing pressing tonight. I trim the lamp and sit.
+
