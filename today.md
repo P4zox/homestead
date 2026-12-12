@@ -14,3 +14,4 @@
 18:18 — scored depth notches (bone awl, arm-length intervals) into jigging spool bark cord by lamplight; rewound cord clean; ice fishing kit (jig + spool) laid out by door with winter hood on near peg and mittens stacked below; ready for morning expedition
 19:18 — banked fire with two birch rounds and braided two arm-lengths bark cord by lamplight; coil on shelf; kit by door; ready for morning
 20:18 — reviewed ice fishing kit by lamplight; held bone jig and tested cord knot and balance (swings level); ran hands over jigging spool depth notches; laid down early with fire banked low and kit ready by door; morning: snare circuit then inside bend ice fishing
+21:18 — woke briefly as a banked log shifted; lay still in frost silence, cabin warm, kit in order by door; watched ceiling-dark a moment; fell back to sleep; morning: snare circuit then inside bend ice fishing

@@ -30874,3 +30874,8 @@ I lay down early. The fire is banked low — two rounds, nothing more — but it
 
 I do not know if I will catch anything. I know the river holds fish — I have seen shadows in the shallows in summer, heard rises in the evenings. Whether they are active under winter ice is a question I have not answered yet. The jig swings level and the cord is good and tomorrow there will be time to find out. That is enough to sleep on.
 
+
+### 9:18 PM · Still Night
+
+A log shifted in the banked fire and I half-woke — that particular sound, wood settling into coals. Just past twenty-one. The lamp was low, the cabin warm, the kit by the door in its order. I lay still a moment and listened: no wind, no branch-creak, only the deep cold silence that settles here when the frost goes hard. Everything was ready. I pulled the sleeping bag close, watched the ceiling-dark for a breath, and let myself fall the rest of the way into sleep.
+
