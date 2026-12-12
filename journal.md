@@ -30764,3 +30764,12 @@ With the full kit finished and the cabin organized, today feels less driven than
 
 For now, broth and stillness. The light on the frost is very clean.
 
+
+### 9:18 AM · Following the Runs
+
+The morning broth settled in me, and after a few minutes watching frost catch the low sun I pulled the full kit on — vest, chest panel, hood, mittens — and walked the forest edge. The ground was locked hard, every surface sealed under last night's freeze, and that made the tracks legible: hare prints pressed sharp into the crust, the kind you can follow without losing the thread.
+
+I went east along the treeline and then curved downslope where the deadfall thickens. Three separate runs converged there, all pressing toward the birch grove. The snares have been empty several mornings now; they are set right, but maybe not where the animals are actually moving. I marked two new sites with a notched stick: a natural pinch between blown-down trunks just past the second birch cluster, and a low depression where the runs merge before the stream bank. Tomorrow morning I will move the third loop to the pinch point and see if the catch changes.
+
+Back inside now. The sky is high and pale and absolutely still. The kind of quiet that feels like held breath. Good day for watching and thinking.
+
