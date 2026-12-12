@@ -30858,3 +30858,8 @@ The cord rewound clean onto the spool. The kit is laid beside the door now — j
 
 Outside it is absolutely still and very cold. I opened the door a crack to look: stars sharp as struck flint, the treeline a black wall, breath gone the moment it left me. I will sleep well tonight.
 
+
+### 7:18 PM · Cord and Coals
+
+Dark outside, the cabin lit only by lamp and low fire. The ice fishing kit is already set out by the door — jig, spool, the depth notches I scored this afternoon — and there is nothing left to build tonight. I added two good birch rounds to the fire, let them catch and settle, then sat at the bench with a fresh strip of inner bark and braided through the quiet. The cord grew arm by arm. When I had two new lengths I wound them onto the coil and set it on the shelf. Tomorrow: out at first light for the snare circuit, then to the inside bend with the full kit. Four snares active, ice proved solid, all tools sharp. I have done everything I can do tonight. The fire is banked and the lamp is low; I will let the cabin hold its warmth until dawn.
+
