@@ -30814,3 +30814,14 @@ I did not rush it. Outside the door the shadows have already begun their slow le
 
 The knife is back on the shelf and the flat river stone is still out. The axe has waited long enough — I lift it down from its hook by the door and bring it to the doorsill bench. The head is in reasonable shape but pelt work and peg-driving have worked the bevel uneven: a small bur near the heel, the toe dragging when I drag my thumbnail across. I sit with both elbows on knees and work in long heel-to-toe arcs, one face then the other, counting passes. The old metal brightens in the blade track. The winter light is falling lower now, the treeline cutting it into long horizontal bars across the cabin wall — mid-afternoon already giving way to its own close. The rhythm of the stone settles, and I stop counting. By the time the edge catches the pale light cleanly along its full run I am done. Tallow-oiled, wiped with a scrap of bark, hung back on its hook. Two sharp tools ready for the morning. The day feels tidy.
 
+
+### 3:18 PM · Walk to the Ice
+
+The afternoon had perhaps two good hours of light left when I set out for the stream. The frost crust held every step — no give, no creak — and the birches along the east runs stood bare and grey against the pale sky. I carried the sharpened axe over one shoulder.
+
+The stream ice was harder than I expected. I probed the near bank with the axe handle first: it held without flexing. Then I tested the center with a heel-strike — a dull thud, not a crack. Good ice. I chipped a small test hole near the inside bend where the current would be slowest, to gauge thickness: a full hand's width down before water showed, maybe more. That is enough. The ice is solid here.
+
+Standing over that dark circle of still water, I thought: this could feed me again. The fish have dropped to the cold bottom, slow and barely moving. If I shape a bone jig — something with a point and a glint — and rig a jigging line from bark cord, there may be something in it. The fishing I knew in autumn was open-water water; this would be different. This would be winter patience: sitting over a hole in hard frost while the light holds.
+
+I walked back in the last full light, the birch shadows long and thin ahead of me. The test hole will freeze over by morning. But the ice is there, and it is sound, and I know where to come back.
+
