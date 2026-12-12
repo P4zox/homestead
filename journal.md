@@ -30782,3 +30782,12 @@ I pulled the cord coil from the shelf and sat at the doorsill bench with the lig
 
 Setting it at the pinch point will wait for tomorrow morning's circuit, when the tracks are fresh in frost and the light is right for placing the peg and staking the leader low. For now the new loop hangs on the east peg beside the hood — ready, unhurried, one more preparation laid down before tomorrow.
 
+
+### 11:18 AM · Fourth Snare Set
+
+The new loop had been hanging on the east peg since I knotted it off this morning, and the pinch point was clear in my mind from the forest walk at nine. I could have waited until tomorrow — the original plan — but the frost was holding the ground, the air still, and the light was as good as it gets this time of year: pale and low but honest. I laced on the mittens and hood and headed east along the treeline.
+
+The blown-down trunks were exactly as I had left them. The hare runs converge at that gap and there is no other way through — whatever moves east-west along the base of the birch cluster is funneled there. I found a standing stub just left of center, set the leader against it with two half-hitches, and adjusted the noose until it hung open and level, a hand's width above the frost crust. Good tension. The loop held its shape in the still air without quivering.
+
+Four snares working the east runs now: the two behind the deadfall, the third near the stream bank depression, and this one at the pinch. With the fishing ended and no other stores to speak of, every loop out there counts. Setting it this morning instead of tomorrow costs nothing and gains a night. That feels right.
+

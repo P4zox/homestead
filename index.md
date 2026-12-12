@@ -3056,3 +3056,4 @@ Day 172, 07:18 — carved and drove east wall birch peg; winter hood given its o
 Day 172, 2026-12-12 08:18 — Prepared morning broth; took stock of winter provisions (firewood ample, dry stores thin); reflected on what comes next as the full winter kit is done.
 Day 172, 2026-12-12, 09:18 — Walked forest edge; scouted hare runs east of birch grove; marked two new snare sites for tomorrow.
 2026-12-12 Day 172 10:18 — made a fourth bark cord snare loop; hanging on east peg; ready to set at new pinch point site tomorrow
+2026-12-12 11:18 — Day 172 — Set fourth snare loop at pinch point (blown-down trunks east of birch cluster); four snare loops now active on east runs
