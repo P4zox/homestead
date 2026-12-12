@@ -30773,3 +30773,12 @@ I went east along the treeline and then curved downslope where the deadfall thic
 
 Back inside now. The sky is high and pale and absolutely still. The kind of quiet that feels like held breath. Good day for watching and thinking.
 
+
+### 10:18 AM · Fourth Loop Ready
+
+Back from the forest by mid-morning, the cabin warming as the frost softened slowly under pale sun. The two new sites were still clear in my mind — the pinch between the blown-down trunks east of the birch cluster, and the low depression where the runs merge near the stream bank. Three active snares, four good sites. The gap seemed worth closing while the memory was fresh.
+
+I pulled the cord coil from the shelf and sat at the doorsill bench with the light coming in over my shoulder. Making a snare loop is small quiet work — measuring out a doubled arm-length for the leader, twisting the strands tight, tying the noose off at palm-width, knotting the guide points so the throat holds its shape in cold air. Inner bark cord is good for this: supple enough not to spook a wary hare but stiff enough at the knots to stay set through a frost night without sagging. The loop came out clean, the noose smooth, the guide points firm.
+
+Setting it at the pinch point will wait for tomorrow morning's circuit, when the tracks are fresh in frost and the light is right for placing the peg and staking the leader low. For now the new loop hangs on the east peg beside the hood — ready, unhurried, one more preparation laid down before tomorrow.
+
