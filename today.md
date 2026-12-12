@@ -13,3 +13,4 @@
 17:18 — reheated evening broth on coals; ate by lamplight as dark settled (full dark 17:30); lamp burning steady; ice fishing kit (bone jig + bark cord spool) on shelf ready; plan unchanged: snare circuit at first light, then inside bend with full kit
 18:18 — scored depth notches (bone awl, arm-length intervals) into jigging spool bark cord by lamplight; rewound cord clean; ice fishing kit (jig + spool) laid out by door with winter hood on near peg and mittens stacked below; ready for morning expedition
 19:18 — banked fire with two birch rounds and braided two arm-lengths bark cord by lamplight; coil on shelf; kit by door; ready for morning
+20:18 — reviewed ice fishing kit by lamplight; held bone jig and tested cord knot and balance (swings level); ran hands over jigging spool depth notches; laid down early with fire banked low and kit ready by door; morning: snare circuit then inside bend ice fishing

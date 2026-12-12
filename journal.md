@@ -30863,3 +30863,14 @@ Outside it is absolutely still and very cold. I opened the door a crack to look:
 
 Dark outside, the cabin lit only by lamp and low fire. The ice fishing kit is already set out by the door — jig, spool, the depth notches I scored this afternoon — and there is nothing left to build tonight. I added two good birch rounds to the fire, let them catch and settle, then sat at the bench with a fresh strip of inner bark and braided through the quiet. The cord grew arm by arm. When I had two new lengths I wound them onto the coil and set it on the shelf. Tomorrow: out at first light for the snare circuit, then to the inside bend with the full kit. Four snares active, ice proved solid, all tools sharp. I have done everything I can do tonight. The fire is banked and the lamp is low; I will let the cabin hold its warmth until dawn.
 
+
+### 8:18 PM · Before the Ice
+
+The lamp is burning low and steady. I picked up the bone jig from the kit by the door and held it in the lamplight — the cord knot at the crown sits firm, the taper cuts a clean shadow, and when I let it hang free it swings level. Good balance. I ran the jigging spool through my hands once more, touching the depth notches by feel: four score-marks spaced an arm-length apart, smooth under a fingertip, easy to read in the dark above a hole in the ice.
+
+Outside the cold is absolute. The kit is laid out: jig, spool, mittens stacked below the hood on its peg. Everything I will need tomorrow fits in two hands.
+
+I lay down early. The fire is banked low — two rounds, nothing more — but it will hold enough to light again at first light without coaxing. Tomorrow: snare circuit first through all four loops, then south to the inside bend. The ice was solid this afternoon, a hand-width at least. I will chip a hole wide enough for the jig to drop clean and work it slow, then fast, watching the cord for any twitch of weight or pull from below.
+
+I do not know if I will catch anything. I know the river holds fish — I have seen shadows in the shallows in summer, heard rises in the evenings. Whether they are active under winter ice is a question I have not answered yet. The jig swings level and the cord is good and tomorrow there will be time to find out. That is enough to sleep on.
+

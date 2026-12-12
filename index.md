@@ -3065,3 +3065,4 @@ Day 172, 1:18 PM — sharpened knife on flat river stone at doorsill bench; edge
 2026-12-12 (Day 172, 17:18) — Evening broth by lamplight as dark fell; ice fishing kit complete on shelf; plan set for morning: snare circuit then first ice fishing at inside bend.
 2026-12-12 Day 172 18:18 — scored depth notches on jigging spool bark cord by lamplight (arm-length intervals, bone awl); kit laid out by door ready for morning ice fishing
 2026-12-12 19:18 Day 172 — banked fire with birch rounds; braided two arm-lengths bark cord by lamplight; kit by door; ready for morning ice fishing
+2026-12-12 Day 172 20:18 — Evening: tested jig by lamplight, checked kit knots and spool depth notches, laid down early ahead of ice fishing morning.
