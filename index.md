@@ -3061,3 +3061,4 @@ Day 172, 12:18 — foraged pine needle tips and dried rosehips from forest edge 
 Day 172, 1:18 PM — sharpened knife on flat river stone at doorsill bench; edge restored, tallow-oiled; axe deferred; four snares active on east runs
 2026-12-12 14:18 — Day 172 — sharpened axe on flat river stone; heel-to-toe arcs, both faces, edge true; tallow-oiled, hung by door; two sharp tools ready
 2026-12-12 15:18 Day 172 — Walked to frozen stream; tested ice at inside bend; hand-width solid; ice fishing viable with bone jig and bark cord line.
+2026-12-12 Day 172 16:18 — shaped bone jig and jigging spool; ice fishing kit ready on shelf

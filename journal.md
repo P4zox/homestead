@@ -30825,3 +30825,14 @@ Standing over that dark circle of still water, I thought: this could feed me aga
 
 I walked back in the last full light, the birch shadows long and thin ahead of me. The test hole will freeze over by morning. But the ice is there, and it is sound, and I know where to come back.
 
+
+### 4:18 PM · Bone Jig Ready
+
+It is not quite dark yet but it will be soon — the sun drops behind the treeline before five, and I had just over an hour of light left when I came in from the stream. I did not want to try fishing this late; the cold bites harder as the light goes, and without a proper hole already cut I would be working blind. So I stayed in and made the tackle instead.
+
+I chose the best of the spare hare leg shanks from the shelf — one with a natural taper toward its lower end, already close to the shape I needed. At the doorsill bench I thinned the lower third with the knife, then drew it back and forth over the flat river stone until both faces were smooth and even, the taper running clean from crown to tip. A notch scored with the bone awl near the top, a doubled loop of bark cord threaded through and knotted twice. The jig is small — a hand's breadth long — heavy enough to sink, light enough to flutter with a flick of the wrist.
+
+The line is three arm-lengths of double-twist bark cord, wound on a split birch stub I cut from a branch end and notched at both ends to hold the coil. It pays out clean and will not tangle inside a mitten. Everything sits on the shelf beside the lamp now: jig, spool, the axe for opening the hole in the morning.
+
+The plan is simple. Tomorrow after the snare circuit I will carry the kit to the inside bend, open a proper hole through the hand-width of solid ice, and drop the jig. I have not fished since the stream froze. It has been a long time without fresh food beyond the occasional hare. The thought of it — a bright fish coming up out of still black water under the ice — is a good one to carry into evening with.
+
