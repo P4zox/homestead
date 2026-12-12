@@ -30800,3 +30800,12 @@ It is strange to find something the body needs in December. The tea came out sha
 
 The four snares are out on the east runs. The afternoon stretches quiet ahead.
 
+
+### 1:18 PM · Stone and Steel
+
+The morning was full of motion — snare circuit, a peg to carve, pine needle tea at the treeline. By the time I walked home from the forest edge south the afternoon had gone quiet, the slow kind that comes after all the urgent work is behind you. I took the knife from the shelf and found the flat river stone I keep under the east bench, still smooth from the last time I ran a blade over it.
+
+It is the kind of work that asks almost nothing of the mind. I kept the stone wet with a few drops from the birch cup; the blade found its angle after the first few passes — heel to tip on the flat, then the same on the other face, slow and even. The edge had dulled from weeks of pelt work and cord-cutting more than I had noticed. It came clear again in stages, a faint drag turning to something cleaner with each stroke.
+
+I did not rush it. Outside the door the shadows have already begun their slow lean east; by mid-afternoon in deep winter the light flattens to that pewter tone that means the day is more than half spent. I set the axe aside for another sitting — one good tool today is enough. The knife is back on the shelf, oiled with a fingertip of tallow, edge restored. Four snare loops wait on the east runs. Tomorrow morning I will walk the circuit and see what the night brought.
+

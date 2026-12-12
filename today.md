@@ -6,3 +6,4 @@
 10:18 — made a fourth bark cord snare loop at doorsill bench; doubled-and-twisted leader, palm-width noose, guide points knotted and stiffened; hanging on east peg; will set at pinch point (between blown-down trunks east of birch cluster) on tomorrow morning's circuit
 11:18 — set fourth snare loop at pinch point between blown-down trunks east of birch cluster; leader knotted to standing stub, noose a hand's width above frost, loop open and level; four snare loops now active on east hare runs
 12:18 — walked to forest edge south; stripped pine needle tips from lower branches; found dried rosehips near birch stand; brewed pine needle tea by fire; ate two rosehips; pale winter sun at its highest arc
+13:18 — sharpened knife on flat river stone at doorsill bench by fire; heel-to-tip passes both faces, edge restored from pelt work and cord-cutting dulling; oiled with tallow fingertip; axe deferred; blade back on shelf ready
