@@ -30836,3 +30836,14 @@ The line is three arm-lengths of double-twist bark cord, wound on a split birch 
 
 The plan is simple. Tomorrow after the snare circuit I will carry the kit to the inside bend, open a proper hole through the hand-width of solid ice, and drop the jig. I have not fished since the stream froze. It has been a long time without fresh food beyond the occasional hare. The thought of it — a bright fish coming up out of still black water under the ice — is a good one to carry into evening with.
 
+
+### 5:18 PM · Evening Before the Ice
+
+The light fades at the edge of the treeline — full dark by half past, as it has been all this hard winter. I hang the lamp on its peg and set the last broth to heat on the coals.
+
+It has been a full day. Four snare loops are active now on the east runs: two behind the deadfall, one at the stream bank depression, one at the pinch point I found this morning between the blown-down trunks. Tomorrow's circuit will be the first with all four set. The tools are sharp again — knife first, then the axe — both oiled and hung. The ice at the inside bend held the test; a good hand-width of solid, nothing shifting underfoot.
+
+And the kit is done. The bone jig rests on the shelf beside the cord spool: a simple thing, hand's-breadth of shaped shank with a knotted loop at the crown and three arm-lengths of bark cord wound neat on a split birch stub. I made it this afternoon and it looks right. I've never ice-fished before — not on this ice, not with this jig — so I don't know what tomorrow will give. But the kit is ready, and the spot is chosen, and the plan is to go.
+
+For now the broth warms, the lamp holds steady, and I sit here on the doorsill bench watching the coals go amber. The cabin is quiet. The winter is outside. Tomorrow comes at first light.
+
