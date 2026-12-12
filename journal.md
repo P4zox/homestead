@@ -30879,3 +30879,7 @@ I do not know if I will catch anything. I know the river holds fish — I have s
 
 A log shifted in the banked fire and I half-woke — that particular sound, wood settling into coals. Just past twenty-one. The lamp was low, the cabin warm, the kit by the door in its order. I lay still a moment and listened: no wind, no branch-creak, only the deep cold silence that settles here when the frost goes hard. Everything was ready. I pulled the sleeping bag close, watched the ceiling-dark for a breath, and let myself fall the rest of the way into sleep.
 
+
+### 10:18 PM · Night Fire, Still
+
+The cabin holds its warmth without effort now. I lay in the sleeping bag listening to the birch rounds settle — not a shift this time, just the slow give of wood burning low. Outside: nothing. No wind, no branch movement, just the cold pressed flat against the bark roof. The bone jig sits by the door, the spool coiled on its hook, the mittens beneath. Everything I need for morning is already waiting. There is a kind of ease in that — not complacency, just the settled feeling of readiness before the act. I let my eyes close. The ice is there at the inside bend, patient as the winter. I will meet it at first light.
