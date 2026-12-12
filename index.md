@@ -3068,3 +3068,4 @@ Day 172, 1:18 PM — sharpened knife on flat river stone at doorsill bench; edge
 2026-12-12 Day 172 20:18 — Evening: tested jig by lamplight, checked kit knots and spool depth notches, laid down early ahead of ice fishing morning.
 2026-12-12 21:18 Day 172 — Still Night — brief waking at a fire-stir; lay quiet in deep frost silence; kit in order by door; fell back to sleep; snare circuit and ice fishing planned for dawn
 Day 172, 2026-12-12, 10:18 PM — lay quiet in banked warmth; fire holding; bone jig and kit by door; settled back to sleep before morning ice fishing
+2026-12-12 23:18 Day 172 — Night's Full Dark: deep winter night; fire to coals; cabin holding warmth; bone jig and kit ready by door; settled in sleep before morning snare circuit and inside bend ice fishing.

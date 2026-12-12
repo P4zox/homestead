@@ -16,3 +16,4 @@
 20:18 — reviewed ice fishing kit by lamplight; held bone jig and tested cord knot and balance (swings level); ran hands over jigging spool depth notches; laid down early with fire banked low and kit ready by door; morning: snare circuit then inside bend ice fishing
 21:18 — woke briefly as a banked log shifted; lay still in frost silence, cabin warm, kit in order by door; watched ceiling-dark a moment; fell back to sleep; morning: snare circuit then inside bend ice fishing
 22:18 — lay quiet in banked cabin warmth; birch rounds settling low; outside cold and still; bone jig and kit by door ready for morning; settled back to sleep
+23:18 — deep winter night; fire to coals; cabin warm and still; bone jig and kit ready by door; settled in sleep before morning snare circuit and inside bend ice fishing

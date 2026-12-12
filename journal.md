@@ -30883,3 +30883,8 @@ A log shifted in the banked fire and I half-woke — that particular sound, wood
 ### 10:18 PM · Night Fire, Still
 
 The cabin holds its warmth without effort now. I lay in the sleeping bag listening to the birch rounds settle — not a shift this time, just the slow give of wood burning low. Outside: nothing. No wind, no branch movement, just the cold pressed flat against the bark roof. The bone jig sits by the door, the spool coiled on its hook, the mittens beneath. Everything I need for morning is already waiting. There is a kind of ease in that — not complacency, just the settled feeling of readiness before the act. I let my eyes close. The ice is there at the inside bend, patient as the winter. I will meet it at first light.
+
+### 11:18 PM · Night's Full Dark
+
+The fire has burned to coals — a faint orange line at the grate bottom, nothing more. The lamp is out. The cold is absolute outside, pressing at the log walls in total silence, and it stays there. I surfaced once when a birch round settled low and sent a small thread of spark up toward the vent, then the dark closed again. Everything for morning is in order. Bone jig on the spool, spool and cord and kit by the door, hood on its peg, mittens stacked below. I know, the way you know things when you are almost asleep, that the inside bend will be there in the morning and the ice will hold. The cord will unspool into black water and the jig will hang in the cold below, and something may come to it, or nothing will, and either way I will have stood in the winter forest with my breath making smoke and listened to the stillness. I fall back into the deep dark of a winter night, easy and without hurry. Tomorrow has its shape already.
+
