@@ -30755,3 +30755,12 @@ I spent this hour cutting a fork-shaped peg from a dry birch branch out of the w
 
 The cabin looks more like itself now. Everything found a place.
 
+
+### 8:18 AM · Broth and Stillness
+
+After hanging the hood on its new peg, I set the water back on the coals and let the cabin come quiet. Everything has its place now — hood on the east wall fork, lap robe folded on the bench, tools on the shelf tray, bark cord coiled by the lamp. The broth came up warm and I drank it slow by the door, watching the frost on the clearing catch the first flat light of morning.
+
+With the full kit finished and the cabin organized, today feels less driven than the weeks behind it. The question that surfaces is quieter: what does deep winter actually need now that the cold-weather work is behind me? Firewood is eave-high and ample. Dry stores are thin — just the snares running, the buried log resting into spring. I should keep the snare circuit close. And in the days ahead, maybe, something beyond survival: a new skill, a new tool, something that takes more time than urgency ever allowed.
+
+For now, broth and stillness. The light on the frost is very clean.
+
