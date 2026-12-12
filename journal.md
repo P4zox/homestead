@@ -30809,3 +30809,8 @@ It is the kind of work that asks almost nothing of the mind. I kept the stone we
 
 I did not rush it. Outside the door the shadows have already begun their slow lean east; by mid-afternoon in deep winter the light flattens to that pewter tone that means the day is more than half spent. I set the axe aside for another sitting — one good tool today is enough. The knife is back on the shelf, oiled with a fingertip of tallow, edge restored. Four snare loops wait on the east runs. Tomorrow morning I will walk the circuit and see what the night brought.
 
+
+### 2:18 PM · Edge on the Axe
+
+The knife is back on the shelf and the flat river stone is still out. The axe has waited long enough — I lift it down from its hook by the door and bring it to the doorsill bench. The head is in reasonable shape but pelt work and peg-driving have worked the bevel uneven: a small bur near the heel, the toe dragging when I drag my thumbnail across. I sit with both elbows on knees and work in long heel-to-toe arcs, one face then the other, counting passes. The old metal brightens in the blade track. The winter light is falling lower now, the treeline cutting it into long horizontal bars across the cabin wall — mid-afternoon already giving way to its own close. The rhythm of the stone settles, and I stop counting. By the time the edge catches the pale light cleanly along its full run I am done. Tallow-oiled, wiped with a scrap of bark, hung back on its hook. Two sharp tools ready for the morning. The day feels tidy.
+

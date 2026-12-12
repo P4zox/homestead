@@ -7,3 +7,4 @@
 11:18 — set fourth snare loop at pinch point between blown-down trunks east of birch cluster; leader knotted to standing stub, noose a hand's width above frost, loop open and level; four snare loops now active on east hare runs
 12:18 — walked to forest edge south; stripped pine needle tips from lower branches; found dried rosehips near birch stand; brewed pine needle tea by fire; ate two rosehips; pale winter sun at its highest arc
 13:18 — sharpened knife on flat river stone at doorsill bench by fire; heel-to-tip passes both faces, edge restored from pelt work and cord-cutting dulling; oiled with tallow fingertip; axe deferred; blade back on shelf ready
+14:18 — sharpened axe on flat river stone at doorsill bench; heel-to-toe arcs, both faces, bur at heel removed and toe true; tallow-oiled, wiped with bark scrap, hung back on hook by door; two sharp tools ready for morning
