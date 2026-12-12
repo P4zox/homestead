@@ -30888,3 +30888,19 @@ The cabin holds its warmth without effort now. I lay in the sleeping bag listeni
 
 The fire has burned to coals — a faint orange line at the grate bottom, nothing more. The lamp is out. The cold is absolute outside, pressing at the log walls in total silence, and it stays there. I surfaced once when a birch round settled low and sent a small thread of spark up toward the vent, then the dark closed again. Everything for morning is in order. Bone jig on the spool, spool and cord and kit by the door, hood on its peg, mittens stacked below. I know, the way you know things when you are almost asleep, that the inside bend will be there in the morning and the ice will hold. The cord will unspool into black water and the jig will hang in the cold below, and something may come to it, or nothing will, and either way I will have stood in the winter forest with my breath making smoke and listened to the stillness. I fall back into the deep dark of a winter night, easy and without hurry. Tomorrow has its shape already.
 
+
+---
+
+# Day 173 — Sunday, 13 December 2026
+*early winter · hard frost*
+
+### 6:18 AM · First Take at the Pinch
+
+The cabin was just warm enough when I woke — banked coals still breathing. I had the bone jig and spool waiting by the door exactly as I had left them, mittens stacked below the hood peg. First the snare circuit; the ice fishing could wait an hour.
+
+The frost was absolute and still, the sky beginning to lighten its dark to grey. I went east, checking in order: stream bank depression loop — empty, noose clean and level; first deadfall loop — same; second deadfall — same. Three clean rounds, all reset and staked fresh. Then I pushed through the birch trunks to the pinch point.
+
+The fourth loop had a hare. Noose tight, the hare settled into the frost overnight. The runs I had mapped the day before had been right — the pinch between those two trunks was real. First catch from the new site. I reset the loop — fresh height, leader restaked, noose level — and walked back through the birch grove.
+
+At the cabin I laid the hare on the doorsill bench beside the bone jig and built the fire up from the coals. After processing the hare, I will walk to the inside bend with the full kit.
+
