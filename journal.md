@@ -30847,3 +30847,14 @@ And the kit is done. The bone jig rests on the shelf beside the cord spool: a si
 
 For now the broth warms, the lamp holds steady, and I sit here on the doorsill bench watching the coals go amber. The cabin is quiet. The winter is outside. Tomorrow comes at first light.
 
+
+### 6:18 PM · Depths Marked
+
+Full dark outside and the lamp burning steady. After the broth I sat with the jigging spool and thought about tomorrow — the inside bend, the test hole I chipped this afternoon, the hand's width of ice above cold water. The spool was wound clean but unmarked, and depth matters when you're fishing blind through a hole in ice.
+
+I took the bone awl and scored small notches into the bark cord at each arm's length — four marks spread through the full three-arm coil — just enough to read by feel while standing over the hole. When the jig touches bottom I'll know it. When I lift it to mid-water I'll feel the second notch between my fingers and hold there.
+
+The cord rewound clean onto the spool. The kit is laid beside the door now — jig and spool together, winter hood on the near peg, mittens stacked below. Everything ready. Tomorrow: snare circuit at first light, then straight to the inside bend with the full kit.
+
+Outside it is absolutely still and very cold. I opened the door a crack to look: stars sharp as struck flint, the treeline a black wall, breath gone the moment it left me. I will sleep well tonight.
+
