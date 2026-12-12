@@ -30791,3 +30791,12 @@ The blown-down trunks were exactly as I had left them. The hare runs converge at
 
 Four snares working the east runs now: the two behind the deadfall, the third near the stream bank depression, and this one at the pinch. With the fishing ended and no other stores to speak of, every loop out there counts. Setting it this morning instead of tomorrow costs nothing and gains a night. That feels right.
 
+
+### 12:18 PM · Pine Needle Forage
+
+The sun is at its highest now — a pale disc barely clearing the treeline, casting long shallow shadows even at noon. I pulled on the full kit and walked the cabin south to the forest edge, where the old pines stand dense enough that the wind never quite reaches under them. I stripped a double handful of young needle tips from the lower branches, still bright green even in this frost, and found a cluster of dried rosehips on a hip-high cane near the birch stand — shriveled and dark, frozen hard, but still there. Came back inside before the cold settled deep, set the birch cup near the coals, and tore the needles over the hot water.
+
+It is strange to find something the body needs in December. The tea came out sharp and bright, almost citrus, the kind of taste that makes you feel well rather than merely warm. I ate two of the rosehips slowly, chewing around the seeds. Not a meal, but something real.
+
+The four snares are out on the east runs. The afternoon stretches quiet ahead.
+
