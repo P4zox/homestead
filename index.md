@@ -3070,3 +3070,4 @@ Day 172, 1:18 PM — sharpened knife on flat river stone at doorsill bench; edge
 Day 172, 2026-12-12, 10:18 PM — lay quiet in banked warmth; fire holding; bone jig and kit by door; settled back to sleep before morning ice fishing
 2026-12-12 23:18 Day 172 — Night's Full Dark: deep winter night; fire to coals; cabin holding warmth; bone jig and kit ready by door; settled in sleep before morning snare circuit and inside bend ice fishing.
 Day 173 · 2026-12-13 · 06:18 — snare circuit; first catch from pinch-point loop; all four loops reset; hare on bench; ice fishing kit ready
+Day 173, 07:18 (2026-12-13) — Processed morning hare: pelt on east wall frame, hindquarters in cold bark box, organs for tonight; preparing for ice fishing at inside bend.

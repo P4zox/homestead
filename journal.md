@@ -30904,3 +30904,14 @@ The fourth loop had a hare. Noose tight, the hare settled into the frost overnig
 
 At the cabin I laid the hare on the doorsill bench beside the bone jig and built the fire up from the coals. After processing the hare, I will walk to the inside bend with the full kit.
 
+
+### 7:18 AM · Hare on the Board
+
+The cabin was still cold when I came back from the snare circuit, but the fire caught quickly from the banked coals and by the time I pulled my mittens off the temperature had come up enough to work bare-handed at the bench. The hare lay on the doorsill board — small and clean-taken, stiff from a cold night in the loop. I have done this enough now that the work has a rhythm.
+
+I started at the lower legs, working the skin loose at the hock joint with the knife, then pulling — the pelt turns inside-out the way it always does, over the belly and chest and shoulders, and I cut it free at the front legs and neck. The body underneath was lean: not summer fat, but the haunches had something to them, and the liver and heart were dark and good. I stretched the pelt over the east wall frame to dry, membrane side out, and went on to butchering.
+
+Hindquarters and saddle went into the bark box outside the door, latched tight, where the frost will keep them through the day. I set the liver and heart in the birch bowl inside for tonight — they cook fast on the fire shelf and warm you through. The forelegs I tucked beside the bowl; they will make broth this evening, slow and long.
+
+Now it is quiet. The pale sun just cleared the treeline and the shadows run long and blue across the snow. I can hear nothing — no wind, no bird, no thing at all. The pelt is pinned flat and drying. The ice fishing kit is still by the door. When the sun climbs a little I will head south to the inside bend and try the bone jig for the first time.
+
