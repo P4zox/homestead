@@ -30986,3 +30986,16 @@ An hour's rest after the second pass was enough time. The pelt came down from th
 Then the tallow. I worked a small smear at a time — shoulder panel first, pressing it in with the pad of my thumb before the smoother took over. The hide drank it in quickly. Full surface twice, same spine-outward grain, the smoother pulling the tallow in deep and even. By the end there was a faint uniform sheen crown to hem, the same finished quality I know from the others. I re-hung it grain-side down on the south wall peg and stepped back.
 
 Thirteen hare pelts now, by my count. The liver and heart are in the bowl by the fire for tonight. The hindquarters and saddle are latched cold in the bark box outside. Full dark will come before 17:30. I banked a few more sticks in and sat a moment near the warmth — it is enough, right now, just this.
+
+### 3:18 PM · Robe Grows
+
+The thirteenth pelt had been hanging grain-side down since the last pass — maybe an hour, tallow worked in, sheen settled. I lifted it off the peg and carried it to the bench. Took the lap robe down beside it. Eight pelts. It is a heavy thing now, dense and warm, and when I spread it flat the hem fell below the bench edge.
+
+I held the new pelt hem-to-hem against the lower edge. The grain lines ran the same way — crown-to-hem, spine through the center — same as every other pelt in the robe. The junction would be clean.
+
+Lit the lamp. The sky was already greying toward the treeline; by 17:30 it will be full dark and the lamp is the only light I have for fine work. Threaded the bone needle with two arm-lengths of two-ply cord from the shelf coil and began at the left corner. Running stitch, four passes, the same as every join before it. The pelt pulled taut at each hole and softened as I worked back. The seam sat flat — no puckering at the shoulder, good tension through the flank.
+
+By the time I drew the last knot and bit the cord, the robe reached mid-shin. Covered the tops of my boots when I pulled it over my knees on the bench to test it.
+
+Nine pelts now. Folded it back on the bench. The fire is good. The liver and heart are waiting in the birch bowl. Outside it is cold and still and dark is coming, but inside this cabin with the lamp burning and the robe across my knees, it is enough.
+
