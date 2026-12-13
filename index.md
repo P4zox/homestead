@@ -3073,3 +3073,4 @@ Day 173 · 2026-12-13 · 06:18 — snare circuit; first catch from pinch-point l
 Day 173, 07:18 (2026-12-13) — Processed morning hare: pelt on east wall frame, hindquarters in cold bark box, organs for tonight; preparing for ice fishing at inside bend.
 Day 173 (Sun 13 Dec 2026, 08:18) — First bone jig ice fishing trial at inside bend; two holes, two and a half arm-lengths; no take but depth and jig cord feel learned.
 2026-12-13 09:18 Day 173 — mid-morning broth from hare forelegs set in coals; pelt drying on east frame; jigging spool cord cleared
+Day 173 10:18 — Drew mid-morning broth from coals; drank warm with marrow from scored shank bones; pelt on east frame, shoulder near-dry.

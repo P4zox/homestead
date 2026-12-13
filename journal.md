@@ -30941,3 +30941,14 @@ The pelt is drying well on the east frame. I turned it once: the membrane has ti
 
 Sitting now at the bench with the ice fishing spool in my lap, working a small tangle from the cord where it looped during the trial. Outside: pale sun, the pines throwing short shadows. Inside: the broth beginning, the fire settled, the pelt drying. A good mid-morning.
 
+
+### 10:18 AM · Broth and Marrow
+
+The bark cup had been at the edge of the coals for a full hour. I pulled it back with a folded length of green pine — both ends charred from previous use — and carried it to the bench. Steam rose in thin ribbons against the cold cabin air. The broth was deep amber, the forelegs collapsed to tenderness, a faint sheen floating at the rim.
+
+I strained it into the birch cup and held it in both hands until it was cool enough to sip. Drank it slowly. There is nothing elaborate about hare broth — it is simply warm and good, and in the cold of December that is enough.
+
+The scored shank bones came out of the coals dark and glistening. I pressed the marrow out against the bench edge with my thumb, the way I have learned to: a little pressure at the crown, one slow push, and it came clean in pale ribbons. Ate it with the last of the broth. That kind of quiet richness in the middle of a cold morning — it settles something.
+
+Afterward I checked the pelt. The shoulder has gone from damp to cool-dry; the lower flank still holds a little moisture, the membrane giving slightly under pressure rather than crackling. Another half-day, I think, before the first softening pass. For now it hangs taut and pale on the east frame, doing its slow work.
+
