@@ -30963,3 +30963,14 @@ Stood a while longer. The sun barely cleared the treeline to the south, the ice 
 
 No catch yet, but I know the depth at both holes now. Tomorrow morning — earlier, before full light — might be better. The pelt will be ready for its first softening pass by afternoon. The fire is built up and the cabin warm. Good enough for now.
 
+
+### 12:18 PM · First Softening Pass
+
+The pelt has been on the east wall frame since dawn. I checked it at midday — shoulder stiff and dry, lower flank at last dried through, faintly cool where my palm pressed but yielding no damp. That is the signal.
+
+I took it down and laid it membrane-side up across the doorsill bench. Started at the shoulder, working the birch pelt smoother in tight circles, then pulling the hide lengthwise over the bench edge — the same edge I have used these past months, worn smooth from the work. The shoulder came supple almost quickly, the fibres already loosened by the drying. The flank needed more passes. I pulled it taut between my hands and worked it back and forth over the bench edge, feeling the stiffness give section by section.
+
+The membrane has a particular quality when it is ready: a faint mineral smell, a slight whitening where the work has gone in. I followed that whitening from shoulder to hem, spending extra time on the lower haunches where the hide is thickest. By the time the light shifted — the low winter sun crossing south, pale over the treeline — the whole pelt had softened through. Good, even pliability. Not finished, but the worst has broken.
+
+I re-hung it grain-side down on the south wall peg to settle. It will want another conditioning pass before tallow, and tallow before it is truly supple — but that is for later. For now, the first work is done, and the pelt is on its way.
+
