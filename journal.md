@@ -31059,3 +31059,14 @@ I have been sitting here with the lap robe across my knees and going over tomorr
 
 Nine pelts of work are warm across my knees. The bone jig and float are ready. The snares are set outside in the dark. All the useful things are done; what is left is to let the fire burn down slowly and sleep well against the morning.
 
+
+### 10:18 PM · Lamp Turned Low
+
+Late-evening quiet. The fire had settled to an orange pulse — low and steady, enough to hold the chill off through the night without needing tending. I turned the lamp wick down to a small point of flame, more habit than need. The cabin was dark enough to feel its own warmth, the bark roof close overhead, the floor solid underfoot.
+
+I sat a little longer with the lap robe across my knees. Nine pelts now, mid-shin to boot-top — it covers me properly, and I noticed the weight of it differently tonight, how it settles. Each pelt has its own grain and slight color shift in the lamplight — one lighter at the shoulder, another denser at the flank — but stitched together they read as a single thing. That feels like its own kind of completion after so many hours of conditioning and cord work.
+
+The ice fishing rig waited by the door. Float seated on the spool shelf, jig plumb, spool cord tidy. Tomorrow I will go earlier — before the sun clears the treeline and softens the shadow at the inside bend. That underwater shelf is the right place; I felt it today when the cord went still at depth and the spool notch read clearly under mittened fingers. The fish are there. It is only patience now.
+
+Checked the latch bar and set it. Laid the lap robe flat across the foot of the sleeping bag. Let the lamp go out.
+

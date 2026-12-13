@@ -15,3 +15,4 @@
 19:18 — carved small bark float from inner bark by lamplight (palm-width oval, edge-notched, cord guide for ice hole; on shelf beside jigging spool and jig); first full evening use of nine-pelt lap robe complete
 20:18 — tested full ice fishing rig by lamplight: float edge-notch seated on bench edge, jigging cord through notch, bone jig plumb at two and a half arm-lengths; spool depth-notches confirmed legible by mitten-touch; rig stowed by door for morning
 21:18 — banked fire (two birch splits); sat with lap robe across knees; reviewed tomorrow's ice fishing plan — inside bend, shadow-edge hole at the underwater shelf, early start before sun clears treeline
+22:18 — trimmed lamp wick low; sat last while with nine-pelt lap robe across knees; laid robe flat across foot of sleeping bag; door latch bar set; let lamp go out; rig by door for morning ice fishing
