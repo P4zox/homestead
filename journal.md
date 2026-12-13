@@ -31050,3 +31050,12 @@ The float fits the cord exactly — edge-notch just wide enough for the two-ply 
 Both holes from this morning will be re-skinned by dawn. That's alright. I know where they are and I know the shelf at the shadow edge now. Tomorrow I'll go in the afternoon, after the low sun has had time to work what little warmth it has through the ice. Fish don't tell me what they want but I can try at a different hour and see.
 
 The lap robe is across my knees. The lamp burns low and steady. Snares outside in the frost. I think this evening is enough.
+
+### 9:18 PM · Fire Banked Low
+
+The rig is stowed by the door — float, spool, jig, all in order. I poked the coals up and laid two birch splits across them, then watched the flames settle back to a steady orange pulse. The cabin holds its warmth well tonight; the chinking has done its work and there is almost no draft at the north wall. Outside the frost is absolute — I can feel the cold weight of it pressing at the door frame, that particular stillness that means no wind, temperature dropping straight down through the night.
+
+I have been sitting here with the lap robe across my knees and going over tomorrow in my head. The inside bend: two holes from this morning, re-chopped at first light before the surface skins fresh. I want to go early, while the air is still and the light has not yet climbed over the treeline. The shadow-edge hole found an underwater shelf today — shallower than I had marked on the spool, by some margin. Fish hold at transitions like that, where the current softens against the shelf edge. Tomorrow I will set the jig just above it and keep still. No jerking. Just a slow, patient lift and drop.
+
+Nine pelts of work are warm across my knees. The bone jig and float are ready. The snares are set outside in the dark. All the useful things are done; what is left is to let the fire burn down slowly and sleep well against the morning.
+
