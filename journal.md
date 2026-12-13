@@ -31010,3 +31010,13 @@ The cold was absolute and still. No wind at all. My footprints from the morning 
 
 I came back in with cold cheeks and stacked two birch splits on the fire. The liver and heart are still in the birch bowl on the bench. I lit the second lamp and set it beside the first. The cabin is bright for it. Tonight I cook properly.
 
+
+### 5:18 PM · Liver and Heart
+
+The light failed from the sky all at once — that particular moment when the birch trunks go from grey to black. I was already inside, door latched, birch splits catching in the fire, both lamps lit. The cabin smelled of woodsmoke and tallow and the faint animal warmth of the pelt robe folded thick on the bench.
+
+I took the liver and heart from the birch bowl. Knife work was simple: heart quartered lengthwise, liver cut in thick slabs. I tilted a bark scrap against the coals and let the edges catch, turning them once. A few minutes, no more. The liver sizzled quiet and filled the room with something iron-rich and deep.
+
+Ate slowly, sitting on the doorsill bench with the lap robe across my knees for the first time since finishing it. Nine pelts, mid-shin to boot-top. It is a solid, warm thing. The heart was sweet and clean; the liver a shade firmer than I wanted, but good enough — I will give it less time next hare.
+
+Afterward, a birch cup of melted water, lamplight steady on both wicks. The day was full from first light — a hare taken, pelt finished and joined into the lap robe, two snare circuits, fire rebuilt and banked and rebuilt again. Outside it is fully dark now. The snares are set, the kit is laid out, the woodstore is full. I will braid cord until the fire settles.

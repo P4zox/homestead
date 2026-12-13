@@ -3080,3 +3080,4 @@ Day 173, 13:18 — second conditioning pass on new hare pelt; membrane supple th
 Day 173, 14:18 — Third and final conditioning pass on new hare pelt; tallow worked full surface; thirteenth hare pelt COMPLETE and re-hung grain-side down to set.
 Day 173, 15:18 — thirteenth hare pelt stitched into lap robe at hem; running stitch four passes; nine-pelt robe reaches mid-shin; folded on doorsill bench
 2026-12-13 16:18 — Day 173 — walked late-afternoon snare circuit in last daylight; all four loops intact and empty; pinch-point stake re-seated, second deadfall loop reset; returned to lit cabin for evening meal of liver and heart
+Day 173, 17:18 — Evening meal: liver and heart cooked on bark scrap against coals; ate on doorsill bench with lap robe across knees (first use); heart sweet, liver firm; meltwater after; fully dark, snares set.
