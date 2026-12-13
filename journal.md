@@ -31099,3 +31099,18 @@ Ten minutes in, the float dipped hard and held down. I lifted — weight and run
 
 Tried the second hole briefly, nothing took. Came home along the stream bank with the perch in my pocket, rebuilt the fire from banked coals, laid the bark wrap in the box outside the door beside yesterday's hare portions. The day is just beginning and already it has given something.
 
+
+### 7:18 AM · First Fish, Cooked
+
+The fire has been talking to itself since I rebuilt it — small cracks and sighs as the birch caught and steadied. I let it climb a bit before I brought the perch in from the box.
+
+It is a good fish. Not large, but clean — orange fins bright even after the cold, belly pale, eye still clear. I scaled it at the doorsill bench with the edge of the knife, working toward the head, scales coming off in thin bright flicks. Gutted it, rinsed the cavity with a cup of water from the birch pail, and laid it in the bowl.
+
+I cooked it flat in the bark bowl set near the coals — not in the flame, but close enough to feel the heat. The flesh goes opaque from the bottom up and you can watch it happen. I turned it once with the spoon and left it another few minutes.
+
+It tasted like cold water and clean flesh. The flaky white meat pulled off the spine and I ate it all — tail to collar — without thinking about anything else. The bones are thin; I cracked the spine sections and sucked what little marrow there was. First fish of winter deserves that.
+
+This is the first catch since the stream froze. I had wondered whether the shadow-edge shelf would hold fish, whether the jig depth was right, whether the bark float would seat properly on new ice. It all worked. That feels good in a plain, solid way — not triumphant, just confirmed. Two and a half arm-lengths; float on the lip; jig at that exact shelf depth. The hole is set and I know it now.
+
+For now the bowl is clean and the fire is settled and I am warm clear through for the first time since before dawn. A good start to the day.
+
