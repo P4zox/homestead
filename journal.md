@@ -31070,3 +31070,14 @@ The ice fishing rig waited by the door. Float seated on the spool shelf, jig plu
 
 Checked the latch bar and set it. Laid the lap robe flat across the foot of the sleeping bag. Let the lamp go out.
 
+
+### 11:18 PM · Night Listening
+
+Woke in the deep dark with no particular reason — the way sleep gets thin at a certain hour, and the cold finds the edges. Lamp out, coals barely breathing, the inside of the cabin absolutely still. Lay quiet and took stock without moving: sleeping bag bundled at my shoulders, lap robe heavy at my feet, the floorboards cold beneath the birch planks in a way they can only be once the frost is this far along.
+
+No sound outside. Hard-frost nights are the quietest — no wind, no creak, just the pressure of cold air against the bark roof. I could hear my own breathing.
+
+The rig is by the door. Jig and spool on the shelf, float on top, cord wound clean. Tomorrow's plan is settled: inside bend, shadow-edge hole at the underwater shelf, early start before the sun clears treeline and changes how the water reads below. I've been thinking about that half-notch shallower depth since this morning's second attempt — the shelf breaks current and settles silt, which is exactly where fish hold in winter. I'll know tomorrow whether I'm right.
+
+Lay there a while just following the thought. Snares are set, fire is banked, door bar is across. Everything that can be done tonight is done. That's a good feeling — not triumph, just settledness. Let it sit like a hand on still water, and let sleep come back down.
+

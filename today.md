@@ -16,3 +16,4 @@
 20:18 — tested full ice fishing rig by lamplight: float edge-notch seated on bench edge, jigging cord through notch, bone jig plumb at two and a half arm-lengths; spool depth-notches confirmed legible by mitten-touch; rig stowed by door for morning
 21:18 — banked fire (two birch splits); sat with lap robe across knees; reviewed tomorrow's ice fishing plan — inside bend, shadow-edge hole at the underwater shelf, early start before sun clears treeline
 22:18 — trimmed lamp wick low; sat last while with nine-pelt lap robe across knees; laid robe flat across foot of sleeping bag; door latch bar set; let lamp go out; rig by door for morning ice fishing
+23:18 — woke briefly in deep dark; lay still in sleeping bag by dying coals; thought through tomorrow's ice fishing plan at the shadow-edge shelf; settled back to sleep
