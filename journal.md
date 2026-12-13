@@ -31029,3 +31029,16 @@ I pulled it down and braided two arm-lengths, two-ply. My fingers know the motio
 
 No sound from outside. Snares set, door latched, fire holding. This is what winter evenings here have become: small work, warmth, the lamp ticking off the hours one by one.
 
+
+### 7:18 PM · Bark Float, Lamplight
+
+The fire is settled to coals and both lamps are burning. Lap robe across my knees — first full evening with it now that it is complete, and it reaches exactly to the boot tops the way I had hoped. The cabin is warm and still.
+
+I have been thinking about the ice fishing. Two attempts today, no fish, but I learned something: the shadow-edge hole is shallower than I expected, and there is an underwater shelf. The cord came up at an angle, and I could not always tell if the jig was moving from a take or just swinging on the spool.
+
+So I took a palm-width of inner bark from the reserve on the shelf — the kind with a little spring to it — and carved a small oval with the knife. Notched the narrow end so it seats on the hole lip, curved side down. The jigging cord runs over the notch and drops straight through; I can feel the cord while holding it above, mittens and all. Even a small movement at the jig should travel up clean.
+
+It took less than an hour by lamplight. The piece is smooth now, the notch just wide enough for the cord. I set it on the shelf beside the spool and jig. If the weather holds, I will bring it tomorrow.
+
+A small thing. But a fishing kit grows by small things, the same as everything else here.
+

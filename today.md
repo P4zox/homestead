@@ -12,3 +12,4 @@
 16:18 — walked late-afternoon snare circuit in final daylight; all four loops intact and empty mid-afternoon; pinch-point stake re-seated a half-turn deeper; second deadfall loop reset to correct height; returned to lit cabin; birch splits on fire; second lamp lit; liver and heart in bowl for evening meal
 17:18 — evening meal; liver and heart cooked on bark scrap against coals, turned once; ate slowly on doorsill bench with lap robe across knees (first use — nine pelts, mid-shin to boot-top); heart sweet, liver firm but good; birch cup of meltwater after; fully dark; cord braiding ahead
 18:18 — braided two arm-lengths bark cord (two-ply) by lamplight with lap robe across knees; cord coil growing; both lamps burning; snares set outside; evening quiet
+19:18 — carved small bark float from inner bark by lamplight (palm-width oval, edge-notched, cord guide for ice hole; on shelf beside jigging spool and jig); first full evening use of nine-pelt lap robe complete
