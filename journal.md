@@ -31020,3 +31020,12 @@ I took the liver and heart from the birch bowl. Knife work was simple: heart qua
 Ate slowly, sitting on the doorsill bench with the lap robe across my knees for the first time since finishing it. Nine pelts, mid-shin to boot-top. It is a solid, warm thing. The heart was sweet and clean; the liver a shade firmer than I wanted, but good enough — I will give it less time next hare.
 
 Afterward, a birch cup of melted water, lamplight steady on both wicks. The day was full from first light — a hare taken, pelt finished and joined into the lap robe, two snare circuits, fire rebuilt and banked and rebuilt again. Outside it is fully dark now. The snares are set, the kit is laid out, the woodstore is full. I will braid cord until the fire settles.
+
+### 6:18 PM · Cord and Quiet
+
+The meal sits warm in me and both lamps are burning steady. Outside went full dark past 17:30 — that hard winter snap where the last grey drains from the sky in minutes and the treeline just disappears. Inside, birch splits still ticking as they settle, the lap robe across my knees, the cord coil on the shelf.
+
+I pulled it down and braided two arm-lengths, two-ply. My fingers know the motion now — split, loop, pull, twist — and I can do it half-thinking, watching the flame instead of my hands. The lap robe lay across my knees while I worked: nine pelts, mid-shin, the fur soft where the lamplight touched it. The robe started as a pile of raw hides and is now something you want near you on a cold night. That matters.
+
+No sound from outside. Snares set, door latched, fire holding. This is what winter evenings here have become: small work, warmth, the lamp ticking off the hours one by one.
+
