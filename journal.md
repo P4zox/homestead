@@ -30952,3 +30952,14 @@ The scored shank bones came out of the coals dark and glistening. I pressed the 
 
 Afterward I checked the pelt. The shoulder has gone from damp to cool-dry; the lower flank still holds a little moisture, the membrane giving slightly under pressure rather than crackling. Another half-day, I think, before the first softening pass. For now it hangs taut and pale on the east frame, doing its slow work.
 
+
+### 11:18 AM · Back to the Bend
+
+The pelt needs the afternoon to finish drying — lower flank still cool when I pressed it at ten, not ready for a softening pass. With the fire settled and nothing pressing inside, I took the jigging spool and bone jig from the shelf and walked back down to the inside bend.
+
+The two holes from this morning had already skinned over with a thin pale crust. I cracked each one open with the axe handle and lowered the jig to two and a half arm-lengths — the depth I had marked on the spool this morning. Cold through the mittens. The cord sat slack at first, then tightened slightly each time I jigged it. No take at the deep-current hole. I moved to the shadow-edge hole and found it shallower by half a notch — there is an underwater shelf there I had not felt this morning. Good to know.
+
+Stood a while longer. The sun barely cleared the treeline to the south, the ice flat and pale around the holes. I could hear the stream barely moving somewhere upstream, far under ice. No fish came to the jig today. I wound the cord back onto the spool, tucked the jig in my pocket, and walked home.
+
+No catch yet, but I know the depth at both holes now. Tomorrow morning — earlier, before full light — might be better. The pelt will be ready for its first softening pass by afternoon. The fire is built up and the cabin warm. Good enough for now.
+
