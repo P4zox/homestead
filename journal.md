@@ -30999,3 +30999,14 @@ By the time I drew the last knot and bit the cord, the robe reached mid-shin. Co
 
 Nine pelts now. Folded it back on the bench. The fire is good. The liver and heart are waiting in the birch bowl. Outside it is cold and still and dark is coming, but inside this cabin with the lamp burning and the robe across my knees, it is enough.
 
+
+### 4:18 PM · Last Light Round
+
+The lap robe was still warm from the lamp when I folded it and set it on the doorsill bench. Nine pelts. Done. I sat with that for a moment and then pulled on the full kit — vest, collar wrap, mittens, hood — and stepped outside.
+
+The sun had dropped behind the treeline already. The clearing was all flat blue shadow and cold, the pine trunks dark against a pale high sky. My breath showed immediately. I walked the four loops in order: deadfall pair, stream bank depression, pinch point. All four intact, all empty mid-afternoon, which I expected. I pressed the pinch-point stake a half-turn deeper — it had heeled slightly in the freeze — and checked the loop height on the second deadfall snare, which had shifted a hair. Reset it finger-width off the ground.
+
+The cold was absolute and still. No wind at all. My footprints from the morning run were still there in the frost, sharp-edged. I stood at the stream bank for a minute and looked at the ice. The fishing holes from this morning had re-skinned over, grey and opaque. Tomorrow I will try again, maybe earlier in the morning before the light goes flat.
+
+I came back in with cold cheeks and stacked two birch splits on the fire. The liver and heart are still in the birch bowl on the bench. I lit the second lamp and set it beside the first. The cabin is bright for it. Tonight I cook properly.
+
