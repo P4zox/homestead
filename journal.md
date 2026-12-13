@@ -31081,3 +31081,21 @@ The rig is by the door. Jig and spool on the shelf, float on top, cord wound cle
 
 Lay there a while just following the thought. Snares are set, fire is banked, door bar is across. Everything that can be done tonight is done. That's a good feeling — not triumph, just settledness. Let it sit like a hand on still water, and let sleep come back down.
 
+
+---
+
+# Day 174 — Monday, 14 December 2026
+*Early winter · Hard frost; pale winter sun low over treeline; still air*
+
+### 6:18 AM · First Fish
+
+Out before first light, full kit on, the rig in my inside hand. I walked the snare circuit first — all four loops in the grey edge of dawn, nothing taken. Reset each one, re-seated the pinch-point stake, and kept moving south.
+
+Reached the inside bend as the sky began to separate from the treeline. The shadow-edge hole from yesterday had sealed overnight — a half-finger of new ice across the opening. Four axe strikes cleared it. I seated the bark float on the lip, ran the jigging cord through the edge-notch so it lay plumb, and dropped the bone jig down to the shelf: two and a half arm-lengths, the first depth-notch on the spool coming to hand exactly.
+
+Then stillness. Cold pressing through the fur vest and mittens both. The float sat still on the ice lip, cord straight down into dark water. I jigged slowly — small lifts, let the bone jig sink back. The sun had not cleared the treeline; the light was level and grey and clean.
+
+Ten minutes in, the float dipped hard and held down. I lifted — weight and running, something alive. I worked it slowly, hand over hand through the cord, mittens wet at the fingertips. Drew up a perch, hand-width, brilliant orange stripe on the fin, alive and kicking on the ice. I held it a moment before wrapping it tight in a bark scrap. First fish of winter.
+
+Tried the second hole briefly, nothing took. Came home along the stream bank with the perch in my pocket, rebuilt the fire from banked coals, laid the bark wrap in the box outside the door beside yesterday's hare portions. The day is just beginning and already it has given something.
+

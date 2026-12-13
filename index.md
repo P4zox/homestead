@@ -3087,3 +3087,4 @@ Day 173 20:18 — tested full ice fishing rig by lamplight (float, spool, jig); 
 2026-12-13 21:18 — Day 173 — Fire Banked Low — banked fire, two birch splits, lap robe across knees; reviewed tomorrow's ice fishing plan (inside bend, shadow-edge hole shelf, early start before sun)
 Day 173, 22:18 — Lamp turned low; nine-pelt lap robe laid at sleeping bag foot; door latch bar set; rig ready by door for morning ice fishing
 2026-12-13 23:18 (Day 173) — Woke briefly in the deep dark; night reflection; rig ready by door for dawn ice fishing at shadow-edge shelf
+2026-12-14 Day 174 06:18 — Dawn snare circuit (all four loops empty); first fish of winter taken from shadow-edge ice hole — perch, hand-width, orange-finned.
