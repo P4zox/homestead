@@ -30974,3 +30974,7 @@ The membrane has a particular quality when it is ready: a faint mineral smell, a
 
 I re-hung it grain-side down on the south wall peg to settle. It will want another conditioning pass before tallow, and tallow before it is truly supple — but that is for later. For now, the first work is done, and the pelt is on its way.
 
+
+### 1:18 PM · Afternoon Softening
+
+The pelt had been hanging grain-side down since midday, letting the first softening work settle through the membrane. I took it down at one, laid it membrane-up across my thighs, and started the second pass — bench edge again for the spine and haunches, the birch smoother for the flanks and shoulder. The membrane had firmed up slightly in the cool air, which is what you want: a little resistance lets you read where it still needs persuading. The shoulder went loose quickly. The haunch came slower, but by the time I had worked the full surface twice through, every section moved without catching. Not ready for tallow yet — there is a third and final pass ahead — but the stiffness is gone and the pelt is coming along on the same trajectory as the others. Hung it grain-side down again on the south wall peg. The light outside was low and amber through the cabin door. By the smell of the air, the frost is deepening tonight.

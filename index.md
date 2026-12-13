@@ -3076,3 +3076,4 @@ Day 173 (Sun 13 Dec 2026, 08:18) — First bone jig ice fishing trial at inside 
 Day 173 10:18 — Drew mid-morning broth from coals; drank warm with marrow from scored shank bones; pelt on east frame, shoulder near-dry.
 Day 173, 2026-12-13 11:18 — Second ice fishing attempt at inside bend; no catch; underwater shelf at shadow-edge hole noted; pelt still drying through afternoon.
 2026-12-13 12:18 Day 173 — first softening pass on new hare pelt; membrane worked over bench edge and birch smoother; shoulder supple, flank pliable; re-hung grain-side down to settle
+Day 173, 13:18 — second conditioning pass on new hare pelt; membrane supple throughout; grain-side down on south wall peg; third pass ahead
