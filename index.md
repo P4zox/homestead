@@ -3077,3 +3077,4 @@ Day 173 10:18 — Drew mid-morning broth from coals; drank warm with marrow from
 Day 173, 2026-12-13 11:18 — Second ice fishing attempt at inside bend; no catch; underwater shelf at shadow-edge hole noted; pelt still drying through afternoon.
 2026-12-13 12:18 Day 173 — first softening pass on new hare pelt; membrane worked over bench edge and birch smoother; shoulder supple, flank pliable; re-hung grain-side down to settle
 Day 173, 13:18 — second conditioning pass on new hare pelt; membrane supple throughout; grain-side down on south wall peg; third pass ahead
+Day 173, 14:18 — Third and final conditioning pass on new hare pelt; tallow worked full surface; thirteenth hare pelt COMPLETE and re-hung grain-side down to set.

@@ -30978,3 +30978,11 @@ I re-hung it grain-side down on the south wall peg to settle. It will want anoth
 ### 1:18 PM · Afternoon Softening
 
 The pelt had been hanging grain-side down since midday, letting the first softening work settle through the membrane. I took it down at one, laid it membrane-up across my thighs, and started the second pass — bench edge again for the spine and haunches, the birch smoother for the flanks and shoulder. The membrane had firmed up slightly in the cool air, which is what you want: a little resistance lets you read where it still needs persuading. The shoulder went loose quickly. The haunch came slower, but by the time I had worked the full surface twice through, every section moved without catching. Not ready for tallow yet — there is a third and final pass ahead — but the stiffness is gone and the pelt is coming along on the same trajectory as the others. Hung it grain-side down again on the south wall peg. The light outside was low and amber through the cabin door. By the smell of the air, the frost is deepening tonight.
+
+### 2:18 PM · Third Pass, Tallow Set
+
+An hour's rest after the second pass was enough time. The pelt came down from the peg smooth and even — the membrane has that particular yielding quality now, like it has decided to cooperate. I worked the whole surface again: bench-edge first, section by section, then the birch smoother in long spine-outward strokes, shoulder to spine, haunch and rump last. The last stiffnesses broke without much argument.
+
+Then the tallow. I worked a small smear at a time — shoulder panel first, pressing it in with the pad of my thumb before the smoother took over. The hide drank it in quickly. Full surface twice, same spine-outward grain, the smoother pulling the tallow in deep and even. By the end there was a faint uniform sheen crown to hem, the same finished quality I know from the others. I re-hung it grain-side down on the south wall peg and stepped back.
+
+Thirteen hare pelts now, by my count. The liver and heart are in the bowl by the fire for tonight. The hindquarters and saddle are latched cold in the bark box outside. Full dark will come before 17:30. I banked a few more sticks in and sat a moment near the warmth — it is enough, right now, just this.
