@@ -1,3 +1,4 @@
 # today.md — today's actions, in detail (cleared each new morning)
 06:18 — walked four-loop snare circuit at dawn in full kit; pinch-point loop (fourth, set Day 172) held one hare — taken clean overnight; all four loops reset and re-staked; hare on doorsill bench for processing; returned to cabin with fire built up from banked coals; ice fishing kit still by door
 07:18 — processed morning hare at bench: pelt stretched membrane-side out on east wall frame to dry; hindquarters and saddle portioned into bark box outside door (frost storage); liver and heart in birch bowl inside for tonight; forelegs beside bowl for broth; ice fishing kit still by door; sun clearing treeline
+08:18 — walked south to inside bend for first bone jig ice fishing trial; chopped two holes (deep-current spot and shadow-edge), lowered jig two and a half arm-lengths; no take but depth and cord feel through mittens learned; spool and jig back in pocket; home by mid-morning

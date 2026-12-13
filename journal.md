@@ -30915,3 +30915,18 @@ Hindquarters and saddle went into the bark box outside the door, latched tight, 
 
 Now it is quiet. The pale sun just cleared the treeline and the shadows run long and blue across the snow. I can hear nothing — no wind, no bird, no thing at all. The pelt is pinned flat and drying. The ice fishing kit is still by the door. When the sun climbs a little I will head south to the inside bend and try the bone jig for the first time.
 
+
+### 8:18 AM · First Through the Ice
+
+The cold outside the door is absolute — frost still on every branch, the bark box clicking under my boot as I step off the doorsill. I laced up early: bone jig in vest pocket, spool looped over my wrist, axe head in hand. The pelt is drying, the cold portions are boxed, the organs are waiting. Nothing left to hold me in.
+
+The inside bend looked exactly as I left it yesterday: white and unmarked, the ice solid under heel-strike. I tapped out to the deep-current spot, confirmed the thickness one more time, and started chopping. The ice rang hard with each stroke — clear, clean notes in the still air. The hole broke through dark and narrow. I cleared the slush edge, shook out the spool, lowered the jig one depth-notch at a time.
+
+Two and a half arm-lengths. Bottom touch, draw up half a notch. Then the work: short lifts, two counts, drop. Short lifts, two counts, drop. The cold worked into my knees where they rested on the ice. I shifted position, tried longer pauses, moved to a shadow-edge where the treeline fell across the ice — fish sometimes hold the boundary.
+
+No take, either hole.
+
+That is the first day's teaching. I know the depth now. I know what the cord feels like through two mittens at two and a half arm-lengths. I know the inside bend holds dark water and the ice rings like a bell when you strike it. The hole was already skinning over when I gathered up and headed back through the pines.
+
+Inside now, fire banked, hands wrapped around a cup of pine needle tea. The hare portions are set for tonight. The day is barely mid-morning and it already feels like its own complete thing.
+
