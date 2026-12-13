@@ -3083,3 +3083,4 @@ Day 173, 15:18 — thirteenth hare pelt stitched into lap robe at hem; running s
 Day 173, 17:18 — Evening meal: liver and heart cooked on bark scrap against coals; ate on doorsill bench with lap robe across knees (first use); heart sweet, liver firm; meltwater after; fully dark, snares set.
 2026-12-13 Day 173 18:18 — Braided two arm-lengths bark cord by lamplight; nine-pelt lap robe across knees; evening quiet after meal.
 Day 173, 2026-12-13, 19:18 — carved bark float for ice hole cord guide; first full evening with lap robe complete
+Day 173 20:18 — tested full ice fishing rig by lamplight (float, spool, jig); system confirmed; rig stowed for morning [Float and Line]

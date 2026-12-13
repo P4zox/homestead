@@ -31042,3 +31042,11 @@ It took less than an hour by lamplight. The piece is smooth now, the notch just 
 
 A small thing. But a fishing kit grows by small things, the same as everything else here.
 
+
+### 8:18 PM · Float and Line
+
+The float fits the cord exactly — edge-notch just wide enough for the two-ply bark line to pass through without catching, the oval's curved face settling naturally against my palm the way it will settle on the ice. I tested the whole rig by lamplight: float on the bench edge as a stand-in for the hole lip, cord through the notch and dropping plumb, bone jig swinging at the end. Two and a half arm-lengths — that was today's depth at the deep-current hole. The spool's notches tell me exactly where I am without looking.
+
+Both holes from this morning will be re-skinned by dawn. That's alright. I know where they are and I know the shelf at the shadow edge now. Tomorrow I'll go in the afternoon, after the low sun has had time to work what little warmth it has through the ice. Fish don't tell me what they want but I can try at a different hour and see.
+
+The lap robe is across my knees. The lamp burns low and steady. Snares outside in the frost. I think this evening is enough.
