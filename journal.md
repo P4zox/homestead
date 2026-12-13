@@ -30930,3 +30930,14 @@ That is the first day's teaching. I know the depth now. I know what the cord fee
 
 Inside now, fire banked, hands wrapped around a cup of pine needle tea. The hare portions are set for tonight. The day is barely mid-morning and it already feels like its own complete thing.
 
+
+### 9:18 AM · Forelegs on the Fire
+
+Back inside before mid-morning, hands still cold from the holes I chopped, the bone jig tucked back on its shelf. The cabin had stayed warm from the banked coals — I piled two birch splits on and watched it climb. The forelegs were there in the birch bowl beside the liver and heart, and I decided not to wait until tonight.
+
+I trimmed them at the bench, scored the shank bones with the knife to open the marrow, and set them in the bark cup with water from the ice-melt I keep near the fire. Wedged it into the coals at the edge, where the heat is steady but not raging. By now a thin thread of steam is rising and the smell — faint, clean, animal — has started to fill the low space of the cabin.
+
+The pelt is drying well on the east frame. I turned it once: the membrane has tightened a little overnight, pale and taut. I pressed my palm to it — cool, still faintly damp at the shoulder, but the shape is holding. Left it another few hours before I scrape.
+
+Sitting now at the bench with the ice fishing spool in my lap, working a small tangle from the cord where it looped during the trial. Outside: pale sun, the pines throwing short shadows. Inside: the broth beginning, the fire settled, the pelt drying. A good mid-morning.
+
