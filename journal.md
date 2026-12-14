@@ -31138,3 +31138,10 @@ By the time the sun has moved its own width, I have run the full first seam — 
 
 One seam done. Two more to run before the mat is whole: the top join where pelt twelve meets the first row, and the long side seam. This is good work for a cold morning.
 
+
+### 10:18 AM · Second Seam Set
+
+The doorsill bench holds the half-made mat, pelts 10 and 11 flat and joined along their long spine, grain sides smooth and facing up. I brought pelt 12 up against the top edge — it spans the full width, its own grain side looking upward to match — and ran the bone awl along the join line, punching holes finger-width apart before threading the needle with bark cord.
+
+The second seam went steady. Running stitch, four passes, the same rhythm my hands have learned through every collar and cuff and robe seam since the needle found its groove. The pelt 12 top join is tight now — the mat a single piece, three pelts in a rough rectangle, grain sides married, membrane side will face down when it finally lays on the floor. One seam left: the long side seam that will square the edges and close the whole thing into something the floorboards can hold underfoot.
+
