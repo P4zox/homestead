@@ -31301,3 +31301,18 @@ Deadfall loops first, both empty, cords frost-stiff and intact. Stream-bank loop
 
 I reset the loop, drove the stake back flush, and carried the hare home in the bark wrap. Cold-storage is empty again this morning; this one will fill it. The pinch-point keeps producing — that corridor between the fallen trunks is a real run. The jigs are still in my vest. The inside bend is next.
 
+
+### 7:18 AM · Under the Ice
+
+The hare is wrapped and cold-stored, the fire rebuilt from coals and fed before I left. The inside bend gave a perch yesterday — first fish of winter, right at the shadow edge — and I wanted to see if it would give again.
+
+Full kit on in the cabin: hood, collar wrap, vest, both mittens last over the marten cuffs. Both jigs in the vest pocket, spool and float tucked in the other side. Cold settled into everything before I even reached the bank — breath coming out in long white plumes, frost-crust crunching underfoot all the way down.
+
+The hole from yesterday was still there, the dark cut of it against white ice. I widened the edge slightly with the axe spine, cleared the new skim ice with the wooden scoop, seated the bark float over the lip. Paid out cord at arm-length marks — four marks to the bottom, the jig swinging down into the dark water below.
+
+Jigged slow and low: lift, pause, drop. Watching the cord angle for any tension change. Cold crept in despite the layering. After maybe twenty minutes the cord went tight — not a sharp strike but a steady sideways pull, the kind that means something is already moving. I lifted hand over hand, keeping the line taut.
+
+A perch came up through the hole. Smaller than yesterday's — barely two fingers wide — but clean and bright-eyed, flanks still pale from the cold water. I freed it from the jig notch and set it in the bark box by the hole. Jigged another half-hour at the shadow edge before the cold drove me back to the cabin.
+
+Two mornings, two perch from the inside bend. This spot is finding me food.
+
