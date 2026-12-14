@@ -3098,3 +3098,4 @@ Day 174 13:18 — ate hare hindquarters and saddle (slow-cooked near coals); col
 Day 174, 14:18 (2026-12-14) — lamp topped; afternoon cord braided; floor mat underfoot; cold-storage empty; planning dawn fish run and snare circuit
 Day 174 15:18 — Afternoon snare circuit: all four loops empty; stream-bank loop re-seated, pinch-point stake driven back flush; all reset and active; home before dark.
 Day 174 (2026-12-14) 16:18 — backup bone jig carved by lamplight; two jigs on shelf
+Day 174 · 2026-12-14 17:18 — Evening settle; floor mat underfoot; cord braided by lamplight; cold-storage empty; snares active.

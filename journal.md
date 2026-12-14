@@ -31210,3 +31210,14 @@ Cold-storage is empty after today's hare, but the bones were there. I pulled out
 Scored and snapped the shank clean, same as the first. Ground the point slowly on the flat river stone, testing the taper until it matched what I knew: not too fine to snap, fine enough to dart. Scored the notch at the crown, threaded doubled bark cord, knotted it twice.
 
 Two jigs now on the shelf beside the float and spool. The evening is full dark outside, the lamp holds the room, and tomorrow I fish again with a spare in my kit.
+
+### 5:18 PM · Floor Mat, Lamplight
+
+Outside went dark faster than it should. I was still at the bench when the sky bled out — that last pale hour of winter compressed into minutes — and by the time I looked up properly the door gap showed only black. The lamp was already burning; it held the room.
+
+The floor mat is new underfoot. I laid it this morning — three pelts, three seams, grain-side up — and have been walking on it all day without really stopping to feel it. Now, settled for the evening with the lap robe drawn over my knees, I do. The split planks underneath are still there, cold and hard, but they do not reach through anymore. The hare fur holds the warmth my boots carry in. It is a small thing. It is not a small thing.
+
+Cold-storage is empty. The last hare went at midday, the perch at breakfast. Tomorrow depends on the snares again, and on the shadow-edge shelf. I know the depth now — two and a half arm-lengths — and I have two jigs ready on the shelf beside the float. The rig is by the door.
+
+For now: cord. A few more arm-lengths braided by lamplight, two-ply, the same as every evening. The coil is building on the shelf. The fire is low and steady and I am not cold.
+

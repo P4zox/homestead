@@ -10,3 +10,4 @@
 14:18 — topped lamp with tallow; settled at doorsill bench with lap robe and floor mat underfoot; braided afternoon lengths of two-ply bark cord; cord coil growing on shelf; cold-storage empty; planning tomorrow's dawn snare circuit and ice fishing at shadow-edge shelf
 15:18 — afternoon snare circuit before full dark (all four loops empty; stream-bank loop re-seated, pinch-point stake driven back flush; all reset and active); home before amber fades; lamp burning, fire stoked
 16:18 — carved backup bone jig by lamplight from today's hindquarter leg shank (scored and snapped clean, point ground on flat river stone, crown notch with bone awl, doubled bark cord loop knotted tight; matches first jig in length and taper); two jigs now on shelf beside float and spool
+17:18 — settled inside for the evening with floor mat and lap robe; braided evening cord by lamplight (two arm-lengths, two-ply, coil on shelf); cold-storage empty; snares active; lamp burning steady
