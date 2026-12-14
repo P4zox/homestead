@@ -31125,3 +31125,16 @@ A floor mat is what they want to be. Three pelts, laid grain-side-up, ten and el
 
 I spent the hour running the layout out on the bench, pressing each seam line lightly with the bone awl to mark it, then punching the first row of holes along the long join between pelt ten and pelt eleven — thirty-some holes, even and deep, spaced a finger-width apart. The bone needle will find them cleanly when the cord comes. The other two seams are marked and ready. It is a quiet morning task, unhurried, and it feels right to give these pelts their purpose before the winter goes further.
 
+
+### 9:18 AM · First Floor Mat Seam
+
+The holes are already punched — thirty-some of them running down the long join between the tenth and eleventh hare pelts, finger-width apart, deep enough that the bone needle takes them without forcing. I thread up with bark cord, two-ply, and settle onto the doorsill bench.
+
+The light through the door is pale but enough this hour. It comes in flat from the south — low winter sun barely clears the treeline before mid-morning, but it is here now, and I work by it. The cabin is warm from the rebuilt fire and the perch still sits good in my stomach.
+
+Stitching a mat seam is slower than a garment seam — the pelts are heavier, the cord wants to be pulled firm, and you have to hold the near pelt flat with one knee and the far edge with a free hand. I find a rhythm. Twenty-some stitches in, the join starts to lie flat and the two pelts move together when I shift my grip. That is the sign the seam is holding.
+
+By the time the sun has moved its own width, I have run the full first seam — pelt ten to eleven, spine-to-spine, grain sides matched, running stitch four passes. The join is flat and tight, no puckering. I tie off the cord at the hem, nip it clean with the knife.
+
+One seam done. Two more to run before the mat is whole: the top join where pelt twelve meets the first row, and the long side seam. This is good work for a cold morning.
+
