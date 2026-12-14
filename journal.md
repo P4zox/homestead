@@ -31234,3 +31234,14 @@ By lamplight I pulled a dry birch branch stub from the woodstore stack — curve
 
 It sits on the doorsill bench beside the other tools now. A small hook for a small need — but needs like this are what a homestead is made of.
 
+
+### 7:18 PM · Hook on the Ridge
+
+The birch hook is light in my hand — a natural curve from a branch stub, bark stripped, the cord channel scored deep enough to hold. I have been looking at it on the doorsill bench since I finished it an hour ago, and there is nothing left to do but hang it.
+
+I feed a doubled length of bark cord through the channel, loop it twice around the ridgepole, and tie it off. The hook swings once and settles, curved end pointing down over the fire's warmth. I test the cord with two fingers — no give. It will hold a fish; it will hold a strip of meat.
+
+It is a small thing, but I have been building toward it for a while without knowing it. The floor mat, the lap robe, the ice fishing rig — those were winter survival. This is something beyond that. A hook for drying is a hook for the season after this one, for storing what comes up through the ice. I am already thinking past the cold.
+
+Lamp is burning. Outside the frost is settling hard. The snares are set and the shelf depth is known. Tomorrow at dawn I will walk the loops and then go back to the ice. Tonight I sit here under the robe and watch the hook turn slowly in the warm air above the coals.
+

@@ -3100,3 +3100,4 @@ Day 174 15:18 — Afternoon snare circuit: all four loops empty; stream-bank loo
 Day 174 (2026-12-14) 16:18 — backup bone jig carved by lamplight; two jigs on shelf
 Day 174 · 2026-12-14 17:18 — Evening settle; floor mat underfoot; cord braided by lamplight; cold-storage empty; snares active.
 Day 174 (2026-12-14) 18:18 — carved birch ridgepole meat hook by lamplight; dry branch stub, hook notch cut, sanded smooth, cord channel scored; on doorsill bench
+Day 174 19:18 — Hung birch meat hook from ridgepole; cord looped twice round pole, hook free over fire warmth; full drying station ready; planning dawn snare circuit and ice fishing
