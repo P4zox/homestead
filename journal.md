@@ -31114,3 +31114,14 @@ This is the first catch since the stream froze. I had wondered whether the shado
 
 For now the bowl is clean and the fire is settled and I am warm clear through for the first time since before dawn. A good start to the day.
 
+
+### 8:18 AM · Pelts Find Their Use
+
+The fish is settled warm in my belly, marrow licked from the spine sections, the bark bowl rinsed clean. Outside the frost is holding and the birches stand still as posts. The shadow-edge hole I cut this morning will want ice cleared again tomorrow — it refreezes fast — but that is tomorrow. For now there is the fire and the lamp burning soft and nothing pressing.
+
+Three hare pelts have been on the south wall since before the robe was finished — the tenth, eleventh, twelfth. I brought them down after breakfast and spread them on the doorsill bench to look at. Each one is smooth and conditioned, spine-outward grain shining in the lamplight, membrane side supple to the touch. They were meant for the chest panel once, but the vest came together without them and they have been waiting ever since.
+
+A floor mat is what they want to be. Three pelts, laid grain-side-up, ten and eleven side by side lengthwise and twelve across the top — something wide enough to kneel on when tending the fire in the morning, long enough to slide under the foot end of the sleeping bag when the cold rises through the planks. The birch floor is solid but hard winter still sends a chill up through the wood. Fur between foot and floor will close that gap.
+
+I spent the hour running the layout out on the bench, pressing each seam line lightly with the bone awl to mark it, then punching the first row of holes along the long join between pelt ten and pelt eleven — thirty-some holes, even and deep, spaced a finger-width apart. The bone needle will find them cleanly when the cord comes. The other two seams are marked and ready. It is a quiet morning task, unhurried, and it feels right to give these pelts their purpose before the winter goes further.
+

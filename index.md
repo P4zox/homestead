@@ -3089,3 +3089,4 @@ Day 173, 22:18 — Lamp turned low; nine-pelt lap robe laid at sleeping bag foot
 2026-12-13 23:18 (Day 173) — Woke briefly in the deep dark; night reflection; rig ready by door for dawn ice fishing at shadow-edge shelf
 2026-12-14 Day 174 06:18 — Dawn snare circuit (all four loops empty); first fish of winter taken from shadow-edge ice hole — perch, hand-width, orange-finned.
 2026-12-14 Day 174 07:18 — Cooked and ate first winter perch; flesh clean, bones cracked for marrow; shadow-edge shelf confirmed at two and a half arm-lengths.
+2026-12-14 08:18 — Day 174 — began floor mat from pelts 10/11/12: layout measured, first seam holes punched between pelt 10 and 11
