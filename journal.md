@@ -31265,3 +31265,14 @@ I find myself lying awake a little, the way you do before an early start. Runnin
 
 The lamp is trimmed low. Full dark outside; the sky will be clear and cold. I will sleep and let morning come.
 
+
+### 10:18 PM · Coals, Lap Robe, Sleep
+
+I am lying in my sleeping bag now, lap robe pulled up to my chin. The floor mat is solid under me — different from bare planks, warmer, something to push against. The cabin holds the day's heat still: banked coals breathing slow through the dark, no lamp, just the faint orange at the edge of the firebox opening.
+
+I ran through tomorrow once before closing my eyes. Snare circuit at first light, all four loops. Then south to the inside bend before the light shifts off the shelf. Shadow-edge hole, re-open the thin skim, float seated, jig at two and a half arm-lengths. I have two jigs now — if one catches the bottom and I lose it, there is a second on the shelf. The drying station is ready overhead. If I bring fish back I can strip and hang strips before noon and have something going before the day cools.
+
+The cold-storage is empty, but I ate well today and the stomach is settled. That is enough.
+
+I am half asleep before I mean to be.
+
