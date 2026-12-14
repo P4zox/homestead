@@ -16,3 +16,4 @@
 20:18 — threaded four short cord loops through meat hook crown lashing by lamplight (each hand-span, lark's-head knot, four drying positions over fire warmth); drying station complete; sleeping early for dawn start
 21:18 — resting early by dying firelight; lamp trimmed low; drying station overhead (four loops over coals); fire banked for the night; full kit by the door for dawn start
 22:18 — settled into sleeping bag under lap robe and floor mat; coals banked, lamp out; ran through dawn plan once (snare circuit, then inside bend ice fishing with both jigs); asleep before fully meaning to be
+23:18 — settled deep into sleep; coals holding warm, lap robe heavy; drying station overhead (four loops ready); snares active (all four reset); both jigs on shelf beside float and spool; dawn plan firm

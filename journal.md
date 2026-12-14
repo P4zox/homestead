@@ -31276,3 +31276,12 @@ The cold-storage is empty, but I ate well today and the stomach is settled. That
 
 I am half asleep before I mean to be.
 
+
+### 11:18 PM · Night Deep
+
+The coals are holding. I know this without being fully awake — there is warmth in the air that only comes when the fire is well-banked and the walls have soaked it through. The lap robe is heavy and good across my chest. Above me the drying station hangs quiet, four cord loops ready for whatever the morning brings in.
+
+I turned in before fully meaning to. That is how it goes when the body has been up since before light — it makes its own decisions in the end. The snares are set. Both jigs are on the shelf beside the float and spool. Tomorrow I will check all four loops at first gray, then walk to the inside bend and try the shadow-edge shelf again with both jigs. The perch were there once; they will be there again.
+
+For now the cold outside can keep. The cabin holds its warmth. Sleep comes easily here now.
+
