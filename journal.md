@@ -31156,3 +31156,20 @@ I set it on the cabin floor in front of the sleeping area, grain side up. It cov
 
 Small thing in the reckoning of a winter. But the cabin feels more finished for it.
 
+
+### 12:18 PM · Back to the Bend
+
+The mat lies across the cabin floor now, grain-side up — three pelts joined into one smooth panel from the sleeping bag to nearly the door. I pressed my palm to it after setting it down. Something about a floor being covered changes a room; the fur holds the warmth from below as much as the fire holds it from above.
+
+Midday came. The winter sun sat low out the door gap — already past its slight peak and beginning to slide toward the treeline. Three good hours of ice-fishing light, maybe.
+
+I gathered the rig from the shelf — jigging spool, bone jig, bark float — tucked everything in the birch wrap and headed back south to the inside bend.
+
+The shadow-edge hole was still open, just a thin skim across the lip that I knocked through with the axe pommel in one stroke. The float seated clean. Jig down to the shelf: two and a half arm-lengths, bone mark resting even with the ice.
+
+Jigged slow. Waited. Nothing.
+
+I moved the float to the second hole — a few steps northeast, toward the deeper shadow. Jig at the same depth. The cold worked through the boots within twenty minutes. I jigged again, slow upward pull, let it fall. Still nothing.
+
+Sometimes a spot gives once and then holds its breath. This morning's perch came quick; now the shelf was quiet. I'll come back tomorrow.
+
