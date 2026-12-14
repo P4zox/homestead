@@ -31182,3 +31182,12 @@ I brought them in. Set the bark bowl near the coals and let the meat cook slow �
 
 The box is empty now. The snares will work for me through the night. I'll braid cord this evening by the lamp, and check the loops at first light.
 
+
+### 2:18 PM · Coals and Cord
+
+The afternoon meal sits warm in me and the floor mat is underfoot — three pelts, all winter's patience in them, solid and soft. The cold-storage box outside the door is empty now. I know that. The snares are set, the ice hole is there at the inside bend, and tomorrow at first light I'll walk both circuits. But for now the fire needs banking and the lamp needs a top-off, and there is cord to braid while the light still falls pale through the door gap.
+
+I tilted the tallow brick and fed the lamp until the flame swelled and held. Then I settled on the doorsill bench, lap robe across my knees, floor mat soft beneath my boots, and braided — two-ply, slow and even. The pine grove is still. The sky holds that thin December blue that means no snow tonight, just cold, clean and absolute. I've been here long enough to know the difference between sky that means weather and sky that means stillness. This is stillness.
+
+The cord coil grows on the shelf beside the lamp. I'm not braiding toward any particular seam tonight — just building stock, keeping my hands moving, keeping my mind loose while I think ahead. The layering system is finished. The ice kit is finished. The floor mat is finished. What the homestead needs now is food: perch from the shadow-edge shelf, hares from the loops in the brush. I have the tools; I have the kit; I know the shelf depth. Tomorrow I'll be out at first light.
+
