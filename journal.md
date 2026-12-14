@@ -31191,3 +31191,12 @@ I tilted the tallow brick and fed the lamp until the flame swelled and held. The
 
 The cord coil grows on the shelf beside the lamp. I'm not braiding toward any particular seam tonight — just building stock, keeping my hands moving, keeping my mind loose while I think ahead. The layering system is finished. The ice kit is finished. The floor mat is finished. What the homestead needs now is food: perch from the shadow-edge shelf, hares from the loops in the brush. I have the tools; I have the kit; I know the shelf depth. Tomorrow I'll be out at first light.
 
+
+### 3:18 PM · Afternoon Loop, Fading Light
+
+Went out before the light could go — full kit, mittens pulled on at the door, the lap robe set aside on the bench. The sun was already past the treeline's shoulder, pale and low, and the frost had the clearing sealed under it. My breath steamed ahead of me as I crossed toward the deadfall.
+
+All four loops empty. Reset each one carefully — the two behind the deadfall, the stream-bank depression, the pinch-point between the blown-down trunks. At the stream-bank depression the loop cord had drifted sideways in the night cold; I re-seated it flat across the run. One stake at the pinch-point had shifted with frost heave; I drove it back flush with the heel of my palm. All four active and in order.
+
+Home before the sky turned amber. The light was already failing fast by the time I latched the door behind me. Cold-storage empty tonight — but I ate well today, and four loops are set. Tomorrow's dawn circuit will tell. I am content with that: the kit is holding, the fire is here, and the lamp is burning steady.
+

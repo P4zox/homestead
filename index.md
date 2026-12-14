@@ -3096,3 +3096,4 @@ Day 174, 10:18 AM — Stitched second seam of floor mat: pelt 12 top join to pel
 Day 174, 12:18 (Sun 14 Dec 2026) — midday ice fishing return to inside bend; shadow-edge hole re-opened; jig at shelf depth; no take both holes; floor mat complete grain-up on cabin floor.
 Day 174 13:18 — ate hare hindquarters and saddle (slow-cooked near coals); cold-storage box empty; floor mat in use; snares active overnight
 Day 174, 14:18 (2026-12-14) — lamp topped; afternoon cord braided; floor mat underfoot; cold-storage empty; planning dawn fish run and snare circuit
+Day 174 15:18 — Afternoon snare circuit: all four loops empty; stream-bank loop re-seated, pinch-point stake driven back flush; all reset and active; home before dark.
