@@ -31200,3 +31200,13 @@ All four loops empty. Reset each one carefully — the two behind the deadfall, 
 
 Home before the sky turned amber. The light was already failing fast by the time I latched the door behind me. Cold-storage empty tonight — but I ate well today, and four loops are set. Tomorrow's dawn circuit will tell. I am content with that: the kit is holding, the fire is here, and the lamp is burning steady.
 
+
+### 4:18 PM · Backup Jig, Lamplight
+
+After the snare circuit, inside before the last light fades. The floor mat soft underfoot — still strange, still good. Lap robe across my knees and the lamp burning steady.
+
+Cold-storage is empty after today's hare, but the bones were there. I pulled out the leg shank from the hindquarter — the dense one — and set to work by lamplight. The first jig has held fine, but dropping it through an ice hole would leave me without a rig mid-winter. Better to have a second while the bone is fresh and my hands are warm.
+
+Scored and snapped the shank clean, same as the first. Ground the point slowly on the flat river stone, testing the taper until it matched what I knew: not too fine to snap, fine enough to dart. Scored the notch at the crown, threaded doubled bark cord, knotted it twice.
+
+Two jigs now on the shelf beside the float and spool. The evening is full dark outside, the lamp holds the room, and tomorrow I fish again with a spare in my kit.
