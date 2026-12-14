@@ -31145,3 +31145,14 @@ The doorsill bench holds the half-made mat, pelts 10 and 11 flat and joined alon
 
 The second seam went steady. Running stitch, four passes, the same rhythm my hands have learned through every collar and cuff and robe seam since the needle found its groove. The pelt 12 top join is tight now — the mat a single piece, three pelts in a rough rectangle, grain sides married, membrane side will face down when it finally lays on the floor. One seam left: the long side seam that will square the edges and close the whole thing into something the floorboards can hold underfoot.
 
+
+### 11:18 AM · Mat Laid Down
+
+The last seam took the better part of the morning — the long one, running the full length of the mat where pelt twelve meets the joined ten-and-eleven panel along its edge. I punched the holes first with the bone awl, working down slowly, spacing them finger-width, because a rushed line now means a buckled seam later.
+
+The stitching went steadily. Running stitch, four passes, the bone needle finding each hole clean. I kept the skins grain-side matched, pulled the cord snug but not so tight it would pucker the join. By the time I ran the last thread and bit it off, the mat lay flat across the doorsill bench — three hare pelts joined in two directions, solid enough to handle a boot without shifting.
+
+I set it on the cabin floor in front of the sleeping area, grain side up. It covers the split planks there, palm-width border on each side. The wood is cold underfoot even through birch plank, but the mat will hold warmth better than bare board. And it means those three pelts have a purpose now — not stored, not waiting, but put down and walked on.
+
+Small thing in the reckoning of a winter. But the cabin feels more finished for it.
+
