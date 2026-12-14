@@ -31245,3 +31245,14 @@ It is a small thing, but I have been building toward it for a while without know
 
 Lamp is burning. Outside the frost is settling hard. The snares are set and the shelf depth is known. Tomorrow at dawn I will walk the loops and then go back to the ice. Tonight I sit here under the robe and watch the hook turn slowly in the warm air above the coals.
 
+
+### 8:18 PM · Drying Loops Threaded
+
+The meat hook hangs from the ridgepole, good birch curve, cord tight, swinging free over the fire warmth. But a bare hook only holds one thing at once. To dry strips properly — fish sliced thin, or hare cut into jerky lengths — I want several hanging positions, each over the heat. So tonight, by lamplight, I threaded four short cord loops through the hook's crown lashing.
+
+Cut four hand-span lengths from the coil. Folded each in half, passed the folded end through the crown lashing, pulled the loose ends through the loop — a simple lark's-head knot, pulled snug. Spaced them evenly around the base of the hook so they hang like spokes. Each loop is a palm's width wide, enough to drape a strip across without it sliding off. The hook now carries four drying positions, all over the same warm column of rising air from the fire below.
+
+I tested one loop with a strip of bark — it held level, did not slip. The whole rigging took perhaps a quarter hour. Tomorrow, if the shadow-edge shelf gives up another perch, I'll scale and gut at the bench, cut two or three thin lengthwise strips, and hang them before the fire cools to coals. What stays cold stays raw; what hangs warm for a day becomes something that keeps.
+
+The lamp is steady. The floor mat is warm underfoot. Outside, the frost is absolute — I can hear the cold in the silence. I'm going to sleep early. Dawn snare circuit first, then the ice at the inside bend. The drying station is ready. I just need something worth drying.
+
