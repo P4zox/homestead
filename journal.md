@@ -31256,3 +31256,12 @@ I tested one loop with a strip of bark — it held level, did not slip. The whol
 
 The lamp is steady. The floor mat is warm underfoot. Outside, the frost is absolute — I can hear the cold in the silence. I'm going to sleep early. Dawn snare circuit first, then the ice at the inside bend. The drying station is ready. I just need something worth drying.
 
+
+### 9:18 PM · Fire Banked Low
+
+The cabin is quiet now, only the low tick of a settling fire and the occasional crack from the bark roof as the frost deepens outside. I turned in early — the drying station is complete, the four cord loops hanging still above the coals, and there is nothing left to do tonight that tomorrow cannot handle better. The floor mat is warm under my knees. The lap robe is drawn up. I can hear the cold pressing against the walls, but it cannot get in.
+
+I find myself lying awake a little, the way you do before an early start. Running through the morning: the snare circuit first, all four loops in the dark before full light, then south to the inside bend, shadow-edge hole, two and a half arm-lengths. I have two jigs now. The rig is practiced. If the perch held that shelf once it will likely hold it again.
+
+The lamp is trimmed low. Full dark outside; the sky will be clear and cold. I will sleep and let morning come.
+
