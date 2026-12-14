@@ -31285,3 +31285,19 @@ I turned in before fully meaning to. That is how it goes when the body has been 
 
 For now the cold outside can keep. The cabin holds its warmth. Sleep comes easily here now.
 
+
+---
+
+# Day 175 — Monday, 15 December 2026
+*early winter · hard frost; pale winter sun; still air*
+
+### 6:18 AM · Hare at Dawn
+
+Woke into deep cold, the cabin still dark except for the ember-glow through the stone gap. Floor mat under my feet when I stood — solid, warm grain-side. Fire near-out; I fed it a few birch slivers and held my hands over the small flame while the sky outside shifted from black to deep grey-blue.
+
+Dressed in full kit, tucked both jigs and the bark float into the front fold of the vest, and stepped out before the treeline came fully clear. Frost heavy on the deadfall leaves and the woodstore roof. Breath a white plume. The crust held clean underfoot — no soft spots.
+
+Deadfall loops first, both empty, cords frost-stiff and intact. Stream-bank loop empty, the bent-twig trigger still cocked. Then the pinch-point between the blown-down trunks east of the birch cluster, and there: a hare, hindquarters down, weight in the loop, stiffened cold in the night air.
+
+I reset the loop, drove the stake back flush, and carried the hare home in the bark wrap. Cold-storage is empty again this morning; this one will fill it. The pinch-point keeps producing — that corridor between the fallen trunks is a real run. The jigs are still in my vest. The inside bend is next.
+
