@@ -3094,3 +3094,4 @@ Day 173, 22:18 — Lamp turned low; nine-pelt lap robe laid at sleeping bag foot
 Day 174, 10:18 AM — Stitched second seam of floor mat: pelt 12 top join to pelt 10/11 panel; one seam remains.
 2026-12-14 Day 174 11:18 — Floor mat complete: three hare pelts (10, 11, 12) joined and laid grain-up on cabin floor in front of sleeping area.
 Day 174, 12:18 (Sun 14 Dec 2026) — midday ice fishing return to inside bend; shadow-edge hole re-opened; jig at shelf depth; no take both holes; floor mat complete grain-up on cabin floor.
+Day 174 13:18 — ate hare hindquarters and saddle (slow-cooked near coals); cold-storage box empty; floor mat in use; snares active overnight

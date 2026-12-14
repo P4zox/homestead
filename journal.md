@@ -31173,3 +31173,12 @@ I moved the float to the second hole — a few steps northeast, toward the deepe
 
 Sometimes a spot gives once and then holds its breath. This morning's perch came quick; now the shelf was quiet. I'll come back tomorrow.
 
+
+### 1:18 PM · Hare, Slow-Cooked
+
+After the second fishing session came up empty, I walked home with cold in the boots and a kind of quiet satisfaction anyway — the morning perch was already in me, marrow and all. The bark box outside the door still held the Day 173 hare: hindquarters and saddle, frost-tight and waiting.
+
+I brought them in. Set the bark bowl near the coals and let the meat cook slow — no rush, the afternoon had length to it. The cabin held the warmth from this morning's fire, the new floor mat soft underfoot where I knelt to tend the heat. The saddle pulled apart easily, good dark meat on it. I sat on the doorsill bench with the door cracked a hand's width, cold outside, warm at my back, the winter light flat and silver in the trees.
+
+The box is empty now. The snares will work for me through the night. I'll braid cord this evening by the lamp, and check the loops at first light.
+
