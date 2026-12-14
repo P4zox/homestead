@@ -31221,3 +31221,16 @@ Cold-storage is empty. The last hare went at midday, the perch at breakfast. Tom
 
 For now: cord. A few more arm-lengths braided by lamplight, two-ply, the same as every evening. The coil is building on the shelf. The fire is low and steady and I am not cold.
 
+
+### 6:18 PM · A Hook for Drying
+
+The lamp holds steady tonight. Outside the door gap I can feel the absolute cold — the kind that arrives like a wall — but inside the cabin it's something else. Fire, lamplight, the soft weight of the lap robe across my knees. The floor mat takes the edge off the split planks. I sit here and I am genuinely, quietly comfortable.
+
+Cold-storage is empty. The snares are set and waiting. Tomorrow I'll walk the circuit at first light and go back to the ice. But tonight there is nothing that needs doing urgently, and I am learning, slowly, to let that be enough.
+
+I've been thinking about drying meat. With ice fishing and snares both active, there will be days when food comes in faster than I can eat it fresh. I should be ready for that. I haven't had the problem yet, but it's the kind of problem I want to have.
+
+By lamplight I pulled a dry birch branch stub from the woodstore stack — curved naturally at one end, good diameter for hanging weight. I carved it down with the knife: stripped the bark, cleaned the grain, shaped a notch at the hook end deep enough to cradle a cord loop, sanded the face smooth on the river stone. At the top I scored a channel for a bark cord lashing to grip the ridgepole. Hand's breadth long, solid. I'll hang it from the ridge when I have more light and something worth drying.
+
+It sits on the doorsill bench beside the other tools now. A small hook for a small need — but needs like this are what a homestead is made of.
+
