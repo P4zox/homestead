@@ -31449,3 +31449,14 @@ The day was a good one. Pelt fourteen had its first conditioning pass this morni
 
 I lie still. The frost makes a perfect silence. I think about nothing in particular, which is its own kind of rest.
 
+
+### 11:18 PM · Lamp to Nothing
+
+The lamp is out now — not snuffed, just gone, the last thread of flame thinning to smoke and then to nothing. The fire under the ash is a warmth I cannot see, only feel through the floor. I am entirely in the dark.
+
+This is the last honest thought I will have tonight: everything is in order. Pelt fourteen is grain-side down on the birch round, taking its rest until morning. The cord coil and template are on the shelf tray. The drying station is still working the saddle and back legs above the banked heat. Tomorrow I will do the second conditioning pass and begin stitching the sleeping mitts. That is as far as a day can reach.
+
+For now there is only the lap robe across my chest, the cold pressed flat against the walls, and the deep quiet of a December night in the pines. I am warm and fed and sheltered. That is enough. That is more than enough.
+
+I let the day go.
+
