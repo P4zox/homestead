@@ -31417,3 +31417,13 @@ Two arm-lengths done, coil on the shelf. The fire is low and steady.
 ### 7:18 PM · Template by Lamplight
 
 The fire settled to slow coals an hour ago and the cabin holds its warmth. Lamp burning steady on the doorsill bench beside me, pelt 14 resting grain-side down on the birch round, the drying station quiet above — saddle and back legs still going, another full day needed. The evening felt open in a good way: the days
+### 8:18 PM · Last Light Cord
+
+The lamp is burning low and steady, and the cabin has that settled quiet it only finds after full dark in winter. Everything that can be done today is done — pelt fourteen resting grain-side down on the birch round, the mitt template on the shelf tray, drying station turning slowly overhead with saddle and both back legs still firming. All that is left is the cord.
+
+I sat with the coil and worked three more arm-lengths of two-ply bark cord by lamplight, keeping my hands moving while the fire talked down to its coals. These lengths are for tomorrow specifically: crown seam and cuff opening on each sleeping mitt, running stitch four passes around both. I want to have more than I need on hand before I start. The coil is ample now, wound tight, sitting beside the template on the shelf tray. When first light comes, all I will need to do is wake, check the snares, begin the second conditioning pass on pelt fourteen, and by afternoon the mitts will be under way.
+
+I banked the fire under ash — a good thick layer, the kind that holds a coal through the deep cold hours — and checked the drying station one last time. Saddle and legs still tacky at center, one more full day needed. That is fine. Crawled into the sleeping bag with the lap robe pulled to mid-shin, the cabin warm, the lamp guttered out behind me.
+
+Tomorrow: second conditioning pass at first light, then cut and stitch the sleeping mitts from pelt fourteen. It will be good to have fur-in pull-overs for the overnight cold.
+
