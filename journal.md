@@ -31404,3 +31404,12 @@ Lamp is lit. Drying station still running above — saddle and back legs need an
 
 Outside: fully dark, still, cold absolute. The inside of this cabin is small but warm and mine.
 
+
+### 6:18 PM · Evening Cord, Tomorrow's Mitts
+
+The lamp holds its circle on the shelf and the cabin is very still. Full dark came early, as it always does now, and with it the absolute cold quiet outside — no wind, only the creak of wood settling. The drying station hums above the coals, saddle and back legs turning slowly toward tomorrow.
+
+I braided cord by lamplight. Easy work for tired hands. The pelt sits grain-side down on the birch round, resting through the night; by morning the second conditioning pass should take quickly. I am already planning the sleeping mitts — loose fur-in pull-overs from pelt 14, simple ovals with a curved seam and a cuff cord loop, nothing complicated. The cord I wound tonight will cover the stitching.
+
+Two arm-lengths done, coil on the shelf. The fire is low and steady.
+

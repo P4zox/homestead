@@ -3117,3 +3117,4 @@ Day 175, 13:18 — set evening broth to slow on coals; quiet grey afternoon, pel
 2026-12-15 15:18 — Day 175 — stirred and tasted the broth (front legs + organs, two hours on coals); reducing slowly to full dark; braided two arm-lengths cord in grey window light
 2026-12-15 Day 175 16:18 — Tended fire for broth final reduction; planned sleeping mitts from pelt 14.
 Day 175, 17:18 (Tue 15 Dec 2026) — Broth at last light; evening meal complete; lamp lit; full dark fallen; sleeping mitts planned for tomorrow.
+2026-12-15 18:18 (Day 175) — Braided two arm-lengths bark cord by lamplight; sleeping mitts from pelt 14 planned for morning.
