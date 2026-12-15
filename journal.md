@@ -31339,3 +31339,12 @@ The winter sun has climbed a little, its stripe through the door gap shifting sl
 ### 10:18 AM · The Face Comes Clear
 
 The second hour finished what the first began. I worked the bone awl in slow arcs from spine to shoulder, then again from spine to haunch, and by the time the winter sun crossed above the door gap the membrane was gone — no grey film left, just pale buff hide beneath my fingers. The shoulder panels always hold out longest, the membrane clinging tight where the leg meets the body, but I stayed patient and they gave way like the rest. I turned the pelt grain-side down on the birch round and left it there to firm up in the cabin warmth. Above, the drying station kept on doing its quiet work: the saddle and back legs already stiffening on their hooks, the smell of cold meat and dry birch mixing in the rafters. It is the fourteenth pelt. That number would have been unimaginable in spring.
+
+### 11:18 AM · First Grain Pass
+
+The pelt had been lying face-down for most of the morning, pressed against the smooth birch round, and when I lifted it the shoulder had firmed into a slight curve — the place where the membrane had been thickest and the fleshing longest. I turned it grain-up and drew the tallow brick across the shoulder first, the same routine each time, pressing until the fat warmed and softened at the touch.
+
+A fresh-fleshed pelt takes tallow differently than a dried one. The pores are still open from the work, the face still cool but pliable, and the fat goes in quick and clean without pushing back. I worked spine-outward in long strokes from crown to ham, keeping the smoother flat, and I could see the colour deepen from pale buff toward a richer cream as I went. No dry patches at the shoulder or rump — just steady, even uptake all across the face.
+
+The drying station is running above me. I can smell the fat of the saddle slowly releasing as it dries, and it fills the cabin with a warm, gamey good smell. The drying station has earned its place. I returned the pelt grain-side down on the birch round to set overnight, the second pass waiting for tomorrow.
+
