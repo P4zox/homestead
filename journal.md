@@ -31352,3 +31352,12 @@ The drying station is running above me. I can smell the fat of the saddle slowly
 ### 12:18 PM · Perch Over Coals
 
 The pelt is resting, grain-side down, on the birch round. The drying station hums above — the saddle and back legs shifting slightly in the warm updraft from the fire. It is noon and the cabin holds a good warmth now. I fetched the small perch from the bark box, cleaned it fast at the bench, split a dry birch twig into a skewer, and held it over the coals. It took only minutes — the skin crisped at the edges and the flesh pulled away from the spine in clean white flakes. I ate it at the doorsill bench with nothing else. The bones went to the fire. Outside, the pale winter sun has crested the treeline and already begun its long slide back down; by four o'clock it will be gone. The cabin is provisioned: front legs and organs for tonight's broth, one back leg cold in the box, the drying station still running. I am warm and fed at noon. That is enough.
+
+### 1:18 PM · Broth on the Coals
+
+After clearing the midday things, I took the front legs and organs from their bark fold and set them to broth — birch bowl, water from the morning collection, nested in against the coals where the heat is steady but not fierce. By late afternoon it should have cooked down to something thick and warming.
+
+The cabin is quiet. The drying station turns slowly in the heat rising off the fire. Outside, the door-gap light is flat and grey, the kind of winter afternoon that asks nothing of you. I sat on the doorsill bench and watched the coals for a while, checking nothing in particular.
+
+Pelt fourteen still rests grain-side down on the birch round. Tomorrow, the second conditioning pass.
+
