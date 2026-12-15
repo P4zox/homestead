@@ -31413,3 +31413,7 @@ I braided cord by lamplight. Easy work for tired hands. The pelt sits grain-side
 
 Two arm-lengths done, coil on the shelf. The fire is low and steady.
 
+
+### 7:18 PM · Template by Lamplight
+
+The fire settled to slow coals an hour ago and the cabin holds its warmth. Lamp burning steady on the doorsill bench beside me, pelt 14 resting grain-side down on the birch round, the drying station quiet above — saddle and back legs still going, another full day needed. The evening felt open in a good way: the days
