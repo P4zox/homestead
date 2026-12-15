@@ -31460,3 +31460,17 @@ For now there is only the lap robe across my chest, the cold pressed flat agains
 
 I let the day go.
 
+
+---
+
+# Day 176 — Wednesday, 16 December 2026
+*early winter · hard frost; pale sun low over treeline by mid-morning; still air, cold biting*
+
+### 6:18 AM · Cold Dawn Circuit
+
+Dressed in the dark by the glow of banked coals — vest, collar, mittens, hood down over ears — and stepped outside before the sky had decided on a colour. The air hit sharp and absolute, every surface rimed white.
+
+The circuit first, as always. Deadfall loops: empty, both. Stream-bank loop: empty, stake solid. Pinch-point: empty — the loop hung still and unsprung between the trunks, exactly as I'd set it. After yesterday's hare, the run is resting. All four loops reset, all four stakes firm.
+
+Back inside with the cold still on my coat. Pelt fourteen is grain-side down on the birch round, cool and firm — a good overnight set. The drying station hangs above the coals, saddle and back legs still not quite ready. Another day on the hooks. The second conditioning pass belongs to this morning, and after that the sleeping mitts.
+
