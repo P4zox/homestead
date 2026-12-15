@@ -31440,3 +31440,12 @@ I find myself looking forward to them in the particular way that small functiona
 
 The lamp will go out on its own if I sleep now, and the fire will hold its ash until morning. That is enough.
 
+
+### 10:18 PM · Lamp to a Thread
+
+The lamp is turned down to almost nothing now — a bare thread of tallow flame that barely throws a circle on the wall. I am already deep in the sleeping bag, lap robe up to my chin, the fire banked under ash and breathing its slow breath. The cabin holds its warmth. Outside, the frost holds everything else.
+
+The day was a good one. Pelt fourteen had its first conditioning pass this morning and has been resting grain-side down on the birch round all afternoon. The sleeping mitt template sits scored and waiting on the shelf tray — left and right pull-overs, measured off my own wrist, thumb-side orientation notch in the corner. Tomorrow: second conditioning pass, then cut and stitch. The drying station is still turning above the fire heat — saddle and both back legs should come ready by tomorrow evening.
+
+I lie still. The frost makes a perfect silence. I think about nothing in particular, which is its own kind of rest.
+

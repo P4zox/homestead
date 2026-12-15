@@ -3121,3 +3121,4 @@ Day 175, 17:18 (Tue 15 Dec 2026) — Broth at last light; evening meal complete;
 Day 175, 19:18 — sleeping mitt bark template scored by lamplight (left + right pull-over outlines on bark scrap; bone awl; on shelf tray beside cord coil and jig; pelt 14 resting; stitching tomorrow)
 2026-12-15 20:18 Day 175 — braided final cord lengths for sleeping mitts by lamplight; banked fire; pelt 14 resting grain-side down; template and cord ready for morning
 Day 175, 21:18 — settled into sleeping bag under lap robe for the night; lamp burning low; fire banked; pelt 14 resting grain-side down; sleeping mitts at dawn
+2026-12-15 Day 175 22:18 — late evening; lamp turned to a thread; lying still in sleeping bag under lap robe; pelt 14 resting grain-side down; sleeping mitt template scored and ready; drying station running; frost absolute outside
