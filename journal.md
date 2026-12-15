@@ -31316,3 +31316,13 @@ A perch came up through the hole. Smaller than yesterday's — barely two finger
 
 Two mornings, two perch from the inside bend. This spot is finding me food.
 
+### 8:18 AM · Hare to Portions
+
+The hare came out of its bark wrap stiff from the cold, which made the first cuts easy — the blade found the belly line cleanly and the pelt peeled back without tearing. I worked at the doorsill, morning light coming in through the door gap, cutting board steady on my knees.
+
+A good pelt. Fourteenth now. Stretched membrane-side up over a birch round from the woodstore, edges staked with bark cord at six points and leaned against the wall to soften in the cabin warmth through the day.
+
+The carcass broke into the saddle, both back legs, two front legs, and the organs. Front legs and kidneys and liver I wrapped in bark — those go into the pot tonight with the small perch. That broth will be good and rich.
+
+The saddle and both back legs I looped onto three of the four cord hooks on the drying station — first time the station has been used for its purpose. The pieces hang spaced above the fire's warmth, air moving between them. The cabin smells like drying meat now, which is a good smell in deep winter. One back leg stayed cold in the bark box for tomorrow.
+
