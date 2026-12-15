@@ -31382,3 +31382,14 @@ Nothing else demands attention this hour. The drying station is working — the 
 
 I sat back on the stool and braided a few arm-lengths of cord in the last of the grey window light. Not because I need them urgently — I have enough — but because the hands want something quiet to do while the broth does its work. By the time I had two finished lengths coiled on the shelf, it was nearly dark.
 
+
+### 4:18 PM · Tending Toward Dark
+
+The fire is the work now. I added two birch splits just after four, pushing them flat into the coals so they catch slow and even — not a roaring fire, just held heat to carry the broth through its last reduction hour. The bowl is amber and smelling of rendered bone and something deeper, whatever it is in the dark meat that only opens under long slow heat. I want it a little thicker before I eat.
+
+The light outside is already going thin. By half-past five it will be fully dark, and that change happens quickly here — not a long dusk but a brief extinguishing of the pale sky behind the treeline. So I moved while I could still see clearly without the lamp: wound the loose end of the cord coil neat, turned the drying cuts on the hooks a half-turn without pressing what is not yet ready. The saddle and both back legs still need tomorrow. I left them.
+
+I have been thinking, with the fire tended and not much left to do, about pelt fourteen. Everything major is done — the vest, the floor mat, the lap robe, the hood. The pelt is cold-season dense and took the first conditioning pass well this morning. I am thinking: sleeping mitts. Not the working mittens, which are fur-out and stout for the trail — something softer, loose, pulled over the working pair when fingers go cold under the lap robe at night. Fur turned inward. I could cut them small and use the pelt economically, with enough left over for a small patch repair if the worn mitten seams ever need it. This is a plan to hold while pelt fourteen sets overnight and takes its second and third passes over the next couple of days.
+
+For now: two birch splits on slow coals. Broth tending itself. The last of the afternoon going grey at the door gap.
+
