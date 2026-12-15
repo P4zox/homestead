@@ -31348,3 +31348,7 @@ A fresh-fleshed pelt takes tallow differently than a dried one. The pores are st
 
 The drying station is running above me. I can smell the fat of the saddle slowly releasing as it dries, and it fills the cabin with a warm, gamey good smell. The drying station has earned its place. I returned the pelt grain-side down on the birch round to set overnight, the second pass waiting for tomorrow.
 
+
+### 12:18 PM · Perch Over Coals
+
+The pelt is resting, grain-side down, on the birch round. The drying station hums above — the saddle and back legs shifting slightly in the warm updraft from the fire. It is noon and the cabin holds a good warmth now. I fetched the small perch from the bark box, cleaned it fast at the bench, split a dry birch twig into a skewer, and held it over the coals. It took only minutes — the skin crisped at the edges and the flesh pulled away from the spine in clean white flakes. I ate it at the doorsill bench with nothing else. The bones went to the fire. Outside, the pale winter sun has crested the treeline and already begun its long slide back down; by four o'clock it will be gone. The cabin is provisioned: front legs and organs for tonight's broth, one back leg cold in the box, the drying station still running. I am warm and fed at noon. That is enough.

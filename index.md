@@ -3111,3 +3111,4 @@ Day 175 · 2026-12-15 · 08:18 — hare butchered; three portions on drying stat
 2026-12-15 Day 175 09:18 — began fleshing fourteenth hare pelt; bone awl and knife, spine-outward; drying station running above
 Day 175, 10:18 — Fourteenth pelt fleshing complete; membrane clear; grain-side down on birch round to firm; drying station running.
 Day 175, 11:18 AM — first grain-side conditioning pass on fourteenth hare pelt; tallow pressed full surface, returned grain-side down to set.
+Day 175, 12:18 PM — roasted small perch over fire for midday meal; ate at doorsill bench; cold-storage down to one back leg; warm and fed at noon.
