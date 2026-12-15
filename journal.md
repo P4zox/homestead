@@ -31393,3 +31393,14 @@ I have been thinking, with the fire tended and not much left to do, about pelt f
 
 For now: two birch splits on slow coals. Broth tending itself. The last of the afternoon going grey at the door gap.
 
+
+### 5:18 PM · Broth at Last Light
+
+The pale winter light that had been lying flat across the doorsill all afternoon is nearly gone. Full dark comes fast here — by the time I lifted the birch bowl from the coals, the treeline had disappeared into the same grey as the sky.
+
+The broth has done its work. Four hours from raw to this: amber-brown, smell of rendered hare, small bones gone soft and loose in the bowl. I pulled the front legs out and stripped the last shreds of meat with my fingers, dropped the bones into the fire. The broth itself I drank in long sips, still too hot, holding the bowl in both hands. The organs had dissolved down into the liquid over the afternoon, thickening it past broth into something closer to a stew.
+
+Lamp is lit. Drying station still running above — saddle and back legs need another full day. Pelt 14 is resting grain-side down on the birch round. Tomorrow: sleeping mitts. The idea settled in somewhere between the fire and the first sip — loose pull-overs, fur-in, to wear at night over the working mittens when the cold wakes me in the dark hours. One pelt ought to be enough for both.
+
+Outside: fully dark, still, cold absolute. The inside of this cabin is small but warm and mine.
+
