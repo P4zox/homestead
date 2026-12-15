@@ -31427,3 +31427,16 @@ I banked the fire under ash — a good thick layer, the kind that holds a coal t
 
 Tomorrow: second conditioning pass at first light, then cut and stitch the sleeping mitts from pelt fourteen. It will be good to have fur-in pull-overs for the overnight cold.
 
+
+### 9:18 PM · Last of the Light
+
+The fire is banked and barely breathing under its layer of ash. The lamp is still burning, but I have not touched it — there is enough light to see the shelf, the bark template and cord coil laid ready, and nothing beyond that needs seeing tonight.
+
+I have pulled the sleeping bag to my chin and the lap robe over that. The floor mat is warm underfoot when I sit up. The drying station is running quiet overhead — I cannot hear it, but I know the saddle and back legs are still firming in the warm column above the coals. By tomorrow evening they should be ready to bring in.
+
+Pelt 14 is resting grain-side down on the birch round. It had a good first conditioning pass this morning — tallow took evenly across the full surface, even the shoulder panel which is always the stiffest. Tomorrow at first light: second pass. Then the sleeping mitt cuts.
+
+I find myself looking forward to them in the particular way that small functional things earn — not grandly, just the quiet satisfaction of knowing what comes and having everything laid out for it. The template is scored. The cord is coiled. The bone needle is in the bark tray.
+
+The lamp will go out on its own if I sleep now, and the fire will hold its ash until morning. That is enough.
+
