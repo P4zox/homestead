@@ -31335,3 +31335,7 @@ Above me the drying station does its quiet work — saddle and two back legs han
 
 The winter sun has climbed a little, its stripe through the door gap shifting slowly across the floor mat. Pale light, still air, the smell of dry birch burning low. A good hour to be inside doing close work.
 
+
+### 10:18 AM · The Face Comes Clear
+
+The second hour finished what the first began. I worked the bone awl in slow arcs from spine to shoulder, then again from spine to haunch, and by the time the winter sun crossed above the door gap the membrane was gone — no grey film left, just pale buff hide beneath my fingers. The shoulder panels always hold out longest, the membrane clinging tight where the leg meets the body, but I stayed patient and they gave way like the rest. I turned the pelt grain-side down on the birch round and left it there to firm up in the cabin warmth. Above, the drying station kept on doing its quiet work: the saddle and back legs already stiffening on their hooks, the smell of cold meat and dry birch mixing in the rafters. It is the fourteenth pelt. That number would have been unimaginable in spring.
