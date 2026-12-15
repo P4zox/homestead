@@ -1,2 +1,3 @@
 # today.md — today's actions, in detail (cleared each new morning)
 06:18 — walked dawn snare circuit in full kit (both deadfall loops empty; stream-bank loop empty; pinch-point loop empty and unsprung; all four reset and stakes firm; all four active); back inside; pelt 14 grain-side down on birch round ready for second conditioning pass; drying station running above coals (saddle + back legs, another day)
+07:18 — second grain-side conditioning pass on pelt 14 complete (tallow pressed full surface shoulder-first, spine-outward long strokes with birch smoother; color shifting to warm buff, shoulder to hem; grain-side down on birch round to set; third pass remaining); drying station still running above coals

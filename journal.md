@@ -31474,3 +31474,14 @@ The circuit first, as always. Deadfall loops: empty, both. Stream-bank loop: emp
 
 Back inside with the cold still on my coat. Pelt fourteen is grain-side down on the birch round, cool and firm — a good overnight set. The drying station hangs above the coals, saddle and back legs still not quite ready. Another day on the hooks. The second conditioning pass belongs to this morning, and after that the sleeping mitts.
 
+
+### 7:18 AM · Fourteen, Second Pass
+
+I lifted pelt fourteen from the birch round this morning and held it to the lamp. The overnight set had done its work — the tallow from yesterday's first pass had drawn in, and the surface had that faint waxy firmness, like cooled fat in a cold pan. Good sign.
+
+I laid it flat on the cutting board on the doorsill bench and took up the birch smoother. Tallow at the shoulder first, where the hide is thickest and the uptake slowest. Then spine-outward in long strokes, the same path as yesterday, working each flank in sections. The color is shifting. Pale buff yesterday; this morning something warmer, faintly amber at the neck where the fur root goes deep. No dry patches anywhere on the surface. The shoulder soaked the tallow in quickly; the flanks a little slower, but nothing that held out.
+
+I covered the full surface twice through. By the second pass the smoother was gliding without resistance — the hide is finding its suppleness. One more pass left before it is ready to stitch into the sleeping mitts. For now it goes grain-side down on the birch round again to set through the day. The drying station is still running above the coals; saddle and back legs from yesterday, another full day needed.
+
+The lamp burns steady. The cabin holds its warmth. Outside the frost is absolute and the high pale sky shows nothing moving. Good morning to work indoors.
+
