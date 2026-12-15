@@ -3108,3 +3108,4 @@ Day 174 19:18 — Hung birch meat hook from ridgepole; cord looped twice round p
 2026-12-15 | Day 175 | 06:18 | Dawn snare circuit: hare at pinch-point snare; cold-storage restocked; inside bend ice fishing next
 2026-12-15 | Day 175 | 07:18 | Ice fishing at inside bend shadow-edge hole; small perch taken; cold-storage has hare and perch
 Day 175 · 2026-12-15 · 08:18 — hare butchered; three portions on drying station first use; fourteenth pelt fleshing; broth tonight from front legs + organs + perch
+2026-12-15 Day 175 09:18 — began fleshing fourteenth hare pelt; bone awl and knife, spine-outward; drying station running above

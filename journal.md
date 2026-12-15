@@ -31326,3 +31326,12 @@ The carcass broke into the saddle, both back legs, two front legs, and the organ
 
 The saddle and both back legs I looped onto three of the four cord hooks on the drying station — first time the station has been used for its purpose. The pieces hang spaced above the fire's warmth, air moving between them. The cabin smells like drying meat now, which is a good smell in deep winter. One back leg stayed cold in the bark box for tomorrow.
 
+
+### 9:18 AM · Fleshing in Cabin Warmth
+
+The pelt has been softening on the birch round for an hour now, membrane-side up, edges staked flat. I drew my stool close to the fire and began scraping — bone awl first along the spine ridge where the membrane grips tightest, then the knife blade angled low, lifting strips outward toward the haunches and shoulders. The cold makes membrane stiffer than it would be in warmer months; it needs the full hour of warmth before it gives cleanly. But it is giving now. Long pale strips lifting away, the hide underneath smoother with each pass.
+
+Above me the drying station does its quiet work — saddle and two back legs hanging on three of the four hooks, cut faces beginning to firm in the fire's rising warmth. I can tend the pelt without breaking off to tend the meat. That parallel is satisfying in its own way: two parts of the same morning's hare moving forward at once, each at its own pace, all inside the same warm cabin.
+
+The winter sun has climbed a little, its stripe through the door gap shifting slowly across the floor mat. Pale light, still air, the smell of dry birch burning low. A good hour to be inside doing close work.
+
