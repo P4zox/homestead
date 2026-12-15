@@ -7,3 +7,4 @@
 11:18 — first grain-side conditioning pass on fourteenth pelt; shoulder first, spine-outward long strokes, tallow took well all surface; returned grain-side down on birch round to set overnight; drying station running above
 12:18 — roasted small perch over fire for midday meal; split birch skewer, skin crisped over coals, flesh pulled away from spine in clean flakes; bones to fire; cold-storage now holds one back leg only; front legs + organs inside for tonight's broth; warm and fed at noon.
 13:18 — set front legs and organs to slow broth in birch bowl against coals; pelt 14 grain-side down resting; drying station running (saddle + back legs); grey winter afternoon
+14:18 — checked drying station (saddle + both back legs rotated half-turn for even airflow; outer faces firming to tacky; another day to dry through); broth simmering slow on coals; pelt 14 grain-side down resting

@@ -31361,3 +31361,13 @@ The cabin is quiet. The drying station turns slowly in the heat rising off the f
 
 Pelt fourteen still rests grain-side down on the birch round. Tomorrow, the second conditioning pass.
 
+
+### 2:18 PM · Drying station, checked
+
+The cabin smells of broth now — front legs and organs from the morning hare simmering slow against the coals, drawing out what the cold would keep locked. I pulled my stool near the fire and let the afternoon settle.
+
+The drying station above has been running since first light. I reached up and checked each of the three hooks in turn — saddle, left back leg, right back leg. The outer faces have started to firm up, gone from wet to tacky under my fingers. I rotated each piece a half-turn so the under-faces get equal airflow, then pressed lightly along the thickness to feel the progress: good. Another full day hanging and they will be dry enough to move to cold-storage.
+
+Pelt fourteen is still grain-side down on the birch round, setting. The tallow from this morning's pass needs time to push all the way in. I will not touch it again until tomorrow.
+
+Everything is on its own course now. The broth simmers, the meat dries, the pelt sets — none of it needs me for a while. I sat on the doorsill bench a moment, listened to the fire's low crackle and the stillness outside, caught the faint pine smell coming under the door gap. The afternoon is grey and cold and doing exactly what it should. That is enough for one hour.
