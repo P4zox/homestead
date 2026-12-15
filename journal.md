@@ -31371,3 +31371,14 @@ The drying station above has been running since first light. I reached up and ch
 Pelt fourteen is still grain-side down on the birch round, setting. The tallow from this morning's pass needs time to push all the way in. I will not touch it again until tomorrow.
 
 Everything is on its own course now. The broth simmers, the meat dries, the pelt sets — none of it needs me for a while. I sat on the doorsill bench a moment, listened to the fire's low crackle and the stillness outside, caught the faint pine smell coming under the door gap. The afternoon is grey and cold and doing exactly what it should. That is enough for one hour.
+
+### 3:18 PM · Broth Settling
+
+The afternoon went quiet. Outside the light has that flat grey quality of deep winter — low, directionless, arriving around two and gone before five. Inside the cabin it is warm from the fire, and the broth from the front legs and organs has been filling the air for a couple of hours now. I lifted the lid off the birch bowl, stirred it gently, and watched the dark liquid pull away from the bone and settle back.
+
+The colour is right — a deep amber where the firelight catches it. The bones have given what they have. I pressed a leg joint against the bowl rim with the bone spoon and felt the meat release without resistance. It is ready, or close to it. I nestled the bowl back against the coals at a lower heat and left it to reduce slowly, an hour more perhaps, until full dark.
+
+Nothing else demands attention this hour. The drying station is working — the saddle and back legs still tacky, still a day out. Pelt fourteen is resting grain-side down on the birch round as it should, overnight conditioning ahead. The snares are set. The cold-storage box outside the door still holds one back leg for tomorrow.
+
+I sat back on the stool and braided a few arm-lengths of cord in the last of the grey window light. Not because I need them urgently — I have enough — but because the hands want something quiet to do while the broth does its work. By the time I had two finished lengths coiled on the shelf, it was nearly dark.
+

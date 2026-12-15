@@ -8,3 +8,4 @@
 12:18 — roasted small perch over fire for midday meal; split birch skewer, skin crisped over coals, flesh pulled away from spine in clean flakes; bones to fire; cold-storage now holds one back leg only; front legs + organs inside for tonight's broth; warm and fed at noon.
 13:18 — set front legs and organs to slow broth in birch bowl against coals; pelt 14 grain-side down resting; drying station running (saddle + back legs); grey winter afternoon
 14:18 — checked drying station (saddle + both back legs rotated half-turn for even airflow; outer faces firming to tacky; another day to dry through); broth simmering slow on coals; pelt 14 grain-side down resting
+15:18 — stirred and tasted the broth (front legs + organs, two hours on coals, colour amber, meat releasing cleanly off bone); nestled bowl back to low coals to reduce until full dark; braided two arm-lengths cord in grey window light; drying station still running; pelt 14 grain-side down resting
