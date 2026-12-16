@@ -31494,3 +31494,7 @@ I ate slowly, watching the saddle and haunches sway faintly on the drying hooks 
 
 Broth cup rinsed. Birch bowl set back on the bench. The day is open.
 
+
+### 9:18 AM · Coals and Drying Meat
+
+The saddle and both back legs of hare fourteen have hung above the coals since yesterday morning — a full day now. I crouched close to the drying station and ran a finger along the saddle: the outer surface dry and firm, the edges pulling tight the way cured meat does when it is nearly done. Not quite yet — another few hours, into the afternoon maybe. I added two birch splits to the coals, not for flame but for steady heat, and shifted the cord loops so the thicker saddle center sat a hand lower into the warm column rising from the fire. The cabin felt settled at this hour: lamp burning, pelt fourteen grain-side down on its birch round, everything patient and in its place. Outside, through the door gap, the frost air pressed in cold and pale — high thin sky, no wind. I did not go out. There was nothing to go out for. Sometimes a winter morning is only this: coals tended, meat watched, the whole day quiet and in order.
