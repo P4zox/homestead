@@ -31638,3 +31638,27 @@ Coals only now. I surfaced once from half-sleep — just long enough to hear the
 
 It is enough to have all of this ready. Sleep comes easy.
 
+
+---
+
+# Day 177 — Wednesday, 17 December 2026
+*early winter · hard frost; pale grey dawn; still air; stream sealed under ice*
+
+### 6:18 AM · First Ice Hole
+
+I was awake before the light fully arrived. The cold in the cabin had shifted from banked-fire warmth to something sharper — the kind that tells you dawn is close without you needing to check. I dressed in full kit: boots, vest, collar wrap, mittens, hood. The sleeping mitts I left on the shelf; those are for night.
+
+The ice fishing kit was exactly where I had left it — jig, backup jig, spool, float, all in a row by the door. I took the axe from beside the wall and stepped outside.
+
+The stream was a ten-minute walk in first pale light. The surface was dusted with overnight frost, unmarked. I picked a spot where I remembered the stream running knee-depth last autumn, found the channel line by the slight depression in the snow, and began cutting.
+
+The axe rang hard against the ice. First blow only scratched it. Second and third broke the surface. I worked in a circle, rough and slow, clearing a hand-span hole, then widening it stroke by stroke until the dark water showed below. Cold air rose off it. The hole came out fist-wide, clean enough.
+
+I seated the bark float on the rim, curved side down. The jigging cord ran over the notch and dropped straight. I lowered the bone jig to arm-depth — the first depth notch on the spool — and held it in both mittened hands and waited.
+
+The dawn light was thin and very still. No wind. The pines behind me stood without sound. I jigged slowly: lift, pause, let it sink. Lift, pause, sink. My breath showed in front of me and the cold crept up through my boots despite the fur insoles.
+
+Then a tug — brief, testing. I held still a beat, then jigged again. Another tug, sharper this time. I pulled, slow and steady, hand over hand on the spool cord, and a small perch broke the surface of the hole, flipping in the still air. I had it in a mitten, free from the jig, and laid it on the ice.
+
+First fish through the ice. It is a beginning, and a good one.
+

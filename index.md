@@ -3141,3 +3141,4 @@ Day 176 18:18 — Sleeping mitts first wear; full cold-weather layering kit comp
 Day 176 · 2026-12-16 · 21:18 — Laid ice fishing kit by door for quick morning grab; banked fire; sleeping early
 2026-12-16 22:18 Day 176 — Lying in sleeping bag by banked fire; warm hands in new sleeping mitts; anticipating first ice fishing trip at dawn tomorrow
 2026-12-16 23:18 Day 176 — The Night Before: last waking moment before sleep; coals low, sleeping mitts warm; ice fishing kit ready by door for dawn
+2026-12-17 Day 177 06:18 — Walked to frozen stream at dawn; cut first ice hole with axe; set bark float and bone jig; caught one small perch; first fish through the ice.
