@@ -31619,3 +31619,15 @@ The ice fishing tomorrow is not guaranteed to yield anything. The fish may be de
 
 I will sleep early tonight. The dark outside is total and cold. I want to be at the stream before the sun gets too low.
 
+### 10:18 PM · Still Before Morning
+
+The cabin is dim. Lamp turned low, fire banked down to held heat — only the faintest ember glow behind the ash. I am lying in the sleeping bag with the new mitts pulled on, and my hands are genuinely warm for the first time since the cold deepened. The fur presses even on both sides, cuff sitting easy at the wrist. It works.
+
+I keep running through tomorrow in my head. The stream will have good ice by now — it froze solid weeks ago. I will test before I commit: tap the axe head first, listen for the hollow ring or the solid thud. Then the hole — three or four angled blows to open a hand-width gap, clear the slush, seat the float on the lip. Lower the jig. Wait.
+
+I have been planning this since before the freeze. The jig is shaped right, the spool holds enough line, the backup jig is there if I lose the first. I sharpened the axe this evening so the edge will cut clean through ice. Everything is by the door.
+
+Lying here with warm hands in the dark, I let myself feel the shape of what this winter actually is. Full cold-weather kit, finished. Sleeping mitts, the last piece. Lap robe across my knees in the evenings, floor mat underfoot, dried meat in the cold-storage box, firewood past the eaves, four snare loops in the trees. I came here with almost nothing, and this is what it has become. It does not fix every problem — winter still has its say — but I am ready for it.
+
+Tomorrow: ice fishing at first light.
+
