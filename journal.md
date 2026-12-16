@@ -31553,3 +31553,11 @@ The membrane gave cleanly. It has had three days of conditioning now and the awl
 
 Crown seam holes punched. Next: cut both shapes free, lay them grain-to-grain, and begin the stitching. The sleeping mitts are very nearly here.
 
+### 3:18 PM · Two Shapes, One Seam
+
+The knife went in along the awl-scored outline at the cuff edge — a clean pull through the membrane, following the line I pressed in yesterday. The left shape came free first: a rounded pull-over palm with a slight thumb-side taper and the crown seam holes already punched and waiting. I set it grain-down on the cutting board and cut the right, mirroring the first. Both shapes lay together on the bench, identical pairs.
+
+Then: the crown seam. I threaded the bone needle and started at the center hole, working outward on each side in turn, running stitch and four passes. The curve pulled in slowly — nine holes per side, the same rhythm I know from every robe seam and lap panel. Halfway through the second pass, the mitt began to take shape in my hands: a rounded dome, the fur face going inward, the membrane side outward where it will face the air. By the time the fourth pass was done and I knotted off, the crown was closed.
+
+One seam done. Two side seams remain to close the mitt body — left and right edges down from the crown curve to the cuff opening. That is the next session's work, by lamplight.
+
