@@ -31570,3 +31570,12 @@ Then I threaded the bone needle and started on the first mitt. Running stitch, f
 
 The second mitt waits beside it with its holes already punched. One side seam left to close the pair.
 
+
+### 5:18 PM · Second Mitt Closed
+
+The first mitt rested on the shelf through the past hour, seam pressed flat and settled. I picked up the second shape, laid it in my lap, and ran the side seam the same way — bone needle, bark cord, running stitch four passes from cuff edge to crown, knotted off at both ends. The seam pressed flat cleanly under my palm. I set the two finished bodies together on the shelf beside the lamp.
+
+Both sleeping mitts are closed now. They are simple forms: pull-over pouches, hare fur turned inward, membrane side out, cuff open. No thumb, no fingers — just enclosed warmth for the hours when the fire burns low and the cold finds every gap. The fourteenth pelt, two days of work from first stretching to final conditioning pass, is entirely accounted for in these two shapes.
+
+Outside the dark has arrived early, as it does now. The sun was below the treeline before this hour, and there is nothing left but the lamp and the slow breath of coals. I sit for a moment with the two mitts in hand before setting them on the shelf. This is what winter work feels like at its end — quiet, and done.
+
