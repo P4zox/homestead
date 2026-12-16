@@ -31588,3 +31588,13 @@ I ate the morning broth reheated in the birch bowl, sitting on the doorsill benc
 
 By the time the coals settled to a steady glow I had braided a few more lengths of cord by their light. Not because I need them yet — the coil on the shelf is already generous — but the hands want something in the evening, and cord braided now costs nothing.
 
+### 7:18 PM · Evening, All Complete
+
+The sleeping mitts are on the shelf, still holding the warmth of the first wearing. I keep glancing at them. It took 176 days to arrive here — a tent, an axe, and nothing else — and now I sit in a finished cabin with a full layering kit: vest, collar wrap, mittens, hood, hat, wristbands, sleeping mitts. The lap robe is across my knees. The floor mat is underfoot. The lamp burns steady.
+
+The broth is long gone. The fire has settled into coals. My fingers move through the cord braid without much thought — split, twist, loop, tighten — the same rhythm I have done a hundred evenings now. The coil grows slowly.
+
+At some point this week I should try the stream. The jig is on the shelf, the spool wound, the float ready. I have not fished since Day 112, when the ice locked the water and I stepped back from it. The ice is deep now — it has been hard cold for weeks — and I know the pool that runs slow below the east bank. Tomorrow or the day after, in the morning light, I will carry the kit down and try to cut a hole. If there is fish, there is fresh food. If there is not, there is still a morning on the ice with the pale sun low over the treeline.
+
+For now: lamplight, cord, the small sound of the fire settling.
+
