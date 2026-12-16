@@ -4,3 +4,4 @@
 08:18 — cooked cold-stored hare back leg over coals for morning broth; ate by fire; pelt 14 grain-side down setting through day; drying station still running above coals; birch bowl rinsed and on bench
 09:18 — tended drying station coals (two birch splits added for steady heat; shifted saddle cord loop a hand lower into heat column; outer surface dry and firm, edges tightening — another few hours to ready; back legs drying well); pelt 14 grain-side down on birch round, setting through the day
 10:18 — braided two arm-lengths bark cord by door-gap light (two-ply; coil ample for sleeping mitt stitching; pelt 14 still setting grain-side down on birch round; drying station running above coals)
+11:18 — checked drying station; saddle fully dried (through, firm, shelf-ready), taken down and on shelf tray; back legs need a few more hours, still on hooks above coals; two hook positions free; pelt 14 grain-side down on birch round, still setting

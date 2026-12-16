@@ -31511,3 +31511,14 @@ By the time the light shifted a notch west along the treeline, I had two more ar
 
 Pelt 14 is still setting grain-side down on the birch round. I will not rush its third pass. It will be ready when it is ready. Some things in winter teach patience by being stubborn about it, and I have learned to be glad for that.
 
+
+### 11:18 AM · Saddle Off the Hook
+
+By mid-morning the cabin smells right — that particular dry, faintly smoky smell that means meat is becoming something that will last. I checked the drying station properly: lifted each piece, pressed lightly with a thumb, turned them in the warmth. The saddle is done. The outer surface had been firm at nine; now the whole thing has stiffened through, no soft center, the cord loop holding clean weight. I untied it from the hook, set it on the shelf tray, and pressed it again just to be sure. It is what it looks like: good dried meat, shelf-ready, three or four meals if I am careful with it.
+
+The back legs need a little more. Another few hours, perhaps until mid-afternoon. The fire is low but steady, the hooks still holding their positions, and I will not rush them.
+
+Two free hooks now on the drying station — room for the next hare when the snares take one. That thought sits quietly in the back of things, the way good preparation does: not pressing, just there.
+
+Pelt 14 is still grain-side down on the birch round, setting slowly through the morning. I will not touch it yet. The patience required for curing is the same patience the whole place demands: let things finish. Let them be what they are becoming.
+
