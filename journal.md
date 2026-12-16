@@ -31531,3 +31531,14 @@ Third and final pass. A small draw of tallow at the shoulder and again at the ha
 
 I pegged it grain-side down on the south wall to settle through the afternoon and laid the smoother on the bench. Fourteen pelts. That is the full count I had in mind when I started, and the last one I will need for the sleeping mitts. The bark templates are scored and waiting on the shelf tray, the cord coil is ample. Everything is in order. What comes next has been earned.
 
+
+### 1:18 PM · Tracing the Mitts
+
+The back legs came down from the hooks at last — both firm through, dry all the way to the joint. I wrapped them in bark and set them in the cold-storage box outside the door. That cleared the last two occupied hooks on the drying station, leaving it open for whatever the snares bring next.
+
+Pelt fourteen had been grain-side down on the south wall peg for a little over an hour. I lifted it off, pressed my palm against the membrane: set, cool, and firmly supple. I laid it membrane-up on the cutting board and smoothed it flat.
+
+The bark template came down from the shelf — left and right pull-over outlines already scored in with the bone awl, thumb-side notch, crown seam line. I pressed the left piece flat first and ran the awl point lightly along each scored line, transferring the shape to the membrane in a faint groove. The right template matched it. Both outlines are now visible on the inside of the pelt — two clean pull-over shapes, the thumb-side notch oriented correctly, the crown seam marked.
+
+Sleeping mitts are beginning. This evening I'll punch the first row of stitching holes along the crown seam and start the stitch. Something to hold on to.
+
