@@ -31598,3 +31598,11 @@ At some point this week I should try the stream. The jig is on the shelf, the sp
 
 For now: lamplight, cord, the small sound of the fire settling.
 
+
+### 8:18 PM · Stone and Edge
+
+The cabin is warm and still. The sleeping mitts lie on the shelf — finished today, tested and right — and the lap robe covers my knees. I found myself thinking through tomorrow morning: the stream, the ice, the first real fishing since the freeze settled. Everything is ready on the shelf, jig and spool and float and the backup, but the axe will be the first thing the ice meets.
+
+I took it to the flat river stone by the fire's edge and worked the bevel slowly. Long strokes, heel to toe, checking the edge every few passes in the lamplight. The grinding sound filled the cabin — a dry, honest sound. The edge came back clean and bright, a thin line of bare metal running the full arc. I set it upright against the wall with the head up and the edge away from anything.
+
+Tomorrow I will walk to the stream before full light, find a spot above the bend where the water moves slowest and the ice will be thickest. Drive the axe through, clear the hole, let the jig down. I do not know what I will find; that is the point.
