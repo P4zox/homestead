@@ -3131,3 +3131,4 @@ Day 176, 2026-12-16 10:18 — Cord at the Window Light — braided two arm-lengt
 2026-12-16 11:18 — Day 176, 11:18 AM: Checked drying station; saddle fully dried and taken down to shelf; back legs still on hooks, need a few more hours; pelt 14 grain-side down setting through morning.
 Day 176, 12:18 — Third and final grain-side conditioning pass on fourteenth hare pelt complete; full even sheen crown to hem; pegged south wall to settle; sleeping mitt stitching next.
 Day 176, 13:18 — Back legs off drying station (dry through, stored); sleeping mitt templates transferred to pelt 14 membrane; crown seam stitching next.
+Day 176, 2:18 PM — Punched crown seam stitching holes on sleeping mitt pelt 14 (18 holes, nine per side from center); cutting shapes free and stitching next.

@@ -31542,3 +31542,14 @@ The bark template came down from the shelf — left and right pull-over outlines
 
 Sleeping mitts are beginning. This evening I'll punch the first row of stitching holes along the crown seam and start the stitch. Something to hold on to.
 
+
+### 2:18 PM · Holes Along the Crown
+
+The light through the door gap falls at a good angle in mid-afternoon — direct, pale, steady. I brought the cutting board close and settled on the doorsill bench with pelt 14 membrane-up in my lap.
+
+The crown seam line runs clear across the top of each outline: a shallow curve from shoulder mark to shoulder mark. I set the bone awl at the first mark on the left side and worked inward — nine holes per side, meeting at crown center, then out the right shoulder. Eighteen in all. I matched the spacing to the lap robe seams, a double thumb-width apart, so each bark cord pass will pull with an even hand.
+
+The membrane gave cleanly. It has had three days of conditioning now and the awl turns through without drag. By the time I finished the last hole the light had already shifted, the ridgepole shadow creeping across the floor.
+
+Crown seam holes punched. Next: cut both shapes free, lay them grain-to-grain, and begin the stitching. The sleeping mitts are very nearly here.
+
