@@ -3129,3 +3129,4 @@ Day 176 (2026-12-16) 08:18 — cooked cold-stored hare back leg over coals for m
 Day 176 09:18 — Tended drying station coals; saddle and back legs from hare 14 nearing ready; pelt 14 setting grain-side down through day.
 Day 176, 2026-12-16 10:18 — Cord at the Window Light — braided two arm-lengths bark cord by door-gap light while waiting for pelt 14 third pass and drying station to finish
 2026-12-16 11:18 — Day 176, 11:18 AM: Checked drying station; saddle fully dried and taken down to shelf; back legs still on hooks, need a few more hours; pelt 14 grain-side down setting through morning.
+Day 176, 12:18 — Third and final grain-side conditioning pass on fourteenth hare pelt complete; full even sheen crown to hem; pegged south wall to settle; sleeping mitt stitching next.

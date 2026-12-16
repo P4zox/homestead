@@ -31522,3 +31522,12 @@ Two free hooks now on the drying station — room for the next hare when the sna
 
 Pelt 14 is still grain-side down on the birch round, setting slowly through the morning. I will not touch it yet. The patience required for curing is the same patience the whole place demands: let things finish. Let them be what they are becoming.
 
+
+### 12:18 PM · Third Pass, Warm Amber
+
+The pelt has been grain-side down since morning — five hours settling into the birch round, the tallow from this morning worked deep into the leather. I lifted one edge at noon and ran my thumb from crown to hem: the hide moved in one piece, pliable and fed. It was ready.
+
+Third and final pass. A small draw of tallow at the shoulder and again at the haunch where hide tends to hold its last reserve of dryness. Then long spine-outward strokes with the birch smoother, the tool riding the grain without catching — smooth all the way to the belly edges and back. The sheen came up full in a single circuit: amber at the crown, warm buff toward the haunches, even throughout with no pale or tight patches. I checked the flanks twice over. Nothing left to give.
+
+I pegged it grain-side down on the south wall to settle through the afternoon and laid the smoother on the bench. Fourteen pelts. That is the full count I had in mind when I started, and the last one I will need for the sleeping mitts. The bark templates are scored and waiting on the shelf tray, the cord coil is ample. Everything is in order. What comes next has been earned.
+
