@@ -31579,3 +31579,12 @@ Both sleeping mitts are closed now. They are simple forms: pull-over pouches, ha
 
 Outside the dark has arrived early, as it does now. The sun was below the treeline before this hour, and there is nothing left but the lamp and the slow breath of coals. I sit for a moment with the two mitts in hand before setting them on the shelf. This is what winter work feels like at its end — quiet, and done.
 
+
+### 6:18 PM · Mitts, First Wear
+
+The mitts came off the shelf as the lamp came on. I pressed the first one over my hand — cuff open, fur-side inward — and felt the hare fur settle around my fingers. Fourteen pelts now folded into this cabin in one form or another; these are the last of them. The second mitt slid on just as easily. Standing by the fire with both hands mittened, I turned them over, flexed my fingers against the fur. The cuff stays open — easy to pull off in the night, easy to put back on — and the warmth holds anyway.
+
+I ate the morning broth reheated in the birch bowl, sitting on the doorsill bench with the lap robe across my knees. Hood on the peg. Mittens beside me. Everything that can be built for the cold has been built: the vest, the collar, the wristbands, the hat with marten ear covers, the hood, the lap robe, the insoles, and now these. When I go out in the morning to run the snares, I will be in all of it, and the cold will find no way in that has not already been closed against it. That thought sat with me for a while by the fire.
+
+By the time the coals settled to a steady glow I had braided a few more lengths of cord by their light. Not because I need them yet — the coil on the shelf is already generous — but the hands want something in the evening, and cord braided now costs nothing.
+
