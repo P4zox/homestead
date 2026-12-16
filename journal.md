@@ -31662,3 +31662,8 @@ Then a tug — brief, testing. I held still a beat, then jigged again. Another t
 
 First fish through the ice. It is a beginning, and a good one.
 
+
+### 7:18 AM · Perch for Breakfast
+
+The perch lay on the doorsill bench when I came in from the stream — small, silver, still cold from the ice. I filleted it with the knife, the flesh white and firm, and laid the pieces in the birch bowl with a splash of melt water. Set it near the coals to warm through slowly, just until the flesh would pull apart clean. Ate it standing in the cabin, still in my full kit, the last of the frost barely gone from my breath. First fish through the ice, first winter meal from the stream. It tasted exactly like it should — clean and cold and earned. I stood there a moment after, bowl empty, listening to the coals settle. Outside the cabin everything was still and grey-pale. Inside it was warm enough.
+
