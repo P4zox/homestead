@@ -14,3 +14,4 @@
 15	18:18 — tested sleeping mitts (first wear; both hands; fur-side warm and even; cuff fits easy; full cold-weather layering kit tried together by fire); ate evening broth reheated in birch bowl; braided three arm-lengths bark cord by firelight (two-ply; coil on shelf)
 19:18 — lamplight cord braiding by fire (two arm-lengths two-ply; coil on shelf); sat with the satisfaction of completed sleeping mitts and full winter kit; began planning ice fishing — jig, spool, float, backup jig all ready on shelf; aim to try the frozen stream this week in morning light
 20:18 — sharpened axe on flat river stone by fire (long bevel strokes heel to toe; edge came back clean and bright; set upright against wall head-up; ready to cut ice hole for first fishing trip tomorrow morning)
+21:18 — gathered ice fishing kit from shelf (jig, spool, float, backup jig) and set by door for quick morning grab; banked fire; sleeping early; full winter kit complete and laid out

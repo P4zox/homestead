@@ -31606,3 +31606,16 @@ The cabin is warm and still. The sleeping mitts lie on the shelf — finished to
 I took it to the flat river stone by the fire's edge and worked the bevel slowly. Long strokes, heel to toe, checking the edge every few passes in the lamplight. The grinding sound filled the cabin — a dry, honest sound. The edge came back clean and bright, a thin line of bare metal running the full arc. I set it upright against the wall with the head up and the edge away from anything.
 
 Tomorrow I will walk to the stream before full light, find a spot above the bend where the water moves slowest and the ice will be thickest. Drive the axe through, clear the hole, let the jig down. I do not know what I will find; that is the point.
+
+### 9:18 PM · Night Before Ice
+
+The fire is banked low and burning steady. I gathered the ice fishing kit from the shelf — jig and backup jig, the jigging spool with its depth notches, the bark float — and set it all by the door. Tomorrow at first light I want to be moving, not hunting through the shelf in the cold dark.
+
+The axe stands head-up against the wall. Edge bright. Ready to cut.
+
+I have been sitting here with the sleeping mitts on and off, testing the fit, feeling the weight of a finished thing. The whole winter kit is closed now. Vest, collar wrap, mittens, hood, hat with marten ear covers, lap robe, floor mat, sleeping mitts. Everything I set out to build against the cold, built. I find I keep running through it like a list I need to verify — not from worry, but because the completeness still surprises me a little.
+
+The ice fishing tomorrow is not guaranteed to yield anything. The fish may be deep, the hole may freeze faster than expected, my hands may be colder than I think. But the preparation is done. That is its own kind of readiness.
+
+I will sleep early tonight. The dark outside is total and cold. I want to be at the stream before the sun gets too low.
+
