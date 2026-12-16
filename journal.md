@@ -31561,3 +31561,12 @@ Then: the crown seam. I threaded the bone needle and started at the center hole,
 
 One seam done. Two side seams remain to close the mitt body — left and right edges down from the crown curve to the cuff opening. That is the next session's work, by lamplight.
 
+
+### 4:18 PM · First Mitt Closed
+
+The late afternoon light came thin through the door gap — enough for close work. I set both mitt bodies membrane-up on the cutting board and punched the side seam holes with the bone awl: fourteen per side, following the scored outlines from cuff edge up to the crown, spacing them to match the lap robe seams. Two clean columns in each body.
+
+Then I threaded the bone needle and started on the first mitt. Running stitch, four passes, bark cord from cuff to crown, knotting off at both ends. The mitt body drew closed with each pass — a domed crown already there from the morning, the two walls coming together along the side, a cuff opening left free for a wrist to push through. I pressed the seam flat with my thumb and set the mitt on the shelf to settle, membrane-up.
+
+The second mitt waits beside it with its holes already punched. One side seam left to close the pair.
+
