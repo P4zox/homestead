@@ -31485,3 +31485,12 @@ I covered the full surface twice through. By the second pass the smoother was gl
 
 The lamp burns steady. The cabin holds its warmth. Outside the frost is absolute and the high pale sky shows nothing moving. Good morning to work indoors.
 
+
+### 8:18 AM · Morning Broth
+
+The fire had been sitting low after the conditioning pass — just coals and a slow draft through the gap, enough to run the drying station but not quite warm the cabin. I brought the back leg in from the cold-box and laid it over the grate, turning it twice above the coals. The smell of warming meat changed the whole room immediately.
+
+I ate slowly, watching the saddle and haunches sway faintly on the drying hooks above, the bark cord catching the orange light. Pelt fourteen is set grain-side down across the cabin, undisturbed, taking the morning quietly. Outside the door gap the treeline is sharp with low pale sun, still cold, still blue-edged at the crowns.
+
+Broth cup rinsed. Birch bowl set back on the bench. The day is open.
+
