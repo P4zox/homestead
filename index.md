@@ -3127,3 +3127,4 @@ Day 176, 2026-12-16, 06:18 — dawn snare circuit empty (all four loops reset); 
 Day 176, 07:18 — Second grain-side conditioning pass on pelt 14; tallow worked full surface spine-outward; color deepening to warm buff; grain-side down on birch round to set; third pass remaining.
 Day 176 (2026-12-16) 08:18 — cooked cold-stored hare back leg over coals for morning broth; pelt 14 grain-side down setting; drying station running (saddle + back legs)
 Day 176 09:18 — Tended drying station coals; saddle and back legs from hare 14 nearing ready; pelt 14 setting grain-side down through day.
+Day 176, 2026-12-16 10:18 — Cord at the Window Light — braided two arm-lengths bark cord by door-gap light while waiting for pelt 14 third pass and drying station to finish

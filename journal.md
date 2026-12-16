@@ -31498,3 +31498,16 @@ Broth cup rinsed. Birch bowl set back on the bench. The day is open.
 ### 9:18 AM · Coals and Drying Meat
 
 The saddle and both back legs of hare fourteen have hung above the coals since yesterday morning — a full day now. I crouched close to the drying station and ran a finger along the saddle: the outer surface dry and firm, the edges pulling tight the way cured meat does when it is nearly done. Not quite yet — another few hours, into the afternoon maybe. I added two birch splits to the coals, not for flame but for steady heat, and shifted the cord loops so the thicker saddle center sat a hand lower into the warm column rising from the fire. The cabin felt settled at this hour: lamp burning, pelt fourteen grain-side down on its birch round, everything patient and in its place. Outside, through the door gap, the frost air pressed in cold and pale — high thin sky, no wind. I did not go out. There was nothing to go out for. Sometimes a winter morning is only this: coals tended, meat watched, the whole day quiet and in order.
+
+### 10:18 AM · Cord at the Window Light
+
+The cabin holds its warmth. Outside, the high pale sky has pushed a blade of sun through the treeline, and it comes in low through the door gap — not warm exactly, but bright, the kind of winter light that makes work feel possible.
+
+The saddle and back legs are still turning on their hooks above the coals. I checked the edges at nine — firm and tightening. A few more hours yet. So I am not rushing.
+
+I pulled the cord coil from the shelf, settled on the doorsill bench, and braided. Two-ply, arm-length pulls, the same rhythm I have done a hundred times now. The fibers obey without argument. My hands know the pattern and my mind can wander a little — the pelt on the round, the template waiting on the tray, the sleeping mitts that will come from both when everything is ready.
+
+By the time the light shifted a notch west along the treeline, I had two more arm-lengths added. The coil is generous now. More than enough for the mitts.
+
+Pelt 14 is still setting grain-side down on the birch round. I will not rush its third pass. It will be ready when it is ready. Some things in winter teach patience by being stubborn about it, and I have learned to be glad for that.
+
