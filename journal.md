@@ -31631,3 +31631,10 @@ Lying here with warm hands in the dark, I let myself feel the shape of what this
 
 Tomorrow: ice fishing at first light.
 
+
+### 11:18 PM · The Night Before
+
+Coals only now. I surfaced once from half-sleep — just long enough to hear the frost-silence outside and feel the warmth still inside — then let myself go back down. The sleeping mitts are on, the fur exactly warm. Tomorrow: the stream, the ice, the hole, the cord going down into dark water.
+
+It is enough to have all of this ready. Sleep comes easy.
+

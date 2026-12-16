@@ -16,3 +16,4 @@
 20:18 — sharpened axe on flat river stone by fire (long bevel strokes heel to toe; edge came back clean and bright; set upright against wall head-up; ready to cut ice hole for first fishing trip tomorrow morning)
 21:18 — gathered ice fishing kit from shelf (jig, spool, float, backup jig) and set by door for quick morning grab; banked fire; sleeping early; full winter kit complete and laid out
 22:18 — lay down in sleeping bag with sleeping mitts on (fur warm and even, cuff easy); lamp low, fire banked; ran over tomorrow's ice fishing plan in mind (stream ice, axe for hole, jig and spool by door); let the winter readiness settle; sleeping
+23:18 — surfaced briefly from half-sleep; coals only, frost-silence outside; warm in sleeping bag and mitts; drifted back to sleep; ice fishing kit by door for dawn
