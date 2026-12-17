@@ -31676,3 +31676,11 @@ I knelt in the snow to free it, reset the loop in the same tight gap, and carrie
 
 Fifteen pelts now, counting this one still fresh. I did not expect to need them all when I started, but winter has a way of making you glad for everything you laid by.
 
+
+### 9:18 AM · First Dry Scrape
+
+The morning's hurry has settled now. I came back in from the snare run with the pelt under one arm and the carcass under the other, and an hour later both are sorted — carcass on the drying hooks, skin stretched on the west wall frame. I've eaten. The fire is good.
+
+At the frame now, checking the pelt before it sets hard. The membrane side still holds a little give — not wet but not dry either. I work along the edges with the bone awl, clearing loose flaps where the membrane lifted during stretching, pressing the edges flat against the frame cord. There's a kind of quiet pleasure in this, the same as always: a small thing done right, done soon, before it gets harder. The pelt will need three full days on the frame before it's ready to work. This is only the first touch. But the first touch matters.
+
+Outside, full winter silence. The stream doesn't even murmur under its ice. I can hear the fire.

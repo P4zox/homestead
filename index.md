@@ -3144,3 +3144,4 @@ Day 176 · 2026-12-16 · 21:18 — Laid ice fishing kit by door for quick mornin
 2026-12-17 Day 177 06:18 — Walked to frozen stream at dawn; cut first ice hole with axe; set bark float and bone jig; caught one small perch; first fish through the ice.
 Day 177, 07:18 — Cooked and ate first ice-caught perch for breakfast; first winter meal from the stream.
 Day 177, 2026-12-17, 08:18 — Snare rounds; pinch-point loop caught hare (fifteenth); all four reset; hare dressed and hung on drying station; pelt on frame to dry.
+2026-12-17 Day 177 09:18 — first dry scrape on fresh hare pelt (fifteenth); frame edges cleared with bone awl, membrane pressed flat; pelt drying on west wall frame
