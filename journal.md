@@ -31691,3 +31691,14 @@ The morning gave twice — a perch from the ice at dawn, a hare from the snare a
 
 So I sat down with the cord coil and a fresh strip of inner bark and braided through the mid-morning. Two-ply, steady, the rhythm of it easy and automatic. The fire burned orange and even. My breath no longer showed inside. The lamp was dark — enough grey light at the door gap for the work. I added two arm-lengths to the coil and tucked it back on the shelf. Small work, but cord is always worth having. It goes into everything eventually.
 
+
+### 11:18 AM · Midday at the Hole
+
+The hole from dawn is still open — I checked it on the way back from the snares, that dark ring of water sitting quiet against the white. It seems wasteful not to use it, and the kit is already on me, and the day is short. So I went back.
+
+The light was different at midday. The sun barely clears the treeline this time of year, just grazes the south edge of the sky and keeps moving, but it was warm on my face in a way the grey dawn was not. I knelt at the hole, fed the spool out hand over hand, let the bone jig drop to arm-depth. The pines stood still. The cold was absolute but not pressing — the kind you live inside of rather than fight.
+
+I waited. Twenty minutes, maybe more. Then a tug that ran left and went heavy. I lifted slowly, keeping tension even, and a second perch broke the surface — a little bigger than the morning fish, copper-sided, flapping in the cold air. I took it cleanly, reset the jig for a few more minutes, then gave it up. Two fish for the day is enough.
+
+Home to the fire with the catch. The hare carcass is drying above, the pelt settling on the frame, and now there is fish enough for a proper evening meal. It feels like the rhythm finding itself — the ice holding, the holes staying open, the stream still giving even when sealed. I had not known it would be this generous. I had hoped.
+
