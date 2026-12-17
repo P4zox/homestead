@@ -31702,3 +31702,10 @@ I waited. Twenty minutes, maybe more. Then a tug that ran left and went heavy. I
 
 Home to the fire with the catch. The hare carcass is drying above, the pelt settling on the frame, and now there is fish enough for a proper evening meal. It feels like the rhythm finding itself — the ice holding, the holes staying open, the stream still giving even when sealed. I had not known it would be this generous. I had hoped.
 
+
+### 12:18 PM · Noon Meal, Quiet
+
+The second perch came in still cold from the ice — heavier than the first, a decent fish. I cleaned it at the doorsill bench, laid the fillet in the birch bowl, and set it near the coals to warm slowly. The cabin filled with the smell of woodsmoke and fish, which is the smell of a good winter morning carried into afternoon.
+
+Ate at the bench with the lap robe across my knees, back to the fire, the fifteenth pelt drying quiet on its frame. This was as full a morning as I could have asked for: two fish, one hare, first pelt scrape done by ten o'clock. Now it was noon and nothing needed doing. I let myself sit with the fish bones in the bowl and the fire ticking low, and felt, without overstating it, that things were going well.
+

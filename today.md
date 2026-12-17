@@ -5,3 +5,4 @@
 09:18 — first dry scrape on fresh pelt (fifteenth); worked along frame edges with bone awl, clearing lifted membrane flaps; pressed edges flat against cord; pelt settling into dry
 10:18 — braided cord by the fire; two arm-lengths two-ply added to coil; pelt (fifteenth) drying; mid-morning quiet after full early shift
 11:18 — returned to open ice hole for midday jigging session; second perch caught (larger than morning fish); two fish total for the day; home by midday
+12:18 — cooked and ate the second perch for noon meal; filleted at doorsill bench, warmed near coals; ate seated at bench with lap robe; fish bones in bowl; afternoon quiet
