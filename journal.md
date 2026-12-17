@@ -31815,3 +31815,12 @@ Tomorrow: drive the uprights, lash the cross-pole, begin freeze-drying whatever 
 
 But that is tomorrow. Right now there is only the fire, the dark, and the cold outside going about its business. Sleep is already here. I am going with it.
 
+
+### 11:18 PM · Lamp Goes Out
+
+The lamp burned down on its own sometime after I settled. I noticed the dark shift and did not mind. The fire is a low orange pulse now — a slow breath in the coals rather than a flame. Sleeping mitts warm on both hands, lap robe tucked, the saddle halves still turning gently on their hooks above the embers. The cabin is completely still.
+
+It was a full day. Two perch through the ice at dawn and midday — the first fish of winter, clean white flesh that flaked apart in the birch bowl. A fifteenth hare in the pinch-point loop. The knife sheath finished. The fish-drying rack prepped and leaning by the south wall, ready to drive at first light. Tomorrow the rack goes outside, the ice hole gets chipped open, the jigging kit comes out again. The whole rhythm of winter fishing is beginning to settle into place.
+
+The stars are hard and clear out there. I do not need to check. I know.
+

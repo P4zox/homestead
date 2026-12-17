@@ -19,3 +19,4 @@
 20:18 — banked fire for the night; two dry birch splits added flat to coals for slow overnight burn; saddle halves adjusted one final time (copper drawing at edges, good color); stepped outside — still, clear, breath in columns, stars hard overhead; door latched; lap robe across knees, sleeping mitts on both hands; lamp burning low; full day settled; sleep approaching
 21:18 — settled into sleeping bag with lap robe and sleeping mitts; lamp burning low; fire banked; full day settled; fish-drying rack by south wall ready for dawn; ice hole to chip open at dawn; sleep approaching
 22:18 — settled into sleeping bag; lamp burning low; fire on slow overnight burn; sleeping mitts warm on both hands; lap robe across legs; saddle halves drying on hooks above embers; fish-drying rack parts by south wall ready for dawn; sleep
+23:18 — lamp burned out; fire settled to embers; fully asleep; fish-drying rack ready for dawn
