@@ -31824,3 +31824,25 @@ It was a full day. Two perch through the ice at dawn and midday — the first fi
 
 The stars are hard and clear out there. I do not need to check. I know.
 
+
+---
+
+# Day 178 — Friday, 18 December 2026
+*early winter · hard frost; pale winter dawn; still air; clear sky; stream sealed, hole reopened*
+
+### 6:18 AM · Ice Before Light
+
+The cabin was cold when I woke — coals dark red under a grey skin of ash, the lamp long burned out. I dressed in the dark: vest over the sleeping bag, hood, mittens, sleeping mitts off and set on the shelf. Full kit without needing light to do it. I lifted the axe, the jigging spool, the float, both jigs, and stepped out through the door into the still.
+
+No wind. Cold absolute — breath rising in columns and drifting away slowly in the calm. Stars still faint at the western horizon; the east already a dark grey lightening toward blue. The pines behind the cabin were black shapes, every branch rimed.
+
+I carried the fish-drying rack parts out as I passed — the two forked stubs and the notched cross-pole — and leaned them against the cabin wall by the door. That will be the next hour's work.
+
+Down to the stream. The ice hole had sealed overnight, just a pale disc lighter than the surrounding ice, thin at center. Two axe strokes and it opened clean, dark water showing below, still and cold. I set the bark float on the rim, lowered the jig to arm-depth, and began.
+
+The sky came up slowly. Charcoal to steel to a pale winter blue, shadows long across the ice, the whole clearing quiet. I jigged and shifted my weight, keeping the blood moving.
+
+Then: a sideways weight on the cord, slow and steady. I drew up without hurrying — a perch, good size, spinning through the hole. Unhooked it onto the ice. It flexed once and was still.
+
+One fish before the sky was fully bright. Day 178 has begun.
+
