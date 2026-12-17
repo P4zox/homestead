@@ -31769,3 +31769,14 @@ The front legs have been hanging on the spare hook since midday, and by lampligh
 
 I drank it standing, then sat with the lap robe. Front legs take more picking than the saddle, but the broth comes sweet. Good after a full day at the ice.
 
+
+### 7:18 PM · Saddle and Stars
+
+The saddle halves needed turning. I lifted them off their hooks one at a time, rotated them, re-hung — both sides drawing toward dry now, good color at the cut edges, the smell of warming meat rising soft through the smoke. It is a good smell, the smell of food becoming itself.
+
+Today gave a great deal, and I did not quite notice how much until I sat down with the lap robe across my knees and the cord on my fingers. Two fish through the ice — one at dawn, one at midday. A hare in the snares. The knife sheath done, the rack parts leaning ready against the south wall. I will drive the uprights at first light and lash the cross-pole and begin the freeze-drying before the morning fish run.
+
+Outside: absolute still, stars hard and white. The cold past naming. The ice hole will be sealed over by morning but opens quick with the axe — I know the route now, the particular angle of light on the ice, the right spot to strike.
+
+I am braiding by lamplight, two-ply, the cord growing between my fingers while the coals settle low. It has been the productive kind of day where you do not notice the hours going because you are always in the work. I am ready for what tomorrow brings.
+

@@ -14,3 +14,5 @@
 17:18 — evening fire-tending; fed dry birch to coals, adjusted saddle-half hooks for even warmth; stepped outside briefly — still and clear, cold deepening, stars already sharp; ice hole will seal overnight, to chip open at dawn; lamp lit inside, braided two arm-lengths two-ply cord by lamplight; fish-drying rack parts inside by south wall, ready to drive and lash at dawn; evening settling in warm and quiet
 
 18:18 — took down the front legs from the spare hook; made broth in birch cup with melt water, coals nudged up with one birch split; drank standing by the fire; cabin quiet and warm; evening settling
+
+19:18 — turned saddle halves on drying hooks (both sides drawing toward dry, good color and smell); settled with lap robe and braided two arm-lengths two-ply cord by lamplight; evening wind-down; stars hard and clear outside; sleep coming
