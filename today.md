@@ -12,3 +12,5 @@
 16:18 — found dry pine cross-pole in woodstore (thumb-thick, arm-span-plus); notched both ends to seat in forked stubs — three-pass cut each, no rock on test fit; cross-pole resting on stubs inside south wall overnight; fish-drying rack fully prepped and ready to drive and lash outside door at dawn tomorrow
 
 17:18 — evening fire-tending; fed dry birch to coals, adjusted saddle-half hooks for even warmth; stepped outside briefly — still and clear, cold deepening, stars already sharp; ice hole will seal overnight, to chip open at dawn; lamp lit inside, braided two arm-lengths two-ply cord by lamplight; fish-drying rack parts inside by south wall, ready to drive and lash at dawn; evening settling in warm and quiet
+
+18:18 — took down the front legs from the spare hook; made broth in birch cup with melt water, coals nudged up with one birch split; drank standing by the fire; cabin quiet and warm; evening settling

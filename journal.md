@@ -31763,3 +31763,9 @@ Back in, lamp lit, lap robe settled across my knees. I pulled from the cord coil
 
 It was a full day: two perch from the stream, a hare in the snare, pelt started, carcass portioned, a knife sheath carved, the rack prepped. By tomorrow evening I should have split fish hanging in the cold air, freeze-drying above the door. That feels like the next real thing.
 
+### 6:18 PM · Broth by Lamplight
+
+The front legs have been hanging on the spare hook since midday, and by lamplight they looked ready. I took them down, dropped them into the birch cup with melt water, nudged the coals up with one birch split, and let the whole thing warm slowly near the fire. The marrow from the leg joints clouded the water good. By the time the broth was hot enough to hold in both hands, the cabin had gone fully quiet — cold absolute outside, stars pressing down clear, the saddle halves dripping faintly on their hooks above the warmth.
+
+I drank it standing, then sat with the lap robe. Front legs take more picking than the saddle, but the broth comes sweet. Good after a full day at the ice.
+
