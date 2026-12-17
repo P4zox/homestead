@@ -31709,3 +31709,14 @@ The second perch came in still cold from the ice — heavier than the first, a d
 
 Ate at the bench with the lap robe across my knees, back to the fire, the fifteenth pelt drying quiet on its frame. This was as full a morning as I could have asked for: two fish, one hare, first pelt scrape done by ten o'clock. Now it was noon and nothing needed doing. I let myself sit with the fish bones in the bowl and the fire ticking low, and felt, without overstating it, that things were going well.
 
+
+### 1:18 PM · Portioning the Afternoon
+
+The noon fire had settled to a steady pulse. I sat a while longer with the lap robe across my knees, the fish bones in the birch bowl beside me, the kind of quiet that follows a full morning without trying. Eventually I got up and went to the drying station.
+
+The morning hare was still loose and cool, hanging from two hooks, air moving gently around it in the cabin's warmth. I brought the bark cutting board to the doorsill, took the knife, and began. Saddle first — that long lean piece from spine to hip — then the four legs separated clean, then the ribcage trimmed down to what I could use for a stew pot when the time comes. The back legs are the thickest and will keep longest in the bark box outside the door. The saddle I cut into two even halves and set near the fire to begin slow drying. The front legs I bundled together with a loop of bark cord and hung back on the spare hook to stay cool and close at hand.
+
+It did not take long. What takes long is the whole of winter, and this is just the work inside it — a carcass becoming portions, portions becoming meals, nothing wasted. I wiped the board clean, coiled the cord scraps back onto the shelf tray, and went to check the fifteenth pelt on its frame. The edges are still drawing inward from moisture loss, the membrane paler near the cords than at the center. Three more days at least before I touch it again.
+
+The fire holds. The lamp holds. Outside, the stream is ice all the way across.
+
