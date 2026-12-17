@@ -31740,3 +31740,16 @@ The plan is nothing elaborate. Two uprights, a notched cross-pole lashed between
 
 The forks look right. I turn one over in the lamplight, test the width with my palm. Tomorrow.
 
+
+### 4:18 PM · Cross-Pole Notched
+
+The forked stubs leaned against the south wall all afternoon while I turned other things over in my mind. By four o'clock the winter light had gone pale and flat — maybe an hour of usable grey left before dark seals the clearing — and I decided to use it.
+
+Went into the woodstore and ran my hands along the branch stack until I found what I wanted: a length of dry pine, thumb-thick, arm-span-plus a hand, straight enough to trust. Brought it inside and sat by the door gap with the knife.
+
+Notching the cross-pole ends is careful work — you want the notch deep enough to seat in the fork without rocking, but not so deep it splits the pole. I cut each end in three passes: a stop cut angled down from outside, two clearing cuts from either side, the wedge of wood tapping free. Then pressed each notch into the waiting forks to test the seat. Both ends side-to-side, no rock. Good.
+
+The cross-pole is resting on the south wall stubs now, seated in the forks exactly as it will hang outside. Tomorrow morning I will drive the uprights into the frozen ground outside the door — the axe will work the holes — lash them tight, then run the cross-pole through. With saddle halves still slow-curing above the fire, the outdoor rack will keep up with the fish as the ice fishing keeps yielding.
+
+One piece at a time. Everything ready by lamplight.
+

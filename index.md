@@ -3151,3 +3151,4 @@ Day 177, 12:18 — Noon Meal, Quiet — second perch cooked for midday meal; bot
 Day 177, 13:18 — portioned morning hare carcass; saddle halves to slow-dry, back legs to cold box, front legs on spare hook
 Day 177 14:18 — bark knife sheath made from inner bark offcut; laced, tallow-rubbed; on shelf beside jigging spool
 Day 177, 15:18 — sorted woodstore for two forked birch stubs to build a small fish-drying rack; uprights selected and brought inside before dark
+Day 177, 16:18 — Found dry pine cross-pole in woodstore; notched both ends to seat in forked stubs; fish-drying rack components complete and ready to drive outside at dawn tomorrow.
