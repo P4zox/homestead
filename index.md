@@ -3156,3 +3156,4 @@ Day 177 (2026-12-17) 17:18 — Evening fire-tending; saddle halves adjusted on h
 Day 177 18:18 — Broth by Lamplight — cooked hare front legs into evening broth; ate by the fire; cabin warm and quiet; saddle drying, pelt drying, rack ready for dawn
 Day 177 | 2026-12-17 19:18 | Turned saddle halves on drying hooks; braided cord by lamplight; evening wind-down before sleep
 Day 177 20:18 — coals banked for the night; two birch splits added for slow overnight burn; door latched; lap robe and sleeping mitts on; lamp low; sleep approaching after full day (two perch, one hare, fish-drying rack prepped)
+Day 177, 21:18 — Settled into sleeping bag with lap robe and sleeping mitts; dim lamplight and banked fire; reflected on full day — two fish, fifteenth pelt, fish-drying rack ready by south wall for dawn

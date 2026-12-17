@@ -31789,3 +31789,18 @@ I added two dry birch splits to the coals and laid them flat so they'll catch sl
 
 Back inside, door latched, lap robe drawn across my knees and sleeping mitts fitted over both hands. Tomorrow: chip the ice hole at dawn, drive the drying rack uprights outside the door, hang the fish to freeze-dry, check the fifteenth pelt. Tonight there is nothing left to do but let the dark hours pass. The lamp flickers very slightly in the still air. I am warm, full, and ready for sleep.
 
+
+### 9:18 PM · Into the Sleeping Bag
+
+The lamp is burning low — just enough amber to see the walls clearly, the pelts on their south wall pegs, the fish-drying rack parts leaned neat against the south corner, the cord coil on its shelf. Behind the bark chinking, the fire is a slow glow; the two birch splits I laid flat at eight will hold through the night.
+
+I have slid into the sleeping bag with the lap robe pulled across my legs and the sleeping mitts on both hands. That is new comfort. A few weeks ago I would have lain still and hoped the cold stayed back. Now there are layers between me and the dark.
+
+Today was a full one. First real ice hole at dawn, two fish jigged through it. Fifteenth hare in the pinch-point loop. The drying station worked all afternoon, saddle halves slow-browning above the heat. The fish-drying rack is prepped by the south wall — forked stubs and cross-pole fitted — waiting only to be driven into the frozen ground at first light.
+
+It is the kind of day where everything works as it is supposed to. That is rare enough to notice.
+
+The cabin is warm. I checked the stars through the door earlier — sharp and still, no wind at all. The ice hole will seal overnight, as it did last night. I will chip it open at dawn, same as today.
+
+I am letting my eyes close.
+
