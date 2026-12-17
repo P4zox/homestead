@@ -31846,3 +31846,7 @@ Then: a sideways weight on the cord, slow and steady. I drew up without hurrying
 
 One fish before the sky was fully bright. Day 178 has begun.
 
+### 7:18 AM · Drying Rack Raised
+
+The ground at the south wall is frozen hard as stone, so I chipped two shallow starter holes with the axe poll before the forked stubs would stand. Once seated, I packed them with ice-chips and a little loose soil and stamped it down until nothing shifted. The notched cross-pole dropped into both forks and I lashed each end with bark cord, three turns and a lark's-head, pulled tight with my teeth through the mitten. I leaned on it with my full weight and it held. Tomorrow the perch can hang here in the cold, dry wind. My breath stood in the air the whole time, and the morning light was pale gold on the frost. Good work for a bitter hour.
+

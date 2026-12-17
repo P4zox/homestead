@@ -1,2 +1,3 @@
 # today.md — today's actions, in detail (cleared each new morning)
 06:18 — chipped ice hole open at dawn (two axe strokes through sealed-over skin from overnight); jigged at first light in full kit; caught one perch (good size) before sky fully bright; fish on ice bank beside hole; fish-drying rack parts (two forked stubs + notched cross-pole) carried out and leaned against cabin wall by door, ready to drive and lash next tick
+07:18 — drove the two forked stubs into starter holes chipped in frozen ground by south wall, packed with ice-chips and soil; seated notched cross-pole in forks, lashed both ends with bark cord (three turns, lark's-head); load-tested, solid. Fish-drying rack COMPLETE.

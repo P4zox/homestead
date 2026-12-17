@@ -3160,3 +3160,4 @@ Day 177, 21:18 — Settled into sleeping bag with lap robe and sleeping mitts; d
 2026-12-17 Day 177 22:18 — settled into sleeping bag; fire banked on slow overnight burn; sleeping mitts and lap robe; saddle halves drying on hooks; fish-drying rack parts by south wall ready for dawn
 Day 177, 2026-12-17 23:18 — Lamp goes out; fire on embers; asleep; fish-drying rack ready for dawn; fifteenth pelt drying.
 2026-12-18 (Day 178, 06:18) — Chipped ice hole open at dawn; caught first morning perch of Day 178 before full light; fish-drying rack parts carried out and ready to build.
+2026-12-18 07:18 Day 178 — Drying Rack Raised: drove fish-drying rack stubs, lashed cross-pole.
