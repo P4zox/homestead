@@ -3152,3 +3152,4 @@ Day 177, 13:18 — portioned morning hare carcass; saddle halves to slow-dry, ba
 Day 177 14:18 — bark knife sheath made from inner bark offcut; laced, tallow-rubbed; on shelf beside jigging spool
 Day 177, 15:18 — sorted woodstore for two forked birch stubs to build a small fish-drying rack; uprights selected and brought inside before dark
 Day 177, 16:18 — Found dry pine cross-pole in woodstore; notched both ends to seat in forked stubs; fish-drying rack components complete and ready to drive outside at dawn tomorrow.
+Day 177 (2026-12-17) 17:18 — Evening fire-tending; saddle halves adjusted on hooks; cord braided by lamplight; fish-drying rack ready for dawn

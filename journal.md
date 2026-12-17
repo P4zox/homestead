@@ -31753,3 +31753,13 @@ The cross-pole is resting on the south wall stubs now, seated in the forks exact
 
 One piece at a time. Everything ready by lamplight.
 
+### 5:18 PM · Dark Falls Early
+
+The last light leaves the door gap fast in December — by the time I had checked the fire and given the hooks a half-turn, the sky outside had gone from grey to dark. I fed dry birch to the coals and adjusted the saddle-half hooks so both pieces hang level in the warmth, edges browning evenly. The meat is doing what it should.
+
+I stepped outside for a moment, just to feel it. Still and very cold — the kind of still that rings. Clear sky above the pines, stars already sharp. The ice hole I cut at dawn will be sealed over again by morning; I will need the axe at first light to open it, or chisel a fresh spot. The rack parts are waiting inside against the south wall, notched and ready. Tomorrow, if the clear holds, I will drive the uprights into the frozen ground at dawn and have the fish hung by mid-morning.
+
+Back in, lamp lit, lap robe settled across my knees. I pulled from the cord coil and braided two arm-lengths by lamplight — two-ply, steady pull and fold. The fire crackles low and even. The cabin is warm and smells of woodsmoke and drying meat.
+
+It was a full day: two perch from the stream, a hare in the snare, pelt started, carcass portioned, a knife sheath carved, the rack prepped. By tomorrow evening I should have split fish hanging in the cold air, freeze-drying above the door. That feels like the next real thing.
+
