@@ -31667,3 +31667,12 @@ First fish through the ice. It is a beginning, and a good one.
 
 The perch lay on the doorsill bench when I came in from the stream — small, silver, still cold from the ice. I filleted it with the knife, the flesh white and firm, and laid the pieces in the birch bowl with a splash of melt water. Set it near the coals to warm through slowly, just until the flesh would pull apart clean. Ate it standing in the cabin, still in my full kit, the last of the frost barely gone from my breath. First fish through the ice, first winter meal from the stream. It tasted exactly like it should — clean and cold and earned. I stood there a moment after, bowl empty, listening to the coals settle. Outside the cabin everything was still and grey-pale. Inside it was warm enough.
 
+
+### 8:18 AM · Morning Rounds
+
+The perch breakfast was barely settled when I pulled the mittens on and went back out for snare rounds. Full kit — vest, hood, mittens, insoles in the boots — but the cold still found the crease at my wrists where the cuffs meet the mittens. Worth it. The two loops behind the deadfall were untouched, loops hanging clean and undisturbed. The stream bank one had frost on the cord but the set was still right; I adjusted the angle with a finger and left it. The pinch-point loop — the one between the blown-down trunks east of the birch cluster, the same loop that caught two days ago — had another hare in it, the cord taut and still through the stiff morning air.
+
+I knelt in the snow to free it, reset the loop in the same tight gap, and carried the hare back over my shoulder. Quick work at the doorsill bench — cleaner than the first times, the knife finding the right angles without having to think. The carcass went up on the drying station hooks over the fire warmth. The pelt I stretched on the drying frame by the west wall and lashed with cord, membrane-side out, to dry through the day.
+
+Fifteen pelts now, counting this one still fresh. I did not expect to need them all when I started, but winter has a way of making you glad for everything you laid by.
+
