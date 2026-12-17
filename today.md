@@ -7,3 +7,4 @@
 11:18 — returned to open ice hole for midday jigging session; second perch caught (larger than morning fish); two fish total for the day; home by midday
 12:18 — cooked and ate the second perch for noon meal; filleted at doorsill bench, warmed near coals; ate seated at bench with lap robe; fish bones in bowl; afternoon quiet
 13:18 — portioned the morning hare carcass; saddle cut into two halves slow-drying on hooks above fire; back legs added to bark box cold storage outside door; front legs bundled and re-hung on spare hook; fifteenth pelt checked — edges still drawing in, membrane pale near cords; three more days before conditioning
+14:18 — crafted bark knife sheath from inner bark offcut; folded to knife length, spine laced with bark cord running stitch, knotted both ends, exterior tallow-rubbed; blade seats clean one-handed; set on shelf beside jigging spool

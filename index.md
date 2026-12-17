@@ -3149,3 +3149,4 @@ Day 177, 2026-12-17, 10:18 — Cord braided by fire mid-morning; morning yield: 
 Day 177, 11:18 — returned to open ice hole; second perch caught; two fish for the day; home by midday
 Day 177, 12:18 — Noon Meal, Quiet — second perch cooked for midday meal; both perch eaten; hare carcass hanging; pelt drying; full morning complete
 Day 177, 13:18 — portioned morning hare carcass; saddle halves to slow-dry, back legs to cold box, front legs on spare hook
+Day 177 14:18 — bark knife sheath made from inner bark offcut; laced, tallow-rubbed; on shelf beside jigging spool

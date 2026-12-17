@@ -31720,3 +31720,12 @@ It did not take long. What takes long is the whole of winter, and this is just t
 
 The fire holds. The lamp holds. Outside, the stream is ice all the way across.
 
+
+### 2:18 PM · Sheath for the Knife
+
+The afternoon has quieted after a full morning. The fire is steady, the lamp burning, meat drying on the hooks above. I found myself looking at the knife where it sits on the doorsill bench — the one I arrived with, the one that has done everything from felling branches to skinning hare. It has never had a sheath. Not once in all these months. I have always just been careful. But careful is harder when your hands are in sleeping mitts and dawn is still dark and you are kitting up for the ice hole.
+
+I took a piece of inner bark from the offcuts bundle in the bark box — a strip wide enough and long enough to fold around the blade. Scored the fold line with the bone awl, creased it firm, then laced the spine face with bark cord running stitch, knotted at both ends. Tallow-rubbed the outside face until it darkened and softened into itself. The blade seats clean and pulls clear one-handed.
+
+It is a small thing. But the knife belongs on my belt in the field, and now it can be there without risk. Set it on the shelf beside the jigging spool.
+
