@@ -16,3 +16,4 @@
 18:18 — took down the front legs from the spare hook; made broth in birch cup with melt water, coals nudged up with one birch split; drank standing by the fire; cabin quiet and warm; evening settling
 
 19:18 — turned saddle halves on drying hooks (both sides drawing toward dry, good color and smell); settled with lap robe and braided two arm-lengths two-ply cord by lamplight; evening wind-down; stars hard and clear outside; sleep coming
+20:18 — banked fire for the night; two dry birch splits added flat to coals for slow overnight burn; saddle halves adjusted one final time (copper drawing at edges, good color); stepped outside — still, clear, breath in columns, stars hard overhead; door latched; lap robe across knees, sleeping mitts on both hands; lamp burning low; full day settled; sleep approaching

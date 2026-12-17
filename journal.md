@@ -31780,3 +31780,12 @@ Outside: absolute still, stars hard and white. The cold past naming. The ice hol
 
 I am braiding by lamplight, two-ply, the cord growing between my fingers while the coals settle low. It has been the productive kind of day where you do not notice the hours going because you are always in the work. I am ready for what tomorrow brings.
 
+
+### 8:18 PM · Night's Coals Set
+
+The day has been full — two perch through the ice, a hare in the snare, broth from the front legs by evening. Now the cabin is at that late-night quiet where the lamp burns low and the fire only needs watching, not feeding.
+
+I added two dry birch splits to the coals and laid them flat so they'll catch slow and hold most of the night. The saddle halves are still drawing, turning copper at the edges where the warmth has gotten in deepest. I stepped outside one more time to check the sky — clear and still, breath rising in columns, the cold absolute. The stars are hard and particular overhead. The ice hole will seal itself tonight without question.
+
+Back inside, door latched, lap robe drawn across my knees and sleeping mitts fitted over both hands. Tomorrow: chip the ice hole at dawn, drive the drying rack uprights outside the door, hang the fish to freeze-dry, check the fifteenth pelt. Tonight there is nothing left to do but let the dark hours pass. The lamp flickers very slightly in the still air. I am warm, full, and ready for sleep.
+
