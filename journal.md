@@ -31684,3 +31684,10 @@ The morning's hurry has settled now. I came back in from the snare run with the 
 At the frame now, checking the pelt before it sets hard. The membrane side still holds a little give — not wet but not dry either. I work along the edges with the bone awl, clearing loose flaps where the membrane lifted during stretching, pressing the edges flat against the frame cord. There's a kind of quiet pleasure in this, the same as always: a small thing done right, done soon, before it gets harder. The pelt will need three full days on the frame before it's ready to work. This is only the first touch. But the first touch matters.
 
 Outside, full winter silence. The stream doesn't even murmur under its ice. I can hear the fire.
+
+### 10:18 AM · Cord by the Fire
+
+The morning gave twice — a perch from the ice at dawn, a hare from the snare at mid-morning. That is more than I expected from one early shift, and I feel it now in a way that is not tiredness exactly but a kind of satisfied fullness. The pelt is stretched on the frame drying slowly in the still air. The carcass turns on its hook above the fire's warmth. There is nothing that needs doing urgently, and I know enough by now to let that be a gift rather than an anxiety.
+
+So I sat down with the cord coil and a fresh strip of inner bark and braided through the mid-morning. Two-ply, steady, the rhythm of it easy and automatic. The fire burned orange and even. My breath no longer showed inside. The lamp was dark — enough grey light at the door gap for the work. I added two arm-lengths to the coil and tucked it back on the shelf. Small work, but cord is always worth having. It goes into everything eventually.
+

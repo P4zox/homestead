@@ -3,3 +3,4 @@
 07:18 — cooked and ate the morning perch; filleted at the doorsill bench, laid in birch bowl with melt water, warmed near coals; flesh white and clean, flaked apart easily; first winter meal from the stream; ate standing in full kit by the fire
 08:18 — snare rounds; found hare in pinch-point loop (fifteenth pelt); all four loops reset and active; hare dressed at doorsill bench; carcass hung on drying station; pelt stretched on frame by west wall
 09:18 — first dry scrape on fresh pelt (fifteenth); worked along frame edges with bone awl, clearing lifted membrane flaps; pressed edges flat against cord; pelt settling into dry
+10:18 — braided cord by the fire; two arm-lengths two-ply added to coil; pelt (fifteenth) drying; mid-morning quiet after full early shift
