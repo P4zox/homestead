@@ -31729,3 +31729,14 @@ I took a piece of inner bark from the offcuts bundle in the bark box — a strip
 
 It is a small thing. But the knife belongs on my belt in the field, and now it can be there without risk. Set it on the shelf beside the jigging spool.
 
+
+### 3:18 PM · Before Dark Closes
+
+The knife sheath is on the shelf, the saddle halves still above the fire, and there is maybe an hour of usable light left. I have been thinking about the ice hole — open now, proven, two fish already today — and what it means to actually rely on it through the rest of winter. The fish are small but real. If I catch more than I can eat in a day, I need somewhere to put them.
+
+Before the grey goes entirely, I step out to the woodstore and work through the branch stack at the far end. I want forked pieces — Y-shaped birch stubs with the fork wide enough to hold a cross-pole, short enough to drive into the frozen ground just outside the door. I find two good ones, bark already stripped from the drying, forks at a useful angle. I bring them inside and lean them against the south wall near the lamp to look them over.
+
+The plan is nothing elaborate. Two uprights, a notched cross-pole lashed between, fish split along the spine and draped open to freeze-dry in the winter air. The cold does the work; it has done it for other things already. If I can build it tomorrow, any fish I do not eat fresh can go on the rack while they are still cold from the stream.
+
+The forks look right. I turn one over in the lamplight, test the width with my palm. Tomorrow.
+
