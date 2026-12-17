@@ -31804,3 +31804,14 @@ The cabin is warm. I checked the stars through the door earlier — sharp and st
 
 I am letting my eyes close.
 
+
+### 10:18 PM · Into Sleep
+
+The fire has found its slow level. I can hear it from here — not crackling, just settling, a low steady tick of dry birch giving its last warmth. The saddle halves are still on their hooks above it. The rack parts lean against the south wall. The ice hole has sealed over by now — I will chip it open at first light.
+
+My hands are warm inside the sleeping mitts. The lap robe sits heavy and right across my legs. The lamp is burning low enough that the upper walls have gone dark, just a small pool of light near the door, then nothing.
+
+Tomorrow: drive the uprights, lash the cross-pole, begin freeze-drying whatever comes off the lines. If the perch keep coming, I will have a dry store before the month turns. The fifteenth pelt waits on the frame, three days from conditioning.
+
+But that is tomorrow. Right now there is only the fire, the dark, and the cold outside going about its business. Sleep is already here. I am going with it.
+
