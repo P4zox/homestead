@@ -7,3 +7,4 @@
 11:18 — cleared skin from ice hole, jigged at third depth notch with bone jig in full kit; caught one small perch; left on ice bank to clean next tick; morning perch on rack frozen stiff
 12:18 — cleaned the small perch (gutted, scaled, spine cut), rinsed in ice hole; hung on fish-drying rack beside the morning perch to frost-dry. No events today.
 13:18 — took saddle halves down from hooks; dark, firm, bend without cracking; cut and ate a thin strip; rest wrapped in bark and stowed on shelf. Perch on rack frozen stiff.
+14:18 — split an armful of dry birch from the woodstore into finger-thick kindling at the block; restocked kindling bundle by hearth. No events.

@@ -3167,3 +3167,4 @@ Day 177, 2026-12-17 23:18 — Lamp goes out; fire on embers; asleep; fish-drying
 2026-12-18 11:18 — Day 178: midday jig at the ice hole; one small perch caught, left to cool for cleaning.
 - Day 178 (2026-12-18): 12:18 cleaned small perch, hung on rack beside morning perch.
 2026-12-18 (Day 178) 13:18 — Dried Meat: tested saddle halves, ready; ate a strip, rest wrapped on shelf.
+Day 178 (2026-12-18) 14:18 — split dry birch into kindling at the block; kindling bundle restocked by hearth.

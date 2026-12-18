@@ -31874,3 +31874,7 @@ The small perch had stiffened on the ice bank, so I carried it to the doorsill a
 
 I took the saddle halves down from the hooks above the embers. They have gone dark and firm, the surface tacky-dry, and they bend without cracking. I cut a thin strip with the knife, and it was chewy and smoky with a deep salt-less savour. It was good, and I ate it standing by the fire. The rest I wrapped in bark and set on the shelf for the cold evening. The perch on the rack outside are frozen stiff and fine. Midday is quiet, and I am warm and fed.
 
+### 2:18 PM · Kindling by Daylight
+
+The afternoon light is thin and low, but it is enough. I carried an armful of dry birch from the woodstore to the chopping block and split it down to finger-thick kindling, the bark curling off in papery rolls. The axe rang in the still air and my breath hung over each stroke. I stacked the pieces in the dry kindling bundle by the hearth, enough for several cold mornings. No events today, nothing owed to anyone. The perch on the rack are stiff as boards, the snares wait, the fire is banked. It is a plain, good hour.
+
