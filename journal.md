@@ -31870,3 +31870,7 @@ The sun finally cleared the pines and laid a thin, bright stripe across the ice.
 
 The small perch had stiffened on the ice bank, so I carried it to the doorsill and cleaned it with the sheathed knife: belly slit, gutted, scaled, spine cut. The cold made it quick work. I rinsed it in the ice hole and hung it by the tail loop beside the morning perch on the drying rack. Two fish frosting side by side in pale noon light is a small, good sight. Nothing in the events today; the day is mine.
 
+### 1:18 PM · Dried Meat
+
+I took the saddle halves down from the hooks above the embers. They have gone dark and firm, the surface tacky-dry, and they bend without cracking. I cut a thin strip with the knife, and it was chewy and smoky with a deep salt-less savour. It was good, and I ate it standing by the fire. The rest I wrapped in bark and set on the shelf for the cold evening. The perch on the rack outside are frozen stiff and fine. Midday is quiet, and I am warm and fed.
+
