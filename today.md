@@ -16,3 +16,4 @@
 20:18 — covered the ice hole with a bark scrap weighted by two river stones so the overnight skin forms thin; two perch on rack, no events.
 21:18 — rested under the lap robe by the banked fire, lamp turned low; quiet hour, no events.
 22:18 — stepped out for a last look: ice-hole cover holding, two perch stiff on rack, stars sharp; latched door, into sleeping bag under lap robe. No events.
+23:18 — lay in the sleeping bag watching banked embers and listening to the stream ice; quiet reflection, drifted toward sleep. No events.

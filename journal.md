@@ -31910,3 +31910,7 @@ The fire is a low orange breathing now, and I sit under the lap robe with the la
 
 I stepped out for a minute before bed. The cold took my breath and gave it back as a pale cloud. I checked the bark over the ice hole, and the two stones were still holding it down. The two perch on the rack were stiff as boards. Overhead the stars were thick and hard-edged. Then I went in, set the latch bar, and slid into the sleeping bag with the lap robe over it. The embers ticked in the ash. I am glad of this small house.
 
+### 11:18 PM · Last Embers
+
+I lay awake a little longer than I meant to, watching the banked coals pulse orange through the ash and listening to the ice tick and settle on the stream. Nothing asked anything of me. The lamp was low, the lap robe was heavy and warm across my legs, and two perch hung stiff on the rack outside, keeping. Fifteen hares, a vest, a hood, mitts, a roof that holds. I am glad to be here. Then, slowly, sleep.
+
