@@ -31882,3 +31882,7 @@ The afternoon light is thin and low, but it is enough. I carried an armful of dr
 
 The light is already leaning long and gold-grey across the frost. I sat on the doorsill bench with the axe across my knees and a flat river stone from the shelf, and worked the edge in slow circles, wet with a little meltwater from the ice hole. The two strokes at dawn through the sealed ice dulled it more than I realised. A thumb across the bevel now catches. It is a quiet job, and the stone-on-steel hiss is good company. The perch on the rack are frozen stiff, the fire is banked, and I feel ready for whatever the cold brings next.
 
+### 4:18 PM · Late Light Jigging
+
+The light was already going amber on the ice when I cleared the skin from the hole and let the bone jig down to the second notch. Patience, mostly. One perch came up after a long quiet while, bright and heavy for its size. I cleaned it on the bank, rinsed it in the hole, and hung it on the rack beside the others. Three fish frost-drying now, stiff as boards. No events today. My hands stayed warm in the mittens, and I was glad of that.
+

@@ -9,3 +9,4 @@
 13:18 — took saddle halves down from hooks; dark, firm, bend without cracking; cut and ate a thin strip; rest wrapped in bark and stowed on shelf. Perch on rack frozen stiff.
 14:18 — split an armful of dry birch from the woodstore into finger-thick kindling at the block; restocked kindling bundle by hearth. No events.
 15:18 — sat at doorsill bench and honed the axe edge on a flat river stone with meltwater; edge bites clean again. Perch on rack frozen stiff; fire banked. No events.
+16:18 — cleared ice hole skin, jigged at second notch with bone jig in full kit; caught one perch; cleaned, rinsed, hung on fish-drying rack beside the others (three now frost-drying). No events.
