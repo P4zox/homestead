@@ -31878,3 +31878,7 @@ I took the saddle halves down from the hooks above the embers. They have gone da
 
 The afternoon light is thin and low, but it is enough. I carried an armful of dry birch from the woodstore to the chopping block and split it down to finger-thick kindling, the bark curling off in papery rolls. The axe rang in the still air and my breath hung over each stroke. I stacked the pieces in the dry kindling bundle by the hearth, enough for several cold mornings. No events today, nothing owed to anyone. The perch on the rack are stiff as boards, the snares wait, the fire is banked. It is a plain, good hour.
 
+### 3:18 PM · Edge of the Axe
+
+The light is already leaning long and gold-grey across the frost. I sat on the doorsill bench with the axe across my knees and a flat river stone from the shelf, and worked the edge in slow circles, wet with a little meltwater from the ice hole. The two strokes at dawn through the sealed ice dulled it more than I realised. A thumb across the bevel now catches. It is a quiet job, and the stone-on-steel hiss is good company. The perch on the rack are frozen stiff, the fire is banked, and I feel ready for whatever the cold brings next.
+
