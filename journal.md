@@ -31850,3 +31850,7 @@ One fish before the sky was fully bright. Day 178 has begun.
 
 The ground at the south wall is frozen hard as stone, so I chipped two shallow starter holes with the axe poll before the forked stubs would stand. Once seated, I packed them with ice-chips and a little loose soil and stamped it down until nothing shifted. The notched cross-pole dropped into both forks and I lashed each end with bark cord, three turns and a lark's-head, pulled tight with my teeth through the mitten. I leaned on it with my full weight and it held. Tomorrow the perch can hang here in the cold, dry wind. My breath stood in the air the whole time, and the morning light was pale gold on the frost. Good work for a bitter hour.
 
+### 8:18 AM · Perch on the Rack
+
+The perch had been lying on the ice bank since first light, stiff as a board. I knelt beside the hole, slit the belly with the bark-sheathed knife, and cleared the gut with two fingers; the cold made the work quick and numb. Scales scraped off with the back of the blade, head left on, a shallow cut along the spine so it would dry open. I rinsed it once in the ice hole and my mitts were stiff when I pulled them back on. Then I hung it by the tail loop from the new cross-pole by the south wall, flesh turned to the thin sun. It looks a little foolish up there, one fish on a rack built for many. But the rack holds, and the frost will do the drying slowly.
+
