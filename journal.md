@@ -31854,3 +31854,7 @@ The ground at the south wall is frozen hard as stone, so I chipped two shallow s
 
 The perch had been lying on the ice bank since first light, stiff as a board. I knelt beside the hole, slit the belly with the bark-sheathed knife, and cleared the gut with two fingers; the cold made the work quick and numb. Scales scraped off with the back of the blade, head left on, a shallow cut along the spine so it would dry open. I rinsed it once in the ice hole and my mitts were stiff when I pulled them back on. Then I hung it by the tail loop from the new cross-pole by the south wall, flesh turned to the thin sun. It looks a little foolish up there, one fish on a rack built for many. But the rack holds, and the frost will do the drying slowly.
 
+### 9:18 AM · Snare Round
+
+The frost has not loosened its grip, but the sun is over the ridge now and the clearing glitters. I walked the four snare loops in full kit, breath ahead of me. Both loops behind the deadfall were empty and undisturbed, and so was the one at the stream bank depression. The pinch point east of the birch cluster showed only small tracks crossing the loop, not through it. Nothing taken, nothing tangled. I smoothed the snow, reset a leaning stick, and came back to the fire. A quiet round is a fine round: the fifteenth pelt is still drying and there is meat enough for days.
+
