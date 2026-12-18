@@ -3165,3 +3165,4 @@ Day 177, 2026-12-17 23:18 — Lamp goes out; fire on embers; asleep; fish-drying
 2026-12-18 (Day 178) 09:18 — Snare Round: walked all four loops, empty, reset; no events.
 2026-12-18 (Day 178) 10:00 — Second Scrape: second dry scrape of fifteenth hare pelt; fire banked.
 2026-12-18 11:18 — Day 178: midday jig at the ice hole; one small perch caught, left to cool for cleaning.
+- Day 178 (2026-12-18): 12:18 cleaned small perch, hung on rack beside morning perch.

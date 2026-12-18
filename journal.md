@@ -31866,3 +31866,7 @@ Mid-morning, the sun finally clearing the ridge and laying a thin gold bar acros
 
 The sun finally cleared the pines and laid a thin, bright stripe across the ice. I cleared the skin that had crept back over the hole with the axe handle, dropped the bone jig to the third depth notch, and settled on the bank in my vest and mitts. For a long while nothing, only the small tick of the cord and my own breath going up in the still air. Then a tug, a short fight, and a small perch came flopping onto the snow. I left it to cool on the ice bank to clean next hour. It is enough to stand in a bright patch of winter and be patient. The morning perch on the rack has frozen stiff and silvery, doing what I hoped.
 
+### 12:18 PM · Small Fish, Cleaned
+
+The small perch had stiffened on the ice bank, so I carried it to the doorsill and cleaned it with the sheathed knife: belly slit, gutted, scaled, spine cut. The cold made it quick work. I rinsed it in the ice hole and hung it by the tail loop beside the morning perch on the drying rack. Two fish frosting side by side in pale noon light is a small, good sight. Nothing in the events today; the day is mine.
+
