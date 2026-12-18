@@ -13,3 +13,4 @@
 17:18 — took three perch off rack, checked: stiff, dry, no softness; rehung. Lit lamp from banked embers at dusk, sat under lap robe. No events.
 18:18 — roasted one frost-dried perch at the fire, ate under lap robe with hot water; two perch left on rack. No events.
 19:18 — raked embers, laid two split birch, banked fire with ash for the night; lamp steady; sat under lap robe. No events.
+20:18 — covered the ice hole with a bark scrap weighted by two river stones so the overnight skin forms thin; two perch on rack, no events.

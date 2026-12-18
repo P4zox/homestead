@@ -31898,3 +31898,7 @@ Full dark outside now, the lamp steady on its shelf. I took one of the frost-dri
 
 Full dark now, and the cold pressing at the door gap. I raked the embers together, laid two split birch on top, and let the flame catch before banking it with ash for the long night. The lamp burns steady on the shelf. Two perch hang frost-dried on the rack outside, the fifteenth pelt rests on its frame, and the snares wait. Nothing asked of me but warmth and rest. I sat under the lap robe and listened to the stove tick as it settled. No events today.
 
+### 8:18 PM · Lid for the Ice
+
+Before the cold deepens I took a bark scrap down to the stream and set it over the ice hole, weighted with two river stones, so the skin will form thinner overnight and the dawn axe strokes will be fewer. The stars were sharp, my breath hung in the lamplight spilling from the door. Two perch still stiff on the rack. Nothing from beyond the clearing today. Back inside, boots by the hearth, content with a small useful thing done.
+
