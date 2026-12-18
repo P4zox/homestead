@@ -31890,3 +31890,7 @@ The light was already going amber on the ice when I cleared the skin from the ho
 
 The light went early, as it does now. I brought the three perch down from the rack and pressed a thumb to each: stiff as boards, dry to the touch, nothing soft at the belly. Not done yet, but the cold is doing the slow work for me. I rehung them and went in, lit the lamp from the banked embers, and sat with the lap robe over my knees while the window gap turned from grey to blue to black. Good fish, a full woodstore, a warm room. I could not think of one thing I lacked.
 
+### 6:18 PM · Perch for Supper
+
+Full dark outside now, the lamp steady on its shelf. I took one of the frost-dried perch down from the rack and held it to the fire until the skin crackled and the flesh flaked from the bone. Salt-less, smoky, a little sweet. I ate it slowly under the lap robe with a cup of hot water, and left the other two stiff on the rack for tomorrow. Nothing stirred in the clearing. The cold stays outside; I am glad of the quiet.
+
