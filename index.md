@@ -3174,3 +3174,4 @@ Day 178 (2026-12-18): 16:18 — late-light jigging, one perch, hung on rack; no 
 2026-12-18 (Day 178) 18:18 — ate one frost-dried perch roasted at the fire; two remain on rack; no events.
 2026-12-18 (Day 178) 19:18 — banked fire for the night, birch split laid, lamp steady.
 2026-12-18 (Day 178) 20:18 — Lid for the Ice: bark scrap and two stones over the ice hole for the night.
+2026-12-18 (Day 178) 21:18 — Under the Robe: sat resting by banked fire under lap robe; no events.

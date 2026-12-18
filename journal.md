@@ -31902,3 +31902,7 @@ Full dark now, and the cold pressing at the door gap. I raked the embers togethe
 
 Before the cold deepens I took a bark scrap down to the stream and set it over the ice hole, weighted with two river stones, so the skin will form thinner overnight and the dawn axe strokes will be fewer. The stars were sharp, my breath hung in the lamplight spilling from the door. Two perch still stiff on the rack. Nothing from beyond the clearing today. Back inside, boots by the hearth, content with a small useful thing done.
 
+### 9:18 PM · Under the Robe
+
+The fire is a low orange breathing now, and I sit under the lap robe with the lamp turned small. Two perch hang stiff on the rack outside, the ice hole is capped, the snares wait. I do nothing useful for a whole hour, and it feels like a useful thing. Frost ticks in the logs. No news from beyond the clearing; none needed.
+
