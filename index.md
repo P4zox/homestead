@@ -3170,3 +3170,4 @@ Day 177, 2026-12-17 23:18 — Lamp goes out; fire on embers; asleep; fish-drying
 Day 178 (2026-12-18) 14:18 — split dry birch into kindling at the block; kindling bundle restocked by hearth.
 2026-12-18 (Day 178) 15:18 — Edge of the Axe: honed the axe on a river stone after dawn ice-chipping. No events.
 Day 178 (2026-12-18): 16:18 — late-light jigging, one perch, hung on rack; no events.
+2026-12-18 (Day 178) 17:18 — Dusk Lamp: checked frost-drying perch, lit lamp at nightfall.

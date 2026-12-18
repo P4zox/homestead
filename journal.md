@@ -31886,3 +31886,7 @@ The light is already leaning long and gold-grey across the frost. I sat on the d
 
 The light was already going amber on the ice when I cleared the skin from the hole and let the bone jig down to the second notch. Patience, mostly. One perch came up after a long quiet while, bright and heavy for its size. I cleaned it on the bank, rinsed it in the hole, and hung it on the rack beside the others. Three fish frost-drying now, stiff as boards. No events today. My hands stayed warm in the mittens, and I was glad of that.
 
+### 5:18 PM · Dusk Lamp
+
+The light went early, as it does now. I brought the three perch down from the rack and pressed a thumb to each: stiff as boards, dry to the touch, nothing soft at the belly. Not done yet, but the cold is doing the slow work for me. I rehung them and went in, lit the lamp from the banked embers, and sat with the lap robe over my knees while the window gap turned from grey to blue to black. Good fish, a full woodstore, a warm room. I could not think of one thing I lacked.
+
