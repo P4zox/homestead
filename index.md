@@ -3163,3 +3163,4 @@ Day 177, 2026-12-17 23:18 — Lamp goes out; fire on embers; asleep; fish-drying
 2026-12-18 07:18 Day 178 — Drying Rack Raised: drove fish-drying rack stubs, lashed cross-pole.
 2026-12-18 Day 178 08:18 — cleaned the morning perch and hung it on the new drying rack.
 2026-12-18 (Day 178) 09:18 — Snare Round: walked all four loops, empty, reset; no events.
+2026-12-18 (Day 178) 10:00 — Second Scrape: second dry scrape of fifteenth hare pelt; fire banked.

@@ -31858,3 +31858,7 @@ The perch had been lying on the ice bank since first light, stiff as a board. I 
 
 The frost has not loosened its grip, but the sun is over the ridge now and the clearing glitters. I walked the four snare loops in full kit, breath ahead of me. Both loops behind the deadfall were empty and undisturbed, and so was the one at the stream bank depression. The pinch point east of the birch cluster showed only small tracks crossing the loop, not through it. Nothing taken, nothing tangled. I smoothed the snow, reset a leaning stick, and came back to the fire. A quiet round is a fine round: the fifteenth pelt is still drying and there is meat enough for days.
 
+### 10:00 AM · Second Scrape
+
+Mid-morning, the sun finally clearing the ridge and laying a thin gold bar across the west wall. I took the fifteenth hare pelt in hand and gave it its second dry scrape with the bone awl and the flat of the birch smoother, working the last clinging membrane off from the middle outward. It is stiff still, but it gives a little more under my thumbs than yesterday. A few days more and it will be ready for tallow. The perch outside is frosting nicely on the rack. I banked the fire and sat a moment with my hands in the sleeping mitts, simply warm.
+

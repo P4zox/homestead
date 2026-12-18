@@ -3,3 +3,4 @@
 07:18 — drove the two forked stubs into starter holes chipped in frozen ground by south wall, packed with ice-chips and soil; seated notched cross-pole in forks, lashed both ends with bark cord (three turns, lark's-head); load-tested, solid. Fish-drying rack COMPLETE.
 08:18 — cleaned morning perch (slit belly, gutted, scaled, spine cut), rinsed in ice hole; hung by tail loop on fish-drying rack by south wall to frost-dry
 09:18 — walked all four hare snare loops in full kit; all empty and intact, tracks near pinch point; smoothed snow, straightened one stick; back to fire
+10:18 — second dry scrape of fifteenth hare pelt on west frame, bone awl and birch smoother, membrane cleared from middle outward; pelt giving slightly; fire banked
