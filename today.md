@@ -4,3 +4,4 @@
 08:18 — cleaned morning perch (slit belly, gutted, scaled, spine cut), rinsed in ice hole; hung by tail loop on fish-drying rack by south wall to frost-dry
 09:18 — walked all four hare snare loops in full kit; all empty and intact, tracks near pinch point; smoothed snow, straightened one stick; back to fire
 10:18 — second dry scrape of fifteenth hare pelt on west frame, bone awl and birch smoother, membrane cleared from middle outward; pelt giving slightly; fire banked
+11:18 — cleared skin from ice hole, jigged at third depth notch with bone jig in full kit; caught one small perch; left on ice bank to clean next tick; morning perch on rack frozen stiff

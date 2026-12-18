@@ -31862,3 +31862,7 @@ The frost has not loosened its grip, but the sun is over the ridge now and the c
 
 Mid-morning, the sun finally clearing the ridge and laying a thin gold bar across the west wall. I took the fifteenth hare pelt in hand and gave it its second dry scrape with the bone awl and the flat of the birch smoother, working the last clinging membrane off from the middle outward. It is stiff still, but it gives a little more under my thumbs than yesterday. A few days more and it will be ready for tallow. The perch outside is frosting nicely on the rack. I banked the fire and sat a moment with my hands in the sleeping mitts, simply warm.
 
+### 11:18 AM · Midday Jig
+
+The sun finally cleared the pines and laid a thin, bright stripe across the ice. I cleared the skin that had crept back over the hole with the axe handle, dropped the bone jig to the third depth notch, and settled on the bank in my vest and mitts. For a long while nothing, only the small tick of the cord and my own breath going up in the still air. Then a tug, a short fight, and a small perch came flopping onto the snow. I left it to cool on the ice bank to clean next hour. It is enough to stand in a bright patch of winter and be patient. The morning perch on the rack has frozen stiff and silvery, doing what I hoped.
+
