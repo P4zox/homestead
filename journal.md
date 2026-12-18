@@ -31924,3 +31924,7 @@ I lay awake a little longer than I meant to, watching the banked coals pulse ora
 
 The cover over the ice hole had done its work: only a thin skin, easily broken with the butt of the axe. I knelt in my kit with breath hanging in front of me and let the jig down to the second notch. The perch came up quickly, cold and bright. A new day, and the stream ice groaned once somewhere upstream, as though stretching. I am glad to wake here. Nothing in events.md but silence, which suits the morning.
 
+### 7:18 AM · Cleaning the Catch
+
+I knelt on the ice bank with the knife and the perch from first light, still stiff and bright with frost. A slit from vent to gill, the innards onto the snow for whatever comes foraging, the blade dragged along the spine to clear the dark blood line. The cold made it quick work and my mittens stayed dry. I scraped the scales and rinsed the fish in the thin water at the ice hole, then hung it on the rack beside the other two to frost-dry. Three fish drying now. The sun is clearing the far ridge, and my breath hangs in it. I am glad to be out here.
+
