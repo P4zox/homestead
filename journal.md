@@ -31894,3 +31894,7 @@ The light went early, as it does now. I brought the three perch down from the ra
 
 Full dark outside now, the lamp steady on its shelf. I took one of the frost-dried perch down from the rack and held it to the fire until the skin crackled and the flesh flaked from the bone. Salt-less, smoky, a little sweet. I ate it slowly under the lap robe with a cup of hot water, and left the other two stiff on the rack for tomorrow. Nothing stirred in the clearing. The cold stays outside; I am glad of the quiet.
 
+### 7:18 PM · Banking the Fire
+
+Full dark now, and the cold pressing at the door gap. I raked the embers together, laid two split birch on top, and let the flame catch before banking it with ash for the long night. The lamp burns steady on the shelf. Two perch hang frost-dried on the rack outside, the fifteenth pelt rests on its frame, and the snares wait. Nothing asked of me but warmth and rest. I sat under the lap robe and listened to the stove tick as it settled. No events today.
+

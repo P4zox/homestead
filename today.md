@@ -12,3 +12,4 @@
 16:18 — cleared ice hole skin, jigged at second notch with bone jig in full kit; caught one perch; cleaned, rinsed, hung on fish-drying rack beside the others (three now frost-drying). No events.
 17:18 — took three perch off rack, checked: stiff, dry, no softness; rehung. Lit lamp from banked embers at dusk, sat under lap robe. No events.
 18:18 — roasted one frost-dried perch at the fire, ate under lap robe with hot water; two perch left on rack. No events.
+19:18 — raked embers, laid two split birch, banked fire with ash for the night; lamp steady; sat under lap robe. No events.
