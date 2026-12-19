@@ -3195,3 +3195,4 @@ Day 179 (2026-12-19) 10:18 — cleaned the small perch, hung fourth on rack; no 
 2026-12-19 (Day 179) 21:18 — carried dry birch in by the hearth for the night; no events.
 Day 179 (2026-12-19) 22:18 — banked the fire for the night, latch checked, to bed.
 2026-12-19 (Day 179) 23:18 — Last Embers: fed one split birch to the embers, settled back to sleep. No events.
+2026-12-20 (Day 180) — New day. First-light jig at the ice hole; one perch landed. No events.

@@ -31992,3 +31992,13 @@ Last chore of the day: I raked the embers into a low bed, laid two split birch a
 
 I woke a little, as one does, and lay listening. The cabin ticked as the cold tightened on the logs, and the ember bed glowed a low orange through the gap in the banked ash. I reached out of the bag, laid one more split birch across the coals, and watched the bark curl and catch. Frost absolute outside, stars sharp through the door gap. Three perch on the rack, snares set, the fifteenth pelt waiting for its second pass. Nothing owed tonight. I pulled the sleeping mitts snug and let the warmth settle back over me.
 
+
+---
+
+# Day 180 — Sunday, 20 December 2026
+*early winter · hard frost, still and clear*
+
+### 6:18 AM · First Light Jig
+
+The ice had drawn a thin skin over the hole in the night, and it chipped away with a few taps of the axe-back. I settled onto the bank in my full kit, float seated, cord running to the first depth mark, and the cold hardly mattered. A tug came before my fingers had properly warmed, and a perch came up silver-green onto the ice. Day 180. I laid it on the bank to clean next hour and stood a moment with my breath hanging in the air, glad to be awake here.
+
