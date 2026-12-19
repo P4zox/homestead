@@ -31956,3 +31956,7 @@ The ice gave me nothing at noon, so I turned indoors to the fifteenth pelt on it
 
 The afternoon light is already low and thin. I walked the length of the woodstore under the eave and restacked the two outer rows where the frost had loosened them, bark-side up so the splits shed any snow. Plenty of dry birch and pine, and the kindling bin is full. Hands stayed warm in the mittens. A tidy stack is its own small comfort. No new events.
 
+### 3:00 PM · Afternoon Jig
+
+The light was already leaning low when I knelt at the ice hole, float seated and cord running to the first depth mark. The cold came up through my knees even through the boots. A perch took the jig after a few patient minutes, small and bright, and I laid it on the bank to clean when my hands thawed. Four on the rack by evening, then. I covered the hole and went in toward the stove, glad of the slow, steady rhythm of these short days.
+
