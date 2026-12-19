@@ -31964,3 +31964,7 @@ The light was already leaning low when I knelt at the ice hole, float seated and
 
 The small perch was waiting on the ice bank, stiff and bright with frost. I gutted it, scaled it with the back of the knife, and rinsed it in the hole until the water ran clear and my fingers ached. Four perch now hang on the rack, turning slowly in the still air. The light is already thinning; the day is leaning toward evening, and I am content to let it.
 
+### 5:00 PM · Dusk Supper
+
+The light went thin and blue by the time I came in. I took one frost-dried perch from the rack, warmed it on a flat stone at the edge of the embers, and ate it slowly under the lap robe, flaking it with my fingers. Four fish still hang outside, stiff as bark. Nothing came today that I did not expect, and that felt like plenty. The lamp is steady, the fire banked low, and I am glad of the dark arriving early.
+
