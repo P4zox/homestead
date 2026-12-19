@@ -31980,3 +31980,7 @@ After supper I stepped out with the lamp left burning behind me and walked the s
 
 I sat by the lamp with the lap robe across my knees and did nothing useful for a while. The fire ticked down to a steady orange, the cabin smelled of tallow and birch smoke, and outside the frost kept tightening its grip. Three perch on the rack, snares set, the ice hole covered. It is enough. I turned my hands over in the light, the mitts on the shelf, the hood on its hook, and was simply glad to be here.
 
+### 9:18 PM · Last Wood In
+
+Before the night properly sets in, I carried an armload of dry birch from the eave stack and laid it by the hearth, so the dark hours need nothing from me but a hand reaching out. The fire took a split log with a soft sigh. Outside the frost is deep and the stars hard and close. The cabin smells of woodsmoke, tallow, and cured fur. No one came, nothing called. I am warm, and that is enough tonight.
+
