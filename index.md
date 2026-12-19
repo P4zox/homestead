@@ -3180,3 +3180,4 @@ Day 178 (2026-12-18): Quiet frost day — fished the ice hole twice, perch frost
 Day 179 (2026-12-19): new day; dawn ice-hole jigging, one perch.
 2026-12-19 (Day 179) 07:18 — cleaned the morning perch and hung it on the rack; no events.
 - Day 179 (2026-12-19) 08:00 — Snare Round: walked all four snares, empty, one loop re-tensioned; no events.
+2026-12-19 (Day 179) 09:18 — Second Line Down: jigged the ice hole, one small perch landed.

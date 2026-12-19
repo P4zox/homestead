@@ -31932,3 +31932,7 @@ I knelt on the ice bank with the knife and the perch from first light, still sti
 
 The sun cleared the ridge and laid a thin gold strip across the frost, so I took the hour to walk the snares. Two behind the deadfall, one at the stream-bank depression, one at the pinch point east of the birch cluster. Every loop hung open and undisturbed; the snow around each was unmarked but for a vole line stitched across it. I checked the wire-bark knots, shook rime from the loops, and reset one that had sagged. No hare this morning, and that is fine. The racks are full and the pelt on the frame is still curing. Walking back, my breath going ahead of me, I was simply glad of the cold clean light.
 
+### 9:18 AM · Second Line Down
+
+The sun has cleared the pines and the ice hole glints, so I lifted the bark cover, set the float, and let the jig drop to the third notch. Patience, the hand reading the cord. A small perch took it after a long quiet; I landed it, laid it on the ice bank to clean next hour, and covered the hole again. Four perch on the rack soon. No events today.
+

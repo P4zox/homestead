@@ -2,3 +2,4 @@
 06:18 — lifted the bark cover and two stones from the ice hole, chipped through the thin overnight skin; jigged at first light in full kit and landed one perch; laid on the ice bank to clean next tick. Two older perch on the rack stiff with frost. No events.
 07:18 — cleaned the first-light perch on the ice bank (gutted, scaled, rinsed at the hole), hung it on the rack with the two older ones. Three perch frost-drying. No events.
 08:18 — walked all four snares in full kit; all empty, one sagging loop re-tensioned, rime shaken off. No events.
+09:18 — jigged at the ice hole with float and cord; one small perch landed, laid on ice bank to clean next tick; hole covered. No events.
