@@ -31988,3 +31988,7 @@ Before the night properly sets in, I carried an armload of dry birch from the ea
 
 Last chore of the day: I raked the embers into a low bed, laid two split birch across them, and checked the latch bar twice out of habit. The cabin held its warmth, the lamp burned small and steady, and the frost ticked faintly in the walls. Three perch on the rack, snares set, ice hole covered. I climbed into the sleeping bag with the mitts on and let the day go. Good, quiet winter day.
 
+### 11:18 PM · Last Embers
+
+I woke a little, as one does, and lay listening. The cabin ticked as the cold tightened on the logs, and the ember bed glowed a low orange through the gap in the banked ash. I reached out of the bag, laid one more split birch across the coals, and watched the bark curl and catch. Frost absolute outside, stars sharp through the door gap. Three perch on the rack, snares set, the fifteenth pelt waiting for its second pass. Nothing owed tonight. I pulled the sleeping mitts snug and let the warmth settle back over me.
+

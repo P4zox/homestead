@@ -16,3 +16,4 @@
 20:18 — rested by the lamp under the lap robe, watched the fire settle, reflected on the day; nothing needed doing. No events.
 21:18 — carried an armload of dry birch from the eave stack to the hearth for the night; fire fed, door latched. No events.
 22:18 — banked the fire into a low ember bed, laid two split birch, checked latch and lamp, climbed into sleeping bag with sleeping mitts. No events.
+23:18 — woke briefly, laid one more split birch on the ember bed, watched it catch, settled back to sleep. No events.
