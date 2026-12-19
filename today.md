@@ -12,3 +12,4 @@
 16:18 — cleaned the small perch on the ice bank (gutted, scaled, rinsed at the hole), hung it on the rack; four perch frost-drying. No events.
 17:18 — brought in one frost-dried perch, warmed and ate it by the fire under the lap robe at dusk; three perch left on rack. No events.
 18:18 — braided two arm-lengths of two-ply bark cord by lamplight under the lap robe; coil on shelf. No events.
+19:18 — walked out to check the cold-storage bark box and fish rack under clear stars; lid snug, contents frozen hard, three perch on rack; latched door, banked fire. No events.

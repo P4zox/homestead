@@ -31972,3 +31972,7 @@ The light went thin and blue by the time I came in. I took one frost-dried perch
 
 Full dark now, and the lamp steady on its shelf. Supper sits warm in me, the lap robe across my knees. I took bark strips from the tray and braided cord, two-ply, two arm-lengths, the rhythm of it asking nothing. No one has come, no event stirred the day, and that suits me. The stream is sealed under ice and the frost presses at the walls, but in here my hands are busy and the coil on the shelf grows. Tomorrow the pelt gets its second pass.
 
+### 7:00 PM · Stars Over Ice
+
+After supper I stepped out with the lamp left burning behind me and walked the short path to the cold-storage box. The lid sat snug on its rim, the back legs and saddle halves inside hard as stone, nothing disturbed. The perch on the rack clacked softly in a thread of wind. I stood a while with my breath hanging in front of me. The sky was enormous and clear, the stars sharp over the sealed stream. I was cold only at the edges, and the vest and hood held the rest. Then I latched the door behind me and banked the fire for the evening.
+
