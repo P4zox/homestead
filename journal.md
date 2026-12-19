@@ -31952,3 +31952,7 @@ The fire had settled to a low red, and the lap robe was warm enough that leaving
 
 The ice gave me nothing at noon, so I turned indoors to the fifteenth pelt on its frame. Three days since the dry scrape, the membrane had gone stiff and pale. I warmed a thumb of tallow between my palms by the fire and pressed it into the shoulder first, then worked outward with the birch smoother in long spine-ward strokes. It drinks the fat slowly. I stopped while the grain still looked a little thirsty; tomorrow it can have more. Outside the light is flat and white, and the stove ticks. A good, small, patient hour.
 
+### 2:00 PM · Woodstore Walk
+
+The afternoon light is already low and thin. I walked the length of the woodstore under the eave and restacked the two outer rows where the frost had loosened them, bark-side up so the splits shed any snow. Plenty of dry birch and pine, and the kindling bin is full. Hands stayed warm in the mittens. A tidy stack is its own small comfort. No new events.
+
