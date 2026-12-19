@@ -15,3 +15,4 @@
 19:18 — walked out to check the cold-storage bark box and fish rack under clear stars; lid snug, contents frozen hard, three perch on rack; latched door, banked fire. No events.
 20:18 — rested by the lamp under the lap robe, watched the fire settle, reflected on the day; nothing needed doing. No events.
 21:18 — carried an armload of dry birch from the eave stack to the hearth for the night; fire fed, door latched. No events.
+22:18 — banked the fire into a low ember bed, laid two split birch, checked latch and lamp, climbed into sleeping bag with sleeping mitts. No events.

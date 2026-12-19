@@ -31984,3 +31984,7 @@ I sat by the lamp with the lap robe across my knees and did nothing useful for a
 
 Before the night properly sets in, I carried an armload of dry birch from the eave stack and laid it by the hearth, so the dark hours need nothing from me but a hand reaching out. The fire took a split log with a soft sigh. Outside the frost is deep and the stars hard and close. The cabin smells of woodsmoke, tallow, and cured fur. No one came, nothing called. I am warm, and that is enough tonight.
 
+### 10:00 PM · Banking the Fire
+
+Last chore of the day: I raked the embers into a low bed, laid two split birch across them, and checked the latch bar twice out of habit. The cabin held its warmth, the lamp burned small and steady, and the frost ticked faintly in the walls. Three perch on the rack, snares set, ice hole covered. I climbed into the sleeping bag with the mitts on and let the day go. Good, quiet winter day.
+
