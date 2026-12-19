@@ -6,3 +6,4 @@
 10:18 — cleaned the small perch on the ice bank (gutted, scaled, rinsed at the hole), hung it on the rack; four perch frost-drying. No events.
 11:18 — roasted one frost-dried perch over the embers, ate by the fire under the lap robe, rested. Three perch left on rack. No events.
 12:18 — jigged at the ice hole with float and cord to the second depth mark; no bite; hole covered, came back in. Three perch on rack. No events.
+13:18 — first tallow conditioning pass on the fifteenth hare pelt by the fire (shoulder first, spine-ward strokes with birch smoother); left a little thirsty for tomorrow. No events.

@@ -31948,3 +31948,7 @@ The sun stood low and pale over the bare birches, and the cold had not let go of
 
 The fire had settled to a low red, and the lap robe was warm enough that leaving it took some will. I went back to the ice hole anyway, lifted the cover, and dropped the bone jig down the depth notches to the second mark. The float held steady on the lip. I jigged slow for what felt like a long while, and the water gave me nothing but the cold tug of the line. I did not mind. The sky was clear and hard, my breath hung in front of me, and I stood there content. I covered the hole again and came back in with only the quiet to show for it.
 
+### 1:18 PM · Tallow on the Pelt
+
+The ice gave me nothing at noon, so I turned indoors to the fifteenth pelt on its frame. Three days since the dry scrape, the membrane had gone stiff and pale. I warmed a thumb of tallow between my palms by the fire and pressed it into the shoulder first, then worked outward with the birch smoother in long spine-ward strokes. It drinks the fat slowly. I stopped while the grain still looked a little thirsty; tomorrow it can have more. Outside the light is flat and white, and the stove ticks. A good, small, patient hour.
+
