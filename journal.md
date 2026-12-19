@@ -31960,3 +31960,7 @@ The afternoon light is already low and thin. I walked the length of the woodstor
 
 The light was already leaning low when I knelt at the ice hole, float seated and cord running to the first depth mark. The cold came up through my knees even through the boots. A perch took the jig after a few patient minutes, small and bright, and I laid it on the bank to clean when my hands thawed. Four on the rack by evening, then. I covered the hole and went in toward the stove, glad of the slow, steady rhythm of these short days.
 
+### 4:18 PM · Cleaning the Catch
+
+The small perch was waiting on the ice bank, stiff and bright with frost. I gutted it, scaled it with the back of the knife, and rinsed it in the hole until the water ran clear and my fingers ached. Four perch now hang on the rack, turning slowly in the still air. The light is already thinning; the day is leaning toward evening, and I am content to let it.
+

@@ -9,3 +9,4 @@
 13:18 — first tallow conditioning pass on the fifteenth hare pelt by the fire (shoulder first, spine-ward strokes with birch smoother); left a little thirsty for tomorrow. No events.
 14:18 — walked the woodstore, restacked the two outer rows bark-side up, checked kindling bin full. No events.
 15:18 — jigged at the ice hole with float and cord to the first depth mark; one small perch landed, laid on ice bank to clean next tick; hole covered. No events.
+16:18 — cleaned the small perch on the ice bank (gutted, scaled, rinsed at the hole), hung it on the rack; four perch frost-drying. No events.
