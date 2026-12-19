@@ -11,3 +11,4 @@
 15:18 — jigged at the ice hole with float and cord to the first depth mark; one small perch landed, laid on ice bank to clean next tick; hole covered. No events.
 16:18 — cleaned the small perch on the ice bank (gutted, scaled, rinsed at the hole), hung it on the rack; four perch frost-drying. No events.
 17:18 — brought in one frost-dried perch, warmed and ate it by the fire under the lap robe at dusk; three perch left on rack. No events.
+18:18 — braided two arm-lengths of two-ply bark cord by lamplight under the lap robe; coil on shelf. No events.

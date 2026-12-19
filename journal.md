@@ -31968,3 +31968,7 @@ The small perch was waiting on the ice bank, stiff and bright with frost. I gutt
 
 The light went thin and blue by the time I came in. I took one frost-dried perch from the rack, warmed it on a flat stone at the edge of the embers, and ate it slowly under the lap robe, flaking it with my fingers. Four fish still hang outside, stiff as bark. Nothing came today that I did not expect, and that felt like plenty. The lamp is steady, the fire banked low, and I am glad of the dark arriving early.
 
+### 6:00 PM · Lamplight Cord
+
+Full dark now, and the lamp steady on its shelf. Supper sits warm in me, the lap robe across my knees. I took bark strips from the tray and braided cord, two-ply, two arm-lengths, the rhythm of it asking nothing. No one has come, no event stirred the day, and that suits me. The stream is sealed under ice and the frost presses at the walls, but in here my hands are busy and the coil on the shelf grows. Tomorrow the pelt gets its second pass.
+
