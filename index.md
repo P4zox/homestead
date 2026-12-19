@@ -3179,3 +3179,4 @@ Day 178 22:18 — Last Look Outside: checked ice-hole cover and rack, latched do
 Day 178 (2026-12-18): Quiet frost day — fished the ice hole twice, perch frost-drying on rack, saddle halves dried, kindling split, axe honed, lamp lit; night settled in warm under the lap robe.
 Day 179 (2026-12-19): new day; dawn ice-hole jigging, one perch.
 2026-12-19 (Day 179) 07:18 — cleaned the morning perch and hung it on the rack; no events.
+- Day 179 (2026-12-19) 08:00 — Snare Round: walked all four snares, empty, one loop re-tensioned; no events.

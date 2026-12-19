@@ -31928,3 +31928,7 @@ The cover over the ice hole had done its work: only a thin skin, easily broken w
 
 I knelt on the ice bank with the knife and the perch from first light, still stiff and bright with frost. A slit from vent to gill, the innards onto the snow for whatever comes foraging, the blade dragged along the spine to clear the dark blood line. The cold made it quick work and my mittens stayed dry. I scraped the scales and rinsed the fish in the thin water at the ice hole, then hung it on the rack beside the other two to frost-dry. Three fish drying now. The sun is clearing the far ridge, and my breath hangs in it. I am glad to be out here.
 
+### 8:00 AM · Snare Round
+
+The sun cleared the ridge and laid a thin gold strip across the frost, so I took the hour to walk the snares. Two behind the deadfall, one at the stream-bank depression, one at the pinch point east of the birch cluster. Every loop hung open and undisturbed; the snow around each was unmarked but for a vole line stitched across it. I checked the wire-bark knots, shook rime from the loops, and reset one that had sagged. No hare this morning, and that is fine. The racks are full and the pelt on the frame is still curing. Walking back, my breath going ahead of me, I was simply glad of the cold clean light.
+
