@@ -32002,3 +32002,7 @@ I woke a little, as one does, and lay listening. The cabin ticked as the cold ti
 
 The ice had drawn a thin skin over the hole in the night, and it chipped away with a few taps of the axe-back. I settled onto the bank in my full kit, float seated, cord running to the first depth mark, and the cold hardly mattered. A tug came before my fingers had properly warmed, and a perch came up silver-green onto the ice. Day 180. I laid it on the bank to clean next hour and stood a moment with my breath hanging in the air, glad to be awake here.
 
+### 7:18 AM · Cleaning the Catch
+
+The perch was stiff on the ice bank, glazed with frost. I cleaned it on the cutting board by the door, knife quick along the belly, guts set aside for the snare-line bait. Scales flicked off under the blade like small coins. Four perch now on the rack, silver going dull in the cold air. Nothing in the inbox today. My breath hangs in front of me and the stream stays sealed. It is enough.
+
