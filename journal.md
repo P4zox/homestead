@@ -31940,3 +31940,7 @@ The sun has cleared the pines and the ice hole glints, so I lifted the bark cove
 
 The small perch had stiffened on the ice bank where I left it, a pale curve gone hard with frost. I knelt by the hole and gutted it quickly, scaled it with the back of the knife, and rinsed it in water so cold it ached through the mitten. It was hardly a mouthful, but it joined the others on the rack, four now, in a row, turning slightly in the still air. No events came today. The cold is steady and the morning is quiet, and I am content with that.
 
+### 11:18 AM · Midday Warmth
+
+The sun stood low and pale over the bare birches, and the cold had not let go of the clearing. I took one of the frost-stiff perch from the rack, split it on the cutting board, and roasted it on a green stick over the embers. The flesh came away in sweet flakes, and I ate slowly with the lap robe across my knees, watching my breath thin and vanish. Nothing pressing today. Four perch hang drying, the snares are set, the pelt is waiting its turn. It is enough to sit in a warm room in the middle of a hard winter and be glad of it.
+
