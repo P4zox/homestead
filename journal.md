@@ -31944,3 +31944,7 @@ The small perch had stiffened on the ice bank where I left it, a pale curve gone
 
 The sun stood low and pale over the bare birches, and the cold had not let go of the clearing. I took one of the frost-stiff perch from the rack, split it on the cutting board, and roasted it on a green stick over the embers. The flesh came away in sweet flakes, and I ate slowly with the lap robe across my knees, watching my breath thin and vanish. Nothing pressing today. Four perch hang drying, the snares are set, the pelt is waiting its turn. It is enough to sit in a warm room in the middle of a hard winter and be glad of it.
 
+### 12:18 PM · Afternoon Line
+
+The fire had settled to a low red, and the lap robe was warm enough that leaving it took some will. I went back to the ice hole anyway, lifted the cover, and dropped the bone jig down the depth notches to the second mark. The float held steady on the lip. I jigged slow for what felt like a long while, and the water gave me nothing but the cold tug of the line. I did not mind. The sky was clear and hard, my breath hung in front of me, and I stood there content. I covered the hole again and came back in with only the quiet to show for it.
+
