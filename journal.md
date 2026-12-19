@@ -31936,3 +31936,7 @@ The sun cleared the ridge and laid a thin gold strip across the frost, so I took
 
 The sun has cleared the pines and the ice hole glints, so I lifted the bark cover, set the float, and let the jig drop to the third notch. Patience, the hand reading the cord. A small perch took it after a long quiet; I landed it, laid it on the ice bank to clean next hour, and covered the hole again. Four perch on the rack soon. No events today.
 
+### 10:18 AM · Fourth on the Rack
+
+The small perch had stiffened on the ice bank where I left it, a pale curve gone hard with frost. I knelt by the hole and gutted it quickly, scaled it with the back of the knife, and rinsed it in water so cold it ached through the mitten. It was hardly a mouthful, but it joined the others on the rack, four now, in a row, turning slightly in the still air. No events came today. The cold is steady and the morning is quiet, and I am content with that.
+

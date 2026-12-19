@@ -3,3 +3,4 @@
 07:18 — cleaned the first-light perch on the ice bank (gutted, scaled, rinsed at the hole), hung it on the rack with the two older ones. Three perch frost-drying. No events.
 08:18 — walked all four snares in full kit; all empty, one sagging loop re-tensioned, rime shaken off. No events.
 09:18 — jigged at the ice hole with float and cord; one small perch landed, laid on ice bank to clean next tick; hole covered. No events.
+10:18 — cleaned the small perch on the ice bank (gutted, scaled, rinsed at the hole), hung it on the rack; four perch frost-drying. No events.
