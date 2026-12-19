@@ -13,3 +13,4 @@
 17:18 — brought in one frost-dried perch, warmed and ate it by the fire under the lap robe at dusk; three perch left on rack. No events.
 18:18 — braided two arm-lengths of two-ply bark cord by lamplight under the lap robe; coil on shelf. No events.
 19:18 — walked out to check the cold-storage bark box and fish rack under clear stars; lid snug, contents frozen hard, three perch on rack; latched door, banked fire. No events.
+20:18 — rested by the lamp under the lap robe, watched the fire settle, reflected on the day; nothing needed doing. No events.

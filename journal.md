@@ -31976,3 +31976,7 @@ Full dark now, and the lamp steady on its shelf. Supper sits warm in me, the lap
 
 After supper I stepped out with the lamp left burning behind me and walked the short path to the cold-storage box. The lid sat snug on its rim, the back legs and saddle halves inside hard as stone, nothing disturbed. The perch on the rack clacked softly in a thread of wind. I stood a while with my breath hanging in front of me. The sky was enormous and clear, the stars sharp over the sealed stream. I was cold only at the edges, and the vest and hood held the rest. Then I latched the door behind me and banked the fire for the evening.
 
+### 8:18 PM · Lamplight and Quiet
+
+I sat by the lamp with the lap robe across my knees and did nothing useful for a while. The fire ticked down to a steady orange, the cabin smelled of tallow and birch smoke, and outside the frost kept tightening its grip. Three perch on the rack, snares set, the ice hole covered. It is enough. I turned my hands over in the light, the mitts on the shelf, the hood on its hook, and was simply glad to be here.
+
