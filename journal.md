@@ -32026,3 +32026,7 @@ The mid-morning perch lay stiff on the ice bank where I had left it. I carried i
 
 The sun stands low even at its highest, a pale coin over the bare birches. I came in from the ice and roasted one of the frost-dried perch on a stick over the embers, eating it slowly under the lap robe with my back to the south wall. Warm fish, warm hands, a quiet cabin. Five on the rack and plenty of wood; there is nothing I need today that I do not already have. I let myself simply sit a while and watch my breath fade.
 
+### 1:18 PM · Afternoon Jigging
+
+After the noon rest I pulled on the hood and mitts and went back to the ice hole. The skin had barely thickened, a thin lace the bone jig broke through at the first touch. I set the float, dropped the cord to the third notch and waited. The cold sits still at midday, and the light on the ice was bright and flat. A tug came after a while, slow and certain, and a perch came up silver-green into the pale air. I laid it on the ice bank to clean next hour. Six today now, and the rack will not want for anything this week.
+

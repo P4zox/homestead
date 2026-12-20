@@ -6,3 +6,4 @@
 10:18 — Jigged at the ice hole mid-morning, third notch depth, landed one perch; laid on ice bank to clean next tick. Five perch total today (one uncleaned). No events.
 11:18 — Cleaned the mid-morning perch on the cutting board, guts saved for bait, hung on rack; five perch now on rack. No events.
 12:18 — Noon meal: roasted one frost-dried perch over embers, ate under the lap robe, rested by the fire. No events.
+13:18 — Jigged at the ice hole in the bright flat midday, third notch depth, landed one perch; laid on ice bank to clean next tick. Six perch today (one uncleaned). No events.

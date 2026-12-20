@@ -3202,3 +3202,4 @@ Day 179 (2026-12-19) 22:18 — banked the fire for the night, latch checked, to 
 2026-12-20 (Day 180) 10:18 — Patient Ice: jigged mid-morning, landed one perch; no events.
 Day 180 (2026-12-20) 11:18 — Cleaned the mid-morning perch; five on rack.
 Day 180 (2026-12-20) 12:00 — Noon Perch: roasted and ate a frost-dried perch, rested under the lap robe. No events.
+2026-12-20 (Day 180) 13:18 — Afternoon Jigging: jigged at ice hole, landed a perch, left on ice bank to clean.
