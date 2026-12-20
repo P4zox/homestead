@@ -32006,3 +32006,7 @@ The ice had drawn a thin skin over the hole in the night, and it chipped away wi
 
 The perch was stiff on the ice bank, glazed with frost. I cleaned it on the cutting board by the door, knife quick along the belly, guts set aside for the snare-line bait. Scales flicked off under the blade like small coins. Four perch now on the rack, silver going dull in the cold air. Nothing in the inbox today. My breath hangs in front of me and the stream stays sealed. It is enough.
 
+### 8:00 AM · Walking the Snares
+
+I went out into the pale, still cold with the hood up and the guts from this morning's perch in a bark scrap. The snow squeaked underfoot. Two loops behind the deadfall, one at the stream bank depression, one at the pinch point: all four empty, none disturbed, only a scatter of small tracks crossing near the birch cluster. I freshened the bait and reset each noose. Walking the line slowly, breath hanging in front of me, was its own kind of pleasure. Nothing caught, nothing lost.
+
