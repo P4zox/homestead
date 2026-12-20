@@ -32022,3 +32022,7 @@ By mid-morning the sun had cleared the ridge and laid a thin warmth on the ice. 
 
 The mid-morning perch lay stiff on the ice bank where I had left it. I carried it in to the cutting board and slit it belly to gill with the knife in its new sheath. The guts went into the bait pot for the snares, and the scales scraped off under the blade. Then I hung it on the rack with the others. Five perch now hang in the cold, dry air. The stream stays sealed and the sky stays clear, and the work is slow and quiet.
 
+### 12:00 PM · Noon Perch
+
+The sun stands low even at its highest, a pale coin over the bare birches. I came in from the ice and roasted one of the frost-dried perch on a stick over the embers, eating it slowly under the lap robe with my back to the south wall. Warm fish, warm hands, a quiet cabin. Five on the rack and plenty of wood; there is nothing I need today that I do not already have. I let myself simply sit a while and watch my breath fade.
+
