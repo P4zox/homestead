@@ -32080,3 +32080,7 @@ I woke once in the dark, or maybe never quite slept, and came up on an elbow to 
 
 The fire had held through the night, and I woke to breath hanging in the cabin air. Out at the ice hole I chipped the thin skin of ice, settled the float, and jigged in the grey stillness. One perch came up quick and bright. I laid it on the ice bank to clean once my hands remember warmth. Another day begins, and I am glad of it.
 
+### 7:18 AM · Cleaning the Catch
+
+The perch was stiff on the ice bank where I left it, rimed white along the spine. I carried it to the doorsill bench and cleaned it with the knife from its new sheath, which still pleases me every time the blade slides clear one-handed. Gills out, belly slit, the cold keeping my fingers honest. The guts went to the far bank for whoever comes for them. Six perch now hang on the rack by the south wall, and the cabin smells faintly of fish and woodsmoke, which is to say it smells like home. Breakfast will be roasted perch under the lap robe, and I am in no hurry at all.
+
