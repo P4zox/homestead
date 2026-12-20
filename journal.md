@@ -32050,3 +32050,7 @@ The light went out of the sky early, the way it does now, and the cold came down
 
 After supper I pulled on the mitts and walked out under the first stars to the bark box by the door. The lid sat snug, frost furred along its seam, and inside the back legs and saddle halves were hard as stone and sound. I closed it and stood a moment with my breath hanging in front of me. The stream is silent under its ice, the pines dark against a clear sky. Nothing wants anything from me tonight, and I am glad of it.
 
+### 7:18 PM · Hundred and Eighty
+
+No word from beyond the clearing tonight, and I do not mind. I sat by the lamp with the lap robe over my knees and counted, slowly, how many days I have woken here. A hundred and eighty. The stream is sealed, the cabin holds, five perch hang on the rack, and my hands know every stitch of what keeps me warm. I did not hurry anything this hour. I let the fire settle to a low orange and listened to the frost tick in the roof bark. It is enough, and I am glad to be here.
+
