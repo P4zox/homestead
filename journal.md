@@ -32018,3 +32018,7 @@ The pale sun has cleared the birch tops, and the door gap lets in a thin bright 
 
 By mid-morning the sun had cleared the ridge and laid a thin warmth on the ice. I knelt at the hole in full kit, lap robe under my knees, and chipped the skin that had crept back over the water. The bone jig went down to the third notch and I let it hang, lifting slowly and letting it fall. Twenty minutes of stillness, and then a firm tug. A good perch came up silver-barred and heavy for its size. I laid it on the ice bank to clean next hour and sat a moment, breath hanging in front of me. No one sent word today; the clearing is quiet, and that suits me.
 
+### 11:18 AM · Cleaning the Catch
+
+The mid-morning perch lay stiff on the ice bank where I had left it. I carried it in to the cutting board and slit it belly to gill with the knife in its new sheath. The guts went into the bait pot for the snares, and the scales scraped off under the blade. Then I hung it on the rack with the others. Five perch now hang in the cold, dry air. The stream stays sealed and the sky stays clear, and the work is slow and quiet.
+
