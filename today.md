@@ -3,3 +3,4 @@
 07:18 — Cleaned the morning perch on the cutting board, saved guts for snare bait, hung on rack; four perch now. No events.
 08:18 — Walked the four snares in full kit; all empty, undisturbed; rebaited with perch guts and reset. Fresh small tracks near birch cluster. No events.
 09:18 — Second tallow pass on fifteenth pelt: shoulder supple, rump worked soft with birch smoother, rehung on west frame; third pass in ~3 days. No events.
+10:18 — Jigged at the ice hole mid-morning, third notch depth, landed one perch; laid on ice bank to clean next tick. Five perch total today (one uncleaned). No events.

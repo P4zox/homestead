@@ -3199,3 +3199,4 @@ Day 179 (2026-12-19) 22:18 — banked the fire for the night, latch checked, to 
 2026-12-20 (Day 180) 07:18 — Cleaning the Catch: cleaned morning perch, hung on rack (four).
 2026-12-20 Day 180 08:00 — Walked all four snares; empty, rebaited with perch guts.
 2026-12-20 Day 180 9:18 — Second Pass: second tallow pass on fifteenth hare pelt.
+2026-12-20 (Day 180) 10:18 — Patient Ice: jigged mid-morning, landed one perch; no events.

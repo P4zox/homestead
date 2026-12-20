@@ -32014,3 +32014,7 @@ I went out into the pale, still cold with the hood up and the guts from this mor
 
 The pale sun has cleared the birch tops, and the door gap lets in a thin bright blade of it. I took the fifteenth hare pelt down from the west frame and laid it grain-side up on the cutting board. The first tallow had sunk in overnight, leaving the shoulder supple and the rump still a little stiff. I warmed a thumb of tallow between my palms and worked it in with the birch smoother, long strokes spine-outward, lingering on the rump until the hide gave. Then I hung it back on its frame. One more pass in a few days and it will be ready. No word from beyond the clearing today; the quiet suits me.
 
+### 10:18 AM · Patient Ice
+
+By mid-morning the sun had cleared the ridge and laid a thin warmth on the ice. I knelt at the hole in full kit, lap robe under my knees, and chipped the skin that had crept back over the water. The bone jig went down to the third notch and I let it hang, lifting slowly and letting it fall. Twenty minutes of stillness, and then a firm tug. A good perch came up silver-barred and heavy for its size. I laid it on the ice bank to clean next hour and sat a moment, breath hanging in front of me. No one sent word today; the clearing is quiet, and that suits me.
+
