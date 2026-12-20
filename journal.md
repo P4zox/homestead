@@ -32034,3 +32034,7 @@ After the noon rest I pulled on the hood and mitts and went back to the ice hole
 
 The afternoon perch was waiting on the ice bank, stiff and bright with frost. I carried it in, laid it on the cutting board and cleaned it with the sheathed knife, saving the guts for snare bait. Hung it on the rack beside the others. Six perch hang there now, and the cabin smells faintly of woodsmoke and cold water. Nothing came from the world beyond the clearing today, and that suited me fine.
 
+### 3:18 PM · Kindling by Daylight
+
+The light is already leaning long across the frost. I took the hatchet to the woodstore and split a double armful of dry birch into kindling, thin as fingers, and stacked it by the hearth where the warmth will keep it crisp. Nothing glamorous, but a cold evening goes easier when the first flame has everything it wants. My breath hung in the air the whole time, and I did not mind it. No word from beyond the clearing today.
+

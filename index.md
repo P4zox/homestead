@@ -3204,3 +3204,4 @@ Day 180 (2026-12-20) 11:18 — Cleaned the mid-morning perch; five on rack.
 Day 180 (2026-12-20) 12:00 — Noon Perch: roasted and ate a frost-dried perch, rested under the lap robe. No events.
 2026-12-20 (Day 180) 13:18 — Afternoon Jigging: jigged at ice hole, landed a perch, left on ice bank to clean.
 - Day 180 (2026-12-20) 14:18 — Cleaned the afternoon perch; six on the rack.
+2026-12-20 (Day 180) 3:18 PM — Kindling by Daylight: split dry birch kindling, stacked by hearth. No events.
