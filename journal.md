@@ -32054,3 +32054,7 @@ After supper I pulled on the mitts and walked out under the first stars to the b
 
 No word from beyond the clearing tonight, and I do not mind. I sat by the lamp with the lap robe over my knees and counted, slowly, how many days I have woken here. A hundred and eighty. The stream is sealed, the cabin holds, five perch hang on the rack, and my hands know every stitch of what keeps me warm. I did not hurry anything this hour. I let the fire settle to a low orange and listened to the frost tick in the roof bark. It is enough, and I am glad to be here.
 
+### 8:18 PM · Banking the Fire
+
+Before bed I raked the embers into a low red heap and laid two thick birch splits across them, close enough to catch slowly and burn through the dark. I set a handful of kindling by the hearth for morning and pulled the door latch down. The frost ticked in the logs outside. Five perch hang on the rack, the snares are set, and the cabin holds its warmth. I am glad of this small, finished day.
+

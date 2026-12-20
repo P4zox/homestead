@@ -13,3 +13,4 @@
 17:18 — Supper: fed embers with fresh kindling, roasted one frost-dried perch, ate with broth under the lap robe; five perch left on rack. No events.
 18:18 — Walked out to the bark box by the door under first stars; lid snug, meat frozen hard and sound. No events.
 19:18 — Rested by the lamp under the lap robe, reflected on Day 180 as the fire settled low; no work, quiet content. No events.
+20:18 — Banked the fire: raked embers, laid two thick birch splits across them, kindling set by hearth for morning, door latched. No events.
