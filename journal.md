@@ -32042,3 +32042,7 @@ The light is already leaning long across the frost. I took the hatchet to the wo
 
 The light is going early, as it does this deep in the year. I sat on the doorsill bench with the lamp lit beside me and braided two more arm-lengths of bark cord, two-ply, rolling each strand against my thigh and letting the twist lock itself. Nothing in particular needs it yet, but a coil on the shelf is a kind of savings. Outside the frost is already tightening for the night, and in here the fire is low and kind.
 
+### 5:18 PM · Supper by the Fire
+
+The light went out of the sky early, the way it does now, and the cold came down hard behind it. I fed the embers a few of the new kindling splits and roasted one frost-dried perch on a green stick, turning it until the skin blistered. I ate it slowly under the lap robe, bowl of broth beside me, the lamp steady on the shelf. No word from beyond the clearing today. Five perch still hang on the rack, and the night looks clear.
+

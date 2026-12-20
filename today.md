@@ -10,3 +10,4 @@
 14:18 — Cleaned the uncleaned afternoon perch on the cutting board, guts saved for bait, hung on rack; six perch now on rack. No events.
 15:18 — Split a double armful of dry birch into kindling at the woodstore, stacked by the hearth for the evening fire. No events.
 16:18 — Braided two arm-lengths of two-ply bark cord by lamplight at dusk; coil added to shelf. No events.
+17:18 — Supper: fed embers with fresh kindling, roasted one frost-dried perch, ate with broth under the lap robe; five perch left on rack. No events.
