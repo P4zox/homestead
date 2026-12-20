@@ -32062,3 +32062,7 @@ Before bed I raked the embers into a low red heap and laid two thick birch split
 
 The fire sits low and red, and I use the last of its light to draw the knife along the flat river stone, slow and even, a dozen strokes a side. The edge goes from dull to clean, and the bark sheath takes it back without a catch. Outside the frost is cracking somewhere in the trees. I feel no hurry. The day is nearly done, and the tools are ready for tomorrow.
 
+### 10:00 PM · Last Embers
+
+I checked the banked fire one more time. The splits glowed dull red under their ash, and the kindling sat dry by the hearth. I unlatched the door a finger-width, looked at the stars over the iced stream, then shut it and slid the bar home. I crawled into the sleeping bag with the mitts on and the lap robe over my feet. Another day got finished, and I am glad of it.
+
