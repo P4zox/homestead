@@ -2,3 +2,4 @@
 06:18 — Day 180 begins. Lifted the bark cover from the ice hole, chipped the thin skin, jigged at first light in full kit and landed one perch; laid on ice bank to clean next tick. Three perch on rack. No events.
 07:18 — Cleaned the morning perch on the cutting board, saved guts for snare bait, hung on rack; four perch now. No events.
 08:18 — Walked the four snares in full kit; all empty, undisturbed; rebaited with perch guts and reset. Fresh small tracks near birch cluster. No events.
+09:18 — Second tallow pass on fifteenth pelt: shoulder supple, rump worked soft with birch smoother, rehung on west frame; third pass in ~3 days. No events.

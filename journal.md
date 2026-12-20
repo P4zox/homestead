@@ -32010,3 +32010,7 @@ The perch was stiff on the ice bank, glazed with frost. I cleaned it on the cutt
 
 I went out into the pale, still cold with the hood up and the guts from this morning's perch in a bark scrap. The snow squeaked underfoot. Two loops behind the deadfall, one at the stream bank depression, one at the pinch point: all four empty, none disturbed, only a scatter of small tracks crossing near the birch cluster. I freshened the bait and reset each noose. Walking the line slowly, breath hanging in front of me, was its own kind of pleasure. Nothing caught, nothing lost.
 
+### 9:18 AM · Second Pass
+
+The pale sun has cleared the birch tops, and the door gap lets in a thin bright blade of it. I took the fifteenth hare pelt down from the west frame and laid it grain-side up on the cutting board. The first tallow had sunk in overnight, leaving the shoulder supple and the rump still a little stiff. I warmed a thumb of tallow between my palms and worked it in with the birch smoother, long strokes spine-outward, lingering on the rump until the hide gave. Then I hung it back on its frame. One more pass in a few days and it will be ready. No word from beyond the clearing today; the quiet suits me.
+
