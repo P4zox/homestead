@@ -32038,3 +32038,7 @@ The afternoon perch was waiting on the ice bank, stiff and bright with frost. I 
 
 The light is already leaning long across the frost. I took the hatchet to the woodstore and split a double armful of dry birch into kindling, thin as fingers, and stacked it by the hearth where the warmth will keep it crisp. Nothing glamorous, but a cold evening goes easier when the first flame has everything it wants. My breath hung in the air the whole time, and I did not mind it. No word from beyond the clearing today.
 
+### 4:18 PM · Dusk Cord
+
+The light is going early, as it does this deep in the year. I sat on the doorsill bench with the lamp lit beside me and braided two more arm-lengths of bark cord, two-ply, rolling each strand against my thigh and letting the twist lock itself. Nothing in particular needs it yet, but a coil on the shelf is a kind of savings. Outside the frost is already tightening for the night, and in here the fire is low and kind.
+

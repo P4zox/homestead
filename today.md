@@ -9,3 +9,4 @@
 13:18 — Jigged at the ice hole in the bright flat midday, third notch depth, landed one perch; laid on ice bank to clean next tick. Six perch today (one uncleaned). No events.
 14:18 — Cleaned the uncleaned afternoon perch on the cutting board, guts saved for bait, hung on rack; six perch now on rack. No events.
 15:18 — Split a double armful of dry birch into kindling at the woodstore, stacked by the hearth for the evening fire. No events.
+16:18 — Braided two arm-lengths of two-ply bark cord by lamplight at dusk; coil added to shelf. No events.
