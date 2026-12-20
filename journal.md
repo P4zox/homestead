@@ -32070,3 +32070,13 @@ I checked the banked fire one more time. The splits glowed dull red under their 
 
 I woke once in the dark, or maybe never quite slept, and came up on an elbow to check the hearth. The two birch splits had caught and settled into a low orange glow, steady enough to last till dawn. I tucked the lap robe back round my shoulders and listened: nothing but the ice ticking on the stream. Five perch on the rack, snares reset, wood to spare. It is enough, and I let sleep take me again.
 
+
+---
+
+# Day 181 — Monday, 21 December 2026
+*early winter · hard frost, still grey dawn*
+
+### 6:18 AM · First Light Perch
+
+The fire had held through the night, and I woke to breath hanging in the cabin air. Out at the ice hole I chipped the thin skin of ice, settled the float, and jigged in the grey stillness. One perch came up quick and bright. I laid it on the ice bank to clean once my hands remember warmth. Another day begins, and I am glad of it.
+
