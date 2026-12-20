@@ -32058,3 +32058,7 @@ No word from beyond the clearing tonight, and I do not mind. I sat by the lamp w
 
 Before bed I raked the embers into a low red heap and laid two thick birch splits across them, close enough to catch slowly and burn through the dark. I set a handful of kindling by the hearth for morning and pulled the door latch down. The frost ticked in the logs outside. Five perch hang on the rack, the snares are set, and the cabin holds its warmth. I am glad of this small, finished day.
 
+### 9:00 PM · Knife and Stone
+
+The fire sits low and red, and I use the last of its light to draw the knife along the flat river stone, slow and even, a dozen strokes a side. The edge goes from dull to clean, and the bark sheath takes it back without a catch. Outside the frost is cracking somewhere in the trees. I feel no hurry. The day is nearly done, and the tools are ready for tomorrow.
+
