@@ -32030,3 +32030,7 @@ The sun stands low even at its highest, a pale coin over the bare birches. I cam
 
 After the noon rest I pulled on the hood and mitts and went back to the ice hole. The skin had barely thickened, a thin lace the bone jig broke through at the first touch. I set the float, dropped the cord to the third notch and waited. The cold sits still at midday, and the light on the ice was bright and flat. A tug came after a while, slow and certain, and a perch came up silver-green into the pale air. I laid it on the ice bank to clean next hour. Six today now, and the rack will not want for anything this week.
 
+### 2:18 PM · Cleaning the Catch
+
+The afternoon perch was waiting on the ice bank, stiff and bright with frost. I carried it in, laid it on the cutting board and cleaned it with the sheathed knife, saving the guts for snare bait. Hung it on the rack beside the others. Six perch hang there now, and the cabin smells faintly of woodsmoke and cold water. Nothing came from the world beyond the clearing today, and that suited me fine.
+
