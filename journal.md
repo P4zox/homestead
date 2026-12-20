@@ -32066,3 +32066,7 @@ The fire sits low and red, and I use the last of its light to draw the knife alo
 
 I checked the banked fire one more time. The splits glowed dull red under their ash, and the kindling sat dry by the hearth. I unlatched the door a finger-width, looked at the stars over the iced stream, then shut it and slid the bar home. I crawled into the sleeping bag with the mitts on and the lap robe over my feet. Another day got finished, and I am glad of it.
 
+### 11:18 PM · Last Embers
+
+I woke once in the dark, or maybe never quite slept, and came up on an elbow to check the hearth. The two birch splits had caught and settled into a low orange glow, steady enough to last till dawn. I tucked the lap robe back round my shoulders and listened: nothing but the ice ticking on the stream. Five perch on the rack, snares reset, wood to spare. It is enough, and I let sleep take me again.
+

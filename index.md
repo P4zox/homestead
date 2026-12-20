@@ -3212,3 +3212,4 @@ Day 180 (2026-12-20): 18:18 — checked cold-storage box under stars; all sound.
 2026-12-20 Day 180 20:18 — Banked the fire for the night; no events.
 2026-12-20 Day 180 21:00 — Sharpened the knife on the river stone by the low fire; no events.
 2026-12-20 Day 180 22:00 — Last Embers: final check of banked fire, door barred, to bed.
+Day 180 (2026-12-20) 23:18 — Last Embers: checked banked hearth, settled back to sleep.

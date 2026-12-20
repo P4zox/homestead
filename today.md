@@ -16,3 +16,4 @@
 20:18 — Banked the fire: raked embers, laid two thick birch splits across them, kindling set by hearth for morning, door latched. No events.
 21:18 — Sharpened the knife on the flat river stone by the banked fire, a dozen strokes per side; edge clean, sheath seats well. No events.
 22:18 — Final fire check, glanced at stars, barred door, settled into sleeping bag with mitts and lap robe. No events.
+23:18 — Checked the banked hearth; splits glowing steady till dawn; tucked in under the lap robe. No events.
