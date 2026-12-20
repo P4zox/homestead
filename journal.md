@@ -32046,3 +32046,7 @@ The light is going early, as it does this deep in the year. I sat on the doorsil
 
 The light went out of the sky early, the way it does now, and the cold came down hard behind it. I fed the embers a few of the new kindling splits and roasted one frost-dried perch on a green stick, turning it until the skin blistered. I ate it slowly under the lap robe, bowl of broth beside me, the lamp steady on the shelf. No word from beyond the clearing today. Five perch still hang on the rack, and the night looks clear.
 
+### 6:18 PM · Cold Box Check
+
+After supper I pulled on the mitts and walked out under the first stars to the bark box by the door. The lid sat snug, frost furred along its seam, and inside the back legs and saddle halves were hard as stone and sound. I closed it and stood a moment with my breath hanging in front of me. The stream is silent under its ice, the pines dark against a clear sky. Nothing wants anything from me tonight, and I am glad of it.
+

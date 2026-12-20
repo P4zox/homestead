@@ -11,3 +11,4 @@
 15:18 — Split a double armful of dry birch into kindling at the woodstore, stacked by the hearth for the evening fire. No events.
 16:18 — Braided two arm-lengths of two-ply bark cord by lamplight at dusk; coil added to shelf. No events.
 17:18 — Supper: fed embers with fresh kindling, roasted one frost-dried perch, ate with broth under the lap robe; five perch left on rack. No events.
+18:18 — Walked out to the bark box by the door under first stars; lid snug, meat frozen hard and sound. No events.
