@@ -32133,3 +32133,7 @@ Dark comes early now. I took a perch from the rack, speared it on a green birch 
 
 After supper I carried the lap robe out to the doorsill bench and sat a while with the door pulled to behind me. The cold was clean and absolute, the stream sealed under a skin of starlight, and my breath rose straight up in the stillness. Six perch hang on the rack, the wood is stacked, the snares are set. Nothing asked anything of me, and I let that be enough before going in to bank the fire.
 
+### 8:18 PM · Lamplit Cord
+
+I sat by the lamp with the lap robe over my knees and braided two arm-lengths of two-ply bark cord, the strands whispering over each other while the frost ticked on the roof. Nothing is waiting on it; the coil on the shelf is already generous. But my hands like the rhythm, and the cabin is warm.
+

@@ -13,3 +13,4 @@
 17:18 — Cleaned the dusk perch at the doorsill bench with the sheathed knife; guts to far bank; hung on drying rack (seven perch on rack). No events.
 18:18 — Roasted one perch from the rack over the embers and ate it on the doorsill bench under the lap robe (six perch left on rack). No events.
 19:18 — Rested on the doorsill bench under the lap robe watching the stars over the iced stream, then went in to bank the fire; no chores. No events.
+20:18 — Braided two arm-lengths of two-ply bark cord by lamplight under the lap robe; coil added to shelf. No events.
