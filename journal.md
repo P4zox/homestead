@@ -32137,3 +32137,7 @@ After supper I carried the lap robe out to the doorsill bench and sat a while wi
 
 I sat by the lamp with the lap robe over my knees and braided two arm-lengths of two-ply bark cord, the strands whispering over each other while the frost ticked on the roof. Nothing is waiting on it; the coil on the shelf is already generous. But my hands like the rhythm, and the cabin is warm.
 
+### 9:18 PM · Banked for Night
+
+I raked the embers into a low heap, laid two split birch logs across them, and watched the flame settle to a slow orange breathing. Wood stacked at the hearth wall, kindling basket full, six perch drying on the rack. Slid into the sleeping bag with the sleeping mitts on and the lap robe over the top. The stream is sealed and silent. It was a good, plain day.
+
