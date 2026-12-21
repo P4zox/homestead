@@ -3231,3 +3231,4 @@ Day 181 (2026-12-21) 10:18 — Door-Gap Light: braided two arm-lengths of cord i
 2026-12-21 Day 181 21:18 — Banked the fire for the night and settled into the sleeping bag.
 - Day 181 (2026-12-21) 22:18 — Lay awake in the bag listening to the ice and the banked fire, then drifted toward sleep. No events.
 Day 181 (2026-12-21) 23:18 — Last Embers: drifting at the edge of sleep under the lap robe; no events.
+Day 182 (2026-12-22 Tue): 06:18 jigged first light, one perch; new day.

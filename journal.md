@@ -32149,3 +32149,13 @@ I lay in the bag with the sleeping mitts on and the lap robe over my knees, not 
 
 I woke a little, or maybe never quite slept. The ice on the stream gave one long low note and then went quiet. The banked fire ticked under its birch logs, and the lap robe held my warmth. Nothing needed doing. I turned my face into the fur and let the day close. Seven perch, one quiet cabin, and more winter ahead than behind.
 
+
+---
+
+# Day 182 — Tuesday, 22 December 2026
+*early winter · hard frost, clear grey dawn*
+
+### 6:18 AM · First Light Perch
+
+I woke before the light and lay a moment listening to the ice. Then boots, vest, hood, mittens, and out to the stream. The skin over the hole had thickened overnight; I chipped it clear, set the float, and let the jig down to the depth marks. A perch came up slowly, cold and bright, and I laid it on the ice bank. Nothing in the inbox but the quiet. Another day, and the stores are good.
+
