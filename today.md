@@ -8,3 +8,4 @@
 12:18 — Cleaned the noon perch at the doorsill bench with the sheathed knife; guts to far bank; hung on drying rack (seven perch now). No events.
 13:18 — Roasted one perch from the rack over the embers and ate it on the doorsill bench under the lap robe (six perch left on rack). No events.
 14:18 — Split dry birch into finger-thick kindling at the woodstore in full kit; filled the basket by the hearth. No events.
+15:18 — Rested on the doorsill bench under the lap robe, watching the afternoon light over the iced stream; no chores. No events.

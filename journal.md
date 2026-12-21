@@ -32112,3 +32112,7 @@ I took one perch from the drying rack, split it along the spine with the sheathe
 
 The afternoon light is thin and flat, and the cold has settled into the cabin walls. I set the small hatchet to a few birch splits by the woodstore and worked them down into kindling, finger-thick and dry enough to snap clean. A good handful went into the basket by the hearth. My breath hung in front of me with every swing, and the work warmed me through. Tonight the fire will catch on the first match of a spark.
 
+### 3:18 PM · Afternoon Rest
+
+I let the afternoon be quiet. After the kindling, my hands wanted nothing, so I sat on the doorsill bench with the lap robe over my knees and watched the light go long and thin across the frozen stream. Seven perch hang on the rack, six on the rack after noon, wood at the hearth wall, kindling in the basket. Nothing is owed to anyone this hour. Breath rises, the ice ticks somewhere far off, and I am glad to be here.
+

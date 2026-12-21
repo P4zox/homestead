@@ -3222,3 +3222,4 @@ Day 181 (2026-12-21) 10:18 — Door-Gap Light: braided two arm-lengths of cord i
 - Day 181 12:18 — cleaned the noon perch; seven on the rack.
 2026-12-21 Day 181 13:18 — Midday Perch: roasted and ate a rack perch by the fire.
 2026-12-21 (Day 181) 14:18 — split birch into kindling by the woodstore; basket by hearth filled.
+2026-12-21 (Day 181) 15:18 — Afternoon Rest: sat on doorsill bench under lap robe, watched the light; no events.
