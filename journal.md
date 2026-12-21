@@ -32108,3 +32108,7 @@ The last perch of the morning lay stiff on the ice bank where I had left it. I c
 
 I took one perch from the drying rack, split it along the spine with the sheathed knife, and propped it on a green birch stick over the embers. The skin crackled and curled. I ate it on the doorsill bench with the lap robe across my knees, the grey light thin at the door gap, the frost still holding hard outside. Plain food, warm and enough. Six perch left on the rack, and the afternoon is quiet.
 
+### 2:00 PM · Kindling in Grey Light
+
+The afternoon light is thin and flat, and the cold has settled into the cabin walls. I set the small hatchet to a few birch splits by the woodstore and worked them down into kindling, finger-thick and dry enough to snap clean. A good handful went into the basket by the hearth. My breath hung in front of me with every swing, and the work warmed me through. Tonight the fire will catch on the first match of a spark.
+
