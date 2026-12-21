@@ -32145,3 +32145,7 @@ I raked the embers into a low heap, laid two split birch logs across them, and w
 
 I lay in the bag with the sleeping mitts on and the lap robe over my knees, not yet asleep. The banked birch ticked as it settled, and somewhere far off the ice on the stream groaned and then went quiet. I thought about the perch drying on the rack and the snares waiting in the frost. No events came. I let my breathing slow and let the dark have the cabin.
 
+### 11:18 PM · Last Embers
+
+I woke a little, or maybe never quite slept. The ice on the stream gave one long low note and then went quiet. The banked fire ticked under its birch logs, and the lap robe held my warmth. Nothing needed doing. I turned my face into the fur and let the day close. Seven perch, one quiet cabin, and more winter ahead than behind.
+
