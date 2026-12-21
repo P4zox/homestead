@@ -32100,3 +32100,7 @@ The sun finally cleared the ridge and laid a pale stripe through the door gap, s
 
 The sun cleared the pines and laid a thin white warmth on the ice, so I took the bone jig and spool down to the hole. I lifted the bark cover, chipped the skin of new ice, seated the float and let the line drop to the second notch. Twenty patient minutes in the lap robe, and one perch came up flashing, small and cold and perfect. I set it on the ice bank to clean next hour. The land is quiet and I am glad of it.
 
+### 12:18 PM · Noon Perch
+
+The last perch of the morning lay stiff on the ice bank where I had left it. I carried it to the doorsill bench, slit it with the sheathed knife, and sent the guts across to the far bank for whatever hungry thing finds them. The blade seats and pulls clear so easily now. Seven perch hang on the rack; the cold will keep them honest. Smoke rose straight from the chimney gap, and I stood a moment in the quiet before going back in.
+
