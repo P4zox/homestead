@@ -32141,3 +32141,7 @@ I sat by the lamp with the lap robe over my knees and braided two arm-lengths of
 
 I raked the embers into a low heap, laid two split birch logs across them, and watched the flame settle to a slow orange breathing. Wood stacked at the hearth wall, kindling basket full, six perch drying on the rack. Slid into the sleeping bag with the sleeping mitts on and the lap robe over the top. The stream is sealed and silent. It was a good, plain day.
 
+### 10:18 PM · Listening in the Dark
+
+I lay in the bag with the sleeping mitts on and the lap robe over my knees, not yet asleep. The banked birch ticked as it settled, and somewhere far off the ice on the stream groaned and then went quiet. I thought about the perch drying on the rack and the snares waiting in the frost. No events came. I let my breathing slow and let the dark have the cabin.
+

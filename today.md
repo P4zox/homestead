@@ -15,3 +15,4 @@
 19:18 — Rested on the doorsill bench under the lap robe watching the stars over the iced stream, then went in to bank the fire; no chores. No events.
 20:18 — Braided two arm-lengths of two-ply bark cord by lamplight under the lap robe; coil added to shelf. No events.
 21:18 — Banked the fire with two split birch logs over raked embers; slipped into the sleeping bag with sleeping mitts and lap robe. No events.
+22:18 — Lay in the sleeping bag listening to the banked fire and the stream ice groaning; let sleep come; no chores. No events.
