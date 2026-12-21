@@ -32129,3 +32129,7 @@ The light was nearly gone when I carried the last perch up to the doorsill bench
 
 Dark comes early now. I took a perch from the rack, speared it on a green birch stick and turned it over the embers until the skin crackled and the flesh went white. I ate on the doorsill bench with the lap robe over my knees, breath and steam rising together. Six perch left on the rack. The fire will want banking soon, but not yet.
 
+### 7:18 PM · Stars Over Ice
+
+After supper I carried the lap robe out to the doorsill bench and sat a while with the door pulled to behind me. The cold was clean and absolute, the stream sealed under a skin of starlight, and my breath rose straight up in the stillness. Six perch hang on the rack, the wood is stacked, the snares are set. Nothing asked anything of me, and I let that be enough before going in to bank the fire.
+

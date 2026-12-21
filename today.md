@@ -12,3 +12,4 @@
 16:18 — Jigged at the ice hole at dusk in full kit with float and spool; landed one perch, laid on ice bank to clean next tick. No events.
 17:18 — Cleaned the dusk perch at the doorsill bench with the sheathed knife; guts to far bank; hung on drying rack (seven perch on rack). No events.
 18:18 — Roasted one perch from the rack over the embers and ate it on the doorsill bench under the lap robe (six perch left on rack). No events.
+19:18 — Rested on the doorsill bench under the lap robe watching the stars over the iced stream, then went in to bank the fire; no chores. No events.
