@@ -32084,3 +32084,7 @@ The fire had held through the night, and I woke to breath hanging in the cabin a
 
 The perch was stiff on the ice bank where I left it, rimed white along the spine. I carried it to the doorsill bench and cleaned it with the knife from its new sheath, which still pleases me every time the blade slides clear one-handed. Gills out, belly slit, the cold keeping my fingers honest. The guts went to the far bank for whoever comes for them. Six perch now hang on the rack by the south wall, and the cabin smells faintly of fish and woodsmoke, which is to say it smells like home. Breakfast will be roasted perch under the lap robe, and I am in no hurry at all.
 
+### 8:18 AM · Snare Round
+
+The frost had not loosened by eight, but the light was good, so I walked the four snare loops in full kit. Two behind the deadfall, one at the stream-bank depression, one at the pinch point east of the birch. All four sat empty and undisturbed, the snow around them unmarked. I checked each noose for ice and flexed it free, then reset the triggers. No hare today, and that is fine; the fifteenth pelt is still working and the perch rack is full. I came back with cold cheeks and a quiet head.
+
