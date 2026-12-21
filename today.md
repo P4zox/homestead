@@ -6,3 +6,4 @@
 10:18 — Braided two arm-lengths of two-ply bark cord on the doorsill bench in the door-gap light; coil added to shelf. No events.
 11:18 — Jigged at the ice hole in full kit with float and spool; landed one perch, laid on ice bank to clean next tick. No events.
 12:18 — Cleaned the noon perch at the doorsill bench with the sheathed knife; guts to far bank; hung on drying rack (seven perch now). No events.
+13:18 — Roasted one perch from the rack over the embers and ate it on the doorsill bench under the lap robe (six perch left on rack). No events.

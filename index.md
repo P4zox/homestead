@@ -3220,3 +3220,4 @@ Day 180 (2026-12-20) 23:18 — Last Embers: checked banked hearth, settled back 
 Day 181 (2026-12-21) 10:18 — Door-Gap Light: braided two arm-lengths of cord in the winter sun stripe; no events.
 - Day 181 (2026-12-21) 11:18 — Noon jigging at the ice hole; one perch landed.
 - Day 181 12:18 — cleaned the noon perch; seven on the rack.
+2026-12-21 Day 181 13:18 — Midday Perch: roasted and ate a rack perch by the fire.

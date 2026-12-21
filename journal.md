@@ -32104,3 +32104,7 @@ The sun cleared the pines and laid a thin white warmth on the ice, so I took the
 
 The last perch of the morning lay stiff on the ice bank where I had left it. I carried it to the doorsill bench, slit it with the sheathed knife, and sent the guts across to the far bank for whatever hungry thing finds them. The blade seats and pulls clear so easily now. Seven perch hang on the rack; the cold will keep them honest. Smoke rose straight from the chimney gap, and I stood a moment in the quiet before going back in.
 
+### 1:18 PM · Midday Perch
+
+I took one perch from the drying rack, split it along the spine with the sheathed knife, and propped it on a green birch stick over the embers. The skin crackled and curled. I ate it on the doorsill bench with the lap robe across my knees, the grey light thin at the door gap, the frost still holding hard outside. Plain food, warm and enough. Six perch left on the rack, and the afternoon is quiet.
+
