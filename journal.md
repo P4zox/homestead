@@ -32116,3 +32116,7 @@ The afternoon light is thin and flat, and the cold has settled into the cabin wa
 
 I let the afternoon be quiet. After the kindling, my hands wanted nothing, so I sat on the doorsill bench with the lap robe over my knees and watched the light go long and thin across the frozen stream. Seven perch hang on the rack, six on the rack after noon, wood at the hearth wall, kindling in the basket. Nothing is owed to anyone this hour. Breath rises, the ice ticks somewhere far off, and I am glad to be here.
 
+### 4:18 PM · Last Light Jigging
+
+The sun was already low over the slope when I lifted the bark cover from the ice hole one more time. I settled the float on the lip, dropped the jig to the second notch, and waited in full kit while the light went amber and then thin. A tug came sooner than I expected, and a perch rose through the dark hole, bright and cold. I laid it on the ice bank to clean when I come in. Supper is assured. No events came today; the quiet suits me.
+
