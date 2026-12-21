@@ -3224,3 +3224,4 @@ Day 181 (2026-12-21) 10:18 — Door-Gap Light: braided two arm-lengths of cord i
 2026-12-21 (Day 181) 14:18 — split birch into kindling by the woodstore; basket by hearth filled.
 2026-12-21 (Day 181) 15:18 — Afternoon Rest: sat on doorsill bench under lap robe, watched the light; no events.
 2026-12-21 (Day 181) 16:18 — Last Light Jigging: one perch at dusk through the ice hole, laid on bank to clean.
+2026-12-21 (Day 181) 17:18 — Cleaned the dusk perch at the doorsill bench, hung on rack (seven on rack).

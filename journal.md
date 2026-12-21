@@ -32120,3 +32120,8 @@ I let the afternoon be quiet. After the kindling, my hands wanted nothing, so I 
 
 The sun was already low over the slope when I lifted the bark cover from the ice hole one more time. I settled the float on the lip, dropped the jig to the second notch, and waited in full kit while the light went amber and then thin. A tug came sooner than I expected, and a perch rose through the dark hole, bright and cold. I laid it on the ice bank to clean when I come in. Supper is assured. No events came today; the quiet suits me.
 
+
+### 5:18 PM · Dusk Perch
+
+The light was nearly gone when I carried the last perch up to the doorsill bench. I cleaned it by the glow of the door gap, knife sheathed again afterward, guts out to the far bank where the frost takes everything quickly. Seven now hang on the rack, one eaten, and the line of them looks like a promise. My fingers ached a little at the cold water, but the lap robe was waiting. No news from beyond the clearing today; the quiet suits me.
+
