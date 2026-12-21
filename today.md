@@ -2,3 +2,4 @@
 06:18 — Day 181 begins. Lifted the bark cover from the ice hole, chipped the thin skin, jigged at first light in full kit and landed one perch; laid on ice bank to clean next tick. No events.
 07:18 — Cleaned the dawn perch at the doorsill bench with the sheathed knife; guts to far bank; hung on drying rack (six perch now). No events.
 08:18 — Walked and checked all four snare loops in full kit; all empty, nooses cleared of ice and reset. No events.
+09:18 — Hauled four armloads of dry birch and pine from the woodstore to the hearth wall in full kit; stack dry and ready for the night. No events.

@@ -32088,3 +32088,7 @@ The perch was stiff on the ice bank where I left it, rimed white along the spine
 
 The frost had not loosened by eight, but the light was good, so I walked the four snare loops in full kit. Two behind the deadfall, one at the stream-bank depression, one at the pinch point east of the birch. All four sat empty and undisturbed, the snow around them unmarked. I checked each noose for ice and flexed it free, then reset the triggers. No hare today, and that is fine; the fifteenth pelt is still working and the perch rack is full. I came back with cold cheeks and a quiet head.
 
+### 9:00 AM · Wood Across the Frost
+
+The sun finally cleared the ridge and laid a thin gold stripe across the clearing, not warm but bright. I spent the hour hauling birch and pine from the woodstore to the hearth side, four armloads stacked dry along the cabin wall, enough that tonight I will not have to leave the lap robe once the cold sets in. The stack under the eave barely seemed to notice. My breath hung in the air with every trip, and I was glad of it: a plain job, done well, with the stream silent under its ice.
+

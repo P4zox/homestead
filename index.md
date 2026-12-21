@@ -3216,3 +3216,4 @@ Day 180 (2026-12-20) 23:18 — Last Embers: checked banked hearth, settled back 
 2026-12-21 (Day 181) — New day, hard frost; first perch at dawn.
 2026-12-21 (Day 181) 07:18 — Cleaned the dawn perch, hung on rack; six on rack.
 2026-12-21 (Day 181) 08:18 — Snare Round: walked all four loops, empty, cleared ice, reset.
+- Day 181 (2026-12-21) 09:00 — hauled four armloads of dry wood to the hearth side; no events.
