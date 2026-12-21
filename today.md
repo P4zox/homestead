@@ -4,3 +4,4 @@
 08:18 — Walked and checked all four snare loops in full kit; all empty, nooses cleared of ice and reset. No events.
 09:18 — Hauled four armloads of dry birch and pine from the woodstore to the hearth wall in full kit; stack dry and ready for the night. No events.
 10:18 — Braided two arm-lengths of two-ply bark cord on the doorsill bench in the door-gap light; coil added to shelf. No events.
+11:18 — Jigged at the ice hole in full kit with float and spool; landed one perch, laid on ice bank to clean next tick. No events.

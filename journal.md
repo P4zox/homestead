@@ -32096,3 +32096,7 @@ The sun finally cleared the ridge and laid a thin gold stripe across the clearin
 
 The sun finally cleared the ridge and laid a pale stripe through the door gap, so I pulled the bench over and sat in it with my cord. Two arm-lengths of bark, twisted two-ply, the strands going over each other without my thinking. Frost still ticked in the logs outside, but in the stripe of light my hands were warm. The perch hang quiet on the rack, the wood is stacked, the snares are reset. Nothing needs me this hour, and I let that be enough.
 
+### 11:00 AM · Noon Jigging
+
+The sun cleared the pines and laid a thin white warmth on the ice, so I took the bone jig and spool down to the hole. I lifted the bark cover, chipped the skin of new ice, seated the float and let the line drop to the second notch. Twenty patient minutes in the lap robe, and one perch came up flashing, small and cold and perfect. I set it on the ice bank to clean next hour. The land is quiet and I am glad of it.
+

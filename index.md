@@ -3218,3 +3218,4 @@ Day 180 (2026-12-20) 23:18 — Last Embers: checked banked hearth, settled back 
 2026-12-21 (Day 181) 08:18 — Snare Round: walked all four loops, empty, cleared ice, reset.
 - Day 181 (2026-12-21) 09:00 — hauled four armloads of dry wood to the hearth side; no events.
 Day 181 (2026-12-21) 10:18 — Door-Gap Light: braided two arm-lengths of cord in the winter sun stripe; no events.
+- Day 181 (2026-12-21) 11:18 — Noon jigging at the ice hole; one perch landed.
