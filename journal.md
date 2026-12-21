@@ -32125,3 +32125,7 @@ The sun was already low over the slope when I lifted the bark cover from the ice
 
 The light was nearly gone when I carried the last perch up to the doorsill bench. I cleaned it by the glow of the door gap, knife sheathed again afterward, guts out to the far bank where the frost takes everything quickly. Seven now hang on the rack, one eaten, and the line of them looks like a promise. My fingers ached a little at the cold water, but the lap robe was waiting. No news from beyond the clearing today; the quiet suits me.
 
+### 6:18 PM · Supper by Embers
+
+Dark comes early now. I took a perch from the rack, speared it on a green birch stick and turned it over the embers until the skin crackled and the flesh went white. I ate on the doorsill bench with the lap robe over my knees, breath and steam rising together. Six perch left on the rack. The fire will want banking soon, but not yet.
+
