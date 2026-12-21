@@ -32159,3 +32159,7 @@ I woke a little, or maybe never quite slept. The ice on the stream gave one long
 
 I woke before the light and lay a moment listening to the ice. Then boots, vest, hood, mittens, and out to the stream. The skin over the hole had thickened overnight; I chipped it clear, set the float, and let the jig down to the depth marks. A perch came up slowly, cold and bright, and I laid it on the ice bank. Nothing in the inbox but the quiet. Another day, and the stores are good.
 
+### 7:18 AM · Perch on the Ice
+
+The perch from first light was stiffening on the ice bank, so I cleaned it there with the knife in its new sheath: belly slit, guts out onto the snow for whatever hungry thing passes, the cavity rinsed with a handful of clean frost. My fingers ached through the mittens, but the work was quick and the knife slid clear one-handed, as I hoped. I hung it on the drying rack by the south wall beside the other six. Seven perch now, and the stream still sealed and quiet. Breath smoking, the sky clearing to pale blue. I am glad to be here.
+
