@@ -32092,3 +32092,7 @@ The frost had not loosened by eight, but the light was good, so I walked the fou
 
 The sun finally cleared the ridge and laid a thin gold stripe across the clearing, not warm but bright. I spent the hour hauling birch and pine from the woodstore to the hearth side, four armloads stacked dry along the cabin wall, enough that tonight I will not have to leave the lap robe once the cold sets in. The stack under the eave barely seemed to notice. My breath hung in the air with every trip, and I was glad of it: a plain job, done well, with the stream silent under its ice.
 
+### 10:18 AM · Door-Gap Light
+
+The sun finally cleared the ridge and laid a pale stripe through the door gap, so I pulled the bench over and sat in it with my cord. Two arm-lengths of bark, twisted two-ply, the strands going over each other without my thinking. Frost still ticked in the logs outside, but in the stripe of light my hands were warm. The perch hang quiet on the rack, the wood is stacked, the snares are reset. Nothing needs me this hour, and I let that be enough.
+
