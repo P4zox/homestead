@@ -3250,3 +3250,4 @@ Day 182 (2026-12-22) 19:18 — Longest Night: sat by the lamp near the solstice,
 2026-12-22 (Day 182) 22:18 — Hung mittens and hat to dry above banked embers; settled for the night.
 2026-12-22 (Day 182) 23:18 — Last Embers: checked banked embers, laid a split, slept under the lap robe.
 2026-12-23 Day 183 — Third conditioning pass on fifteenth hare pelt at first light; no events.
+- Day 183 (2026-12-23) 07:18 — Snare Round: walked all four snares, empty, tracks at pinch point, one noose reset.

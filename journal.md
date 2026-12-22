@@ -32237,3 +32237,7 @@ One last check before sleep. I lifted the ash from the banked embers and found t
 
 I woke to breath-smoke and the lap robe heavy with warmth. A birch split on the embers, and the cabin came back to itself. By the grey first light I took down the fifteenth pelt and gave it its third pass: tallow pressed into the grain, shoulder first, long strokes spine-outward with the birch smoother. It has the even sheen now, crown to hem. I hung it grain-side down to settle. The solstice has turned, and the days will lengthen, however slowly. No news from outside; the clearing is quiet.
 
+### 7:18 AM · Snare Round
+
+Frost still ringing in the branches, I walked the four snare lines before the sun cleared the ridge. Two behind the deadfall, one at the stream bank, one at the pinch point: all four empty, loops undisturbed, only a scatter of hare tracks crossing the pinch point and going on. No disappointment in it; the tracks mean they are still here. I reset a slipped noose with cold fingers inside the mittens, and came back to the cabin with my breath trailing behind me.
+
