@@ -3247,3 +3247,4 @@ Day 182 (2026-12-22) 11:18 — Eighth Perch: cleaned and racked the eighth perch
 Day 182 (2026-12-22) 19:18 — Longest Night: sat by the lamp near the solstice, reflected on the year, banked embers.
 2026-12-22 20:18 Day 182 — Last Chores: stacked dry birch by hearth for morning.
 2026-12-22 21:18 Day 182 — Last Look Outside: stepped out under the stars, latched door, checked embers, bedded down.
+2026-12-22 (Day 182) 22:18 — Hung mittens and hat to dry above banked embers; settled for the night.

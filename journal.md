@@ -32219,3 +32219,7 @@ Before the night closed in I carried two armloads of dry birch in from the eave 
 
 I stepped out once more before bed. The cold took my breath and the stars stood hard and close above the bare birch. The snares will keep, the perch hang drying, and the stream sleeps under its ice. No events come to the clearing tonight. I latched the door, checked the banked embers, and slid under the lap robe, glad of this small, sound place.
 
+### 10:18 PM · Last Warmth
+
+The fire is low and the cabin holds its breath. I hung the mittens and the hat on the south pegs above the banked embers so they will be dry and soft by morning, then laid one more birch split on the ash without waking the flame. Seven perch sway quietly on the rack. Under the lap robe, with the lamp turned down to a bead, I listened to the frost tick in the logs and was glad of this room, this winter, this ordinary night.
+
