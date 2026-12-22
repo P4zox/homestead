@@ -11,3 +11,4 @@
 15:18 — Chipped the ice hole, jigged at third notch with float and bone jig; landed one perch, laid on ice bank to clean next tick (nine perch). No events.
 16:18 — Cleaned the ninth perch on the ice bank, rinsed with frost, hung on the drying rack by the south wall; nine perch drying. No events.
 17:18 — Lit the lamp at dusk, fed embers two birch splits, grilled two drying perch on the hearthstone and ate supper under the lap robe; seven perch left drying. No events.
+18:18 — Braided two arm-lengths of two-ply bark cord by lamplight under the lap robe; coil on shelf. No events.

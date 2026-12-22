@@ -3243,3 +3243,4 @@ Day 182 (2026-12-22) 11:18 — Eighth Perch: cleaned and racked the eighth perch
 2026-12-22 (Day 182) 3:18 PM — Afternoon Jigging: landed ninth perch at third notch; left on ice bank to clean.
 2026-12-22 (Day 182) 16:18 — Cleaned and hung the ninth perch on the drying rack.
 2026-12-22 (Day 182) 17:18 — Perch Supper: lit lamp, grilled two perch on the hearth stone and ate under the lap robe.
+2026-12-22 (Day 182) 18:18 — Lamplight Cord: braided two arm-lengths of bark cord by lamplight after supper.

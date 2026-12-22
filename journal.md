@@ -32203,3 +32203,7 @@ The light was already thinning when I knelt on the ice bank with the keen knife.
 
 Dusk came down early, the way it does now. I lit the lamp from the embers, fed the fire two birch splits, and took two of the drying perch down from the rack. I laid them on the hot flat stone by the coals until the skin blistered and the flesh flaked white. I ate slowly under the lap robe with the door latched. Outside the stream stays sealed and the cold settles in blue. Nine perch drying is a good store, and tonight I was only glad of the warmth.
 
+### 6:18 PM · Lamplight Cord
+
+The frost is hard outside and the lamp burns steady on the shelf. With supper settled, I sat under the lap robe and stripped inner bark into thin ribbons, then twisted and doubled them into two arm-lengths of two-ply cord. My hands know the rhythm now without asking. The coil on the shelf grows, and there is something quietly good in having more than enough. No events reached me today.
+
