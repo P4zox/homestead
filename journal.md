@@ -32191,3 +32191,7 @@ The sun sits low even at midday, a pale coin behind bare birch. I took the axe t
 
 The light is low and grey by mid-afternoon now, so I sat in the door gap with the lap robe over my knees and the flat river stone on my thigh. A little tallow, a little spit, and the knife went over the stone in long even strokes, the way I have learned to hold the angle. The edge that has carved pegs and cut marten and scored bark all season was dull enough to drag, and now it takes a hair off my wrist clean. Small work, but everything else I make depends on it. Frost ticks in the pines. I slid the blade home in its bark sheath and felt quietly pleased.
 
+### 3:18 PM · Afternoon Jigging
+
+The light was already leaning long and gold-grey across the ice when I carried the jig down. I chipped the skin off the hole, seated the bark float, and let the cord run to the third notch. It took a patient while, hands tucked in the mittens between lifts, breath hanging in front of me. Then a soft tug, and a ninth perch came up bright through the black water. I laid it on the ice bank to clean next hour and stood a moment watching the frost haze turn pink on the far slope. No events today.
+

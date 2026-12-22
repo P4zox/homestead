@@ -3240,3 +3240,4 @@ Day 182 (2026-12-22) 11:18 — Eighth Perch: cleaned and racked the eighth perch
 2026-12-22 12:18 — Day 182: rested by the embers at noon, ate dried perch. No events.
 - Day 182 (2026-12-22) 13:18 — Split a dozen birch kindling sticks at the woodstore; kindling box restocked.
 2026-12-22 (Day 182) 14:18 — Whetted the knife on the river stone in the door gap; no events.
+2026-12-22 (Day 182) 3:18 PM — Afternoon Jigging: landed ninth perch at third notch; left on ice bank to clean.
