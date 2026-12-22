@@ -32175,3 +32175,7 @@ With the broth warm in me I pulled on the hood, mittens and boots and walked the
 
 The sun is up over the ridge now, thin and white, and the ice hole had skinned over again in the hour I was away. I chipped it clear, seated the bark float, and let the jig down to the second notch. Patience, mostly. The cord twitched once, and I drew up a plump perch, silver-green and stiff with cold. I laid it on the ice bank to clean next hour. Eight fish, counting this one, and the snares are quiet. No new events today, only the bright hard cold, and I am glad of the vest, the hood, the mitts.
 
+### 11:18 AM · Eighth Perch
+
+The eighth perch was stiff and bright on the ice bank where I left it. I cleaned it with the knife, rinsed the cavity with a handful of frost, and hung it on the drying rack by the south wall beside the others. Eight now, in a row, turning slowly in the cabin warmth. My hands ached a little in the cold before I pulled the mittens back on. The stream is silent under its ice, and I felt content just watching the fish dry.
+
