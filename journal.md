@@ -32179,3 +32179,7 @@ The sun is up over the ridge now, thin and white, and the ice hole had skinned o
 
 The eighth perch was stiff and bright on the ice bank where I left it. I cleaned it with the knife, rinsed the cavity with a handful of frost, and hung it on the drying rack by the south wall beside the others. Eight now, in a row, turning slowly in the cabin warmth. My hands ached a little in the cold before I pulled the mittens back on. The stream is silent under its ice, and I felt content just watching the fish dry.
 
+### 12:18 PM · Noon Embers
+
+Noon, and the frost has not loosened its hold. I fed the embers two dry birch splits and sat on the doorsill bench with the lap robe over my knees, eating a strip of dried perch slowly. Eight fish hang drying by the south wall; the cabin smells of smoke and cold water. Nothing needed doing, so I let myself simply sit and watch my breath thin in the warming air.
+
