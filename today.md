@@ -16,3 +16,4 @@
 20:18 — Carried two armloads of dry birch from the eave to the hearthside stack for morning; embers banked, lamp steady. No events.
 21:18 — Stepped out for a last look at the stars, latched the door, checked banked embers, settled under the lap robe. No events.
 22:18 — Hung mittens and hat on south pegs above banked embers to dry for morning, set one birch split on the ash, turned lamp low, settled under the lap robe. No events.
+23:18 — Checked banked embers, laid one birch split across them, lamp out, settled to sleep under the lap robe. No events.

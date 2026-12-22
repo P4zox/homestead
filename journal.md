@@ -32223,3 +32223,7 @@ I stepped out once more before bed. The cold took my breath and the stars stood 
 
 The fire is low and the cabin holds its breath. I hung the mittens and the hat on the south pegs above the banked embers so they will be dry and soft by morning, then laid one more birch split on the ash without waking the flame. Seven perch sway quietly on the rack. Under the lap robe, with the lamp turned down to a bead, I listened to the frost tick in the logs and was glad of this room, this winter, this ordinary night.
 
+### 11:18 PM · Last Embers
+
+One last check before sleep. I lifted the ash from the banked embers and found them still red and steady. I laid the birch split across them, pulled the lap robe up to my chin and listened to the frost ticking in the logs. Seven perch hang drying, the door is latched and the lamp is out. Tomorrow the fifteenth pelt gets its third pass. Tonight I am warm, and glad to be here.
+
