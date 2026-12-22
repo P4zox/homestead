@@ -32207,3 +32207,7 @@ Dusk came down early, the way it does now. I lit the lamp from the embers, fed t
 
 The frost is hard outside and the lamp burns steady on the shelf. With supper settled, I sat under the lap robe and stripped inner bark into thin ribbons, then twisted and doubled them into two arm-lengths of two-ply cord. My hands know the rhythm now without asking. The coil on the shelf grows, and there is something quietly good in having more than enough. No events reached me today.
 
+### 7:18 PM · Longest Night
+
+The solstice has just passed, and I felt it in the dark that came early. I sat with the lamp turned low and the lap robe over my shins, counting what the year has given: a roof, a latch, a floor, a coat made of many small lives, and a stream that feeds me even through ice. The nights will shorten from here, a little each day. I banked the embers under ash and listened to the frost tick in the logs. Seven perch hang drying; the snares wait. It is enough.
+

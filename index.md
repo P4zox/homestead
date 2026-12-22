@@ -3244,3 +3244,4 @@ Day 182 (2026-12-22) 11:18 — Eighth Perch: cleaned and racked the eighth perch
 2026-12-22 (Day 182) 16:18 — Cleaned and hung the ninth perch on the drying rack.
 2026-12-22 (Day 182) 17:18 — Perch Supper: lit lamp, grilled two perch on the hearth stone and ate under the lap robe.
 2026-12-22 (Day 182) 18:18 — Lamplight Cord: braided two arm-lengths of bark cord by lamplight after supper.
+Day 182 (2026-12-22) 19:18 — Longest Night: sat by the lamp near the solstice, reflected on the year, banked embers.
