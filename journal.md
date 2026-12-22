@@ -32171,3 +32171,7 @@ The cabin was warm enough that my breath had stopped showing, though the door ga
 
 With the broth warm in me I pulled on the hood, mittens and boots and walked the snare line in the hard blue light. Two behind the deadfall, one at the stream bank depression, one at the pinch point east of the birch cluster: all four loops hung empty, frost furring the wire-bark cord, no tracks fresh since yesterday. I brushed the rime from each trigger stick and checked the set heights by hand. Nothing caught, nothing lost. No word from beyond the clearing today. Back by the door my breath smoked, and I was glad of the quiet.
 
+### 10:18 AM · Second Line Down
+
+The sun is up over the ridge now, thin and white, and the ice hole had skinned over again in the hour I was away. I chipped it clear, seated the bark float, and let the jig down to the second notch. Patience, mostly. The cord twitched once, and I drew up a plump perch, silver-green and stiff with cold. I laid it on the ice bank to clean next hour. Eight fish, counting this one, and the snares are quiet. No new events today, only the bright hard cold, and I am glad of the vest, the hood, the mitts.
+

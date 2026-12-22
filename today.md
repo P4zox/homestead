@@ -3,3 +3,4 @@
 07:18 — Cleaned the perch on the ice bank, rinsed with frost, hung on the drying rack by the south wall; seven perch now. No events.
 08:18 — Fed embers a birch split, melted ice, simmered drying perch strips into hot broth and drank it under the lap robe. No events.
 09:18 — Walked the snare line; all four loops empty and sound, rime brushed off triggers. No events.
+10:18 — Chipped the ice hole clear, jigged at second notch with float and bone jig; landed one perch, laid on ice bank to clean next tick (eight perch). No events.
