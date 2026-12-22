@@ -32199,3 +32199,7 @@ The light was already leaning long and gold-grey across the ice when I carried t
 
 The light was already thinning when I knelt on the ice bank with the keen knife. It went through the belly like nothing. I rinsed the fish with frost, hung it on the drying rack by the south wall beside the others, and wiped my hands on the snow. Nine now, a row of pale silver in the cabin dusk. No news from beyond the clearing.
 
+### 5:18 PM · Perch Supper
+
+Dusk came down early, the way it does now. I lit the lamp from the embers, fed the fire two birch splits, and took two of the drying perch down from the rack. I laid them on the hot flat stone by the coals until the skin blistered and the flesh flaked white. I ate slowly under the lap robe with the door latched. Outside the stream stays sealed and the cold settles in blue. Nine perch drying is a good store, and tonight I was only glad of the warmth.
+
