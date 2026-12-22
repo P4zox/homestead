@@ -14,3 +14,4 @@
 18:18 — Braided two arm-lengths of two-ply bark cord by lamplight under the lap robe; coil on shelf. No events.
 19:18 — Sat by low lamp under the lap robe, reflected near the solstice, banked embers under ash; seven perch drying. No events.
 20:18 — Carried two armloads of dry birch from the eave to the hearthside stack for morning; embers banked, lamp steady. No events.
+21:18 — Stepped out for a last look at the stars, latched the door, checked banked embers, settled under the lap robe. No events.

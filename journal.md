@@ -32215,3 +32215,7 @@ The solstice has just passed, and I felt it in the dark that came early. I sat w
 
 Before the night closed in I carried two armloads of dry birch in from the eave and stacked them beside the hearthstone, where they will be warm and waiting at first light. The embers sat low and red under their ash blanket. Outside the frost cracked in the dark, and inside the lamp held steady. Seven perch hang drying, the snares wait, and the solstice is nearly here. It is enough.
 
+### 9:18 PM · Last Look Outside
+
+I stepped out once more before bed. The cold took my breath and the stars stood hard and close above the bare birch. The snares will keep, the perch hang drying, and the stream sleeps under its ice. No events come to the clearing tonight. I latched the door, checked the banked embers, and slid under the lap robe, glad of this small, sound place.
+
