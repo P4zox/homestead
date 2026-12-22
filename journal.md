@@ -32183,3 +32183,7 @@ The eighth perch was stiff and bright on the ice bank where I left it. I cleaned
 
 Noon, and the frost has not loosened its hold. I fed the embers two dry birch splits and sat on the doorsill bench with the lap robe over my knees, eating a strip of dried perch slowly. Eight fish hang drying by the south wall; the cabin smells of smoke and cold water. Nothing needed doing, so I let myself simply sit and watch my breath thin in the warming air.
 
+### 1:18 PM · Kindling by Daylight
+
+The sun sits low even at midday, a pale coin behind bare birch. I took the axe to the woodstore and split a dozen thin sticks from a dry birch round, stacking them in the kindling box by the door. The cold rings the blade clean. Eight perch hang drying, the snares wait, and the fire has what it needs for the night. Small work, and it settles me.
+

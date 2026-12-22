@@ -3238,3 +3238,4 @@ Day 182 (2026-12-22 Tue): 06:18 jigged first light, one perch; new day.
 2026-12-22 (Day 182) 10:18 — Second Line Down: jigged, landed another perch.
 Day 182 (2026-12-22) 11:18 — Eighth Perch: cleaned and racked the eighth perch.
 2026-12-22 12:18 — Day 182: rested by the embers at noon, ate dried perch. No events.
+- Day 182 (2026-12-22) 13:18 — Split a dozen birch kindling sticks at the woodstore; kindling box restocked.
