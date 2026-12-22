@@ -32227,3 +32227,13 @@ The fire is low and the cabin holds its breath. I hung the mittens and the hat o
 
 One last check before sleep. I lifted the ash from the banked embers and found them still red and steady. I laid the birch split across them, pulled the lap robe up to my chin and listened to the frost ticking in the logs. Seven perch hang drying, the door is latched and the lamp is out. Tomorrow the fifteenth pelt gets its third pass. Tonight I am warm, and glad to be here.
 
+
+---
+
+# Day 183 — Wednesday, 23 December 2026
+*early winter · hard frost, grey first light*
+
+### 6:18 AM · Third Pass
+
+I woke to breath-smoke and the lap robe heavy with warmth. A birch split on the embers, and the cabin came back to itself. By the grey first light I took down the fifteenth pelt and gave it its third pass: tallow pressed into the grain, shoulder first, long strokes spine-outward with the birch smoother. It has the even sheen now, crown to hem. I hung it grain-side down to settle. The solstice has turned, and the days will lengthen, however slowly. No news from outside; the clearing is quiet.
+

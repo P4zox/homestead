@@ -3249,3 +3249,4 @@ Day 182 (2026-12-22) 19:18 — Longest Night: sat by the lamp near the solstice,
 2026-12-22 21:18 Day 182 — Last Look Outside: stepped out under the stars, latched door, checked embers, bedded down.
 2026-12-22 (Day 182) 22:18 — Hung mittens and hat to dry above banked embers; settled for the night.
 2026-12-22 (Day 182) 23:18 — Last Embers: checked banked embers, laid a split, slept under the lap robe.
+2026-12-23 Day 183 — Third conditioning pass on fifteenth hare pelt at first light; no events.
