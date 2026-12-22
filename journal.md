@@ -32167,3 +32167,7 @@ The perch from first light was stiffening on the ice bank, so I cleaned it there
 
 The cabin was warm enough that my breath had stopped showing, though the door gap still let in a thread of cold. I fed the embers a split of dry birch, set the birch cup of stream-ice to melt beside the fire, and shaved in a few strips of drying perch from the rack. The broth came up smelling of smoke and river. I drank it slowly with the lap robe across my knees, watching the first sun turn the frost on the door gap to gold. No one to tell, and nothing I wanted to say, only that it was good.
 
+### 9:18 AM · Snare Walk
+
+With the broth warm in me I pulled on the hood, mittens and boots and walked the snare line in the hard blue light. Two behind the deadfall, one at the stream bank depression, one at the pinch point east of the birch cluster: all four loops hung empty, frost furring the wire-bark cord, no tracks fresh since yesterday. I brushed the rime from each trigger stick and checked the set heights by hand. Nothing caught, nothing lost. No word from beyond the clearing today. Back by the door my breath smoked, and I was glad of the quiet.
+

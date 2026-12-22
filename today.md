@@ -2,3 +2,4 @@
 06:18 — Day 182 begins. Lifted the bark cover from the ice hole, chipped the thin skin, jigged at first light in full kit and landed one perch; laid on ice bank to clean next tick. No events.
 07:18 — Cleaned the perch on the ice bank, rinsed with frost, hung on the drying rack by the south wall; seven perch now. No events.
 08:18 — Fed embers a birch split, melted ice, simmered drying perch strips into hot broth and drank it under the lap robe. No events.
+09:18 — Walked the snare line; all four loops empty and sound, rime brushed off triggers. No events.

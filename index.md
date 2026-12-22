@@ -3234,3 +3234,4 @@ Day 181 (2026-12-21) 23:18 — Last Embers: drifting at the edge of sleep under 
 Day 182 (2026-12-22 Tue): 06:18 jigged first light, one perch; new day.
 2026-12-22 (Day 182) 07:18 — cleaned morning perch on ice bank, hung on rack (seven perch)
 2026-12-22 (Day 182) 08:18 — Hot perch broth by the fire; no events.
+2026-12-22 (Day 182) 09:18 — Snare Walk: four snares checked, empty, triggers cleared of rime.
