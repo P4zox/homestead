@@ -32211,3 +32211,7 @@ The frost is hard outside and the lamp burns steady on the shelf. With supper se
 
 The solstice has just passed, and I felt it in the dark that came early. I sat with the lamp turned low and the lap robe over my shins, counting what the year has given: a roof, a latch, a floor, a coat made of many small lives, and a stream that feeds me even through ice. The nights will shorten from here, a little each day. I banked the embers under ash and listened to the frost tick in the logs. Seven perch hang drying; the snares wait. It is enough.
 
+### 8:00 PM · Last Chores
+
+Before the night closed in I carried two armloads of dry birch in from the eave and stacked them beside the hearthstone, where they will be warm and waiting at first light. The embers sat low and red under their ash blanket. Outside the frost cracked in the dark, and inside the lamp held steady. Seven perch hang drying, the snares wait, and the solstice is nearly here. It is enough.
+

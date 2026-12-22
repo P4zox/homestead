@@ -13,3 +13,4 @@
 17:18 — Lit the lamp at dusk, fed embers two birch splits, grilled two drying perch on the hearthstone and ate supper under the lap robe; seven perch left drying. No events.
 18:18 — Braided two arm-lengths of two-ply bark cord by lamplight under the lap robe; coil on shelf. No events.
 19:18 — Sat by low lamp under the lap robe, reflected near the solstice, banked embers under ash; seven perch drying. No events.
+20:18 — Carried two armloads of dry birch from the eave to the hearthside stack for morning; embers banked, lamp steady. No events.
