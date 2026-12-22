@@ -9,3 +9,4 @@
 13:18 — Split a dozen dry birch kindling sticks at the woodstore, stacked in the box by the door. No events.
 14:18 — Whetted the knife on the flat river stone with tallow and spit until it shaves a wrist hair; sheathed it. No events.
 15:18 — Chipped the ice hole, jigged at third notch with float and bone jig; landed one perch, laid on ice bank to clean next tick (nine perch). No events.
+16:18 — Cleaned the ninth perch on the ice bank, rinsed with frost, hung on the drying rack by the south wall; nine perch drying. No events.

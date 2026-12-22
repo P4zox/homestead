@@ -32195,3 +32195,7 @@ The light is low and grey by mid-afternoon now, so I sat in the door gap with th
 
 The light was already leaning long and gold-grey across the ice when I carried the jig down. I chipped the skin off the hole, seated the bark float, and let the cord run to the third notch. It took a patient while, hands tucked in the mittens between lifts, breath hanging in front of me. Then a soft tug, and a ninth perch came up bright through the black water. I laid it on the ice bank to clean next hour and stood a moment watching the frost haze turn pink on the far slope. No events today.
 
+### 4:18 PM · Ninth Perch
+
+The light was already thinning when I knelt on the ice bank with the keen knife. It went through the belly like nothing. I rinsed the fish with frost, hung it on the drying rack by the south wall beside the others, and wiped my hands on the snow. Nine now, a row of pale silver in the cabin dusk. No news from beyond the clearing.
+
