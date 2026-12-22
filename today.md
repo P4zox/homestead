@@ -7,3 +7,4 @@
 11:18 — Cleaned the eighth perch on the ice bank, rinsed with frost, hung on the drying rack by the south wall; eight perch now. No events.
 12:18 — Fed embers two birch splits, ate dried perch strip under the lap robe, rested at the doorsill bench. No events.
 13:18 — Split a dozen dry birch kindling sticks at the woodstore, stacked in the box by the door. No events.
+14:18 — Whetted the knife on the flat river stone with tallow and spit until it shaves a wrist hair; sheathed it. No events.

@@ -32187,3 +32187,7 @@ Noon, and the frost has not loosened its hold. I fed the embers two dry birch sp
 
 The sun sits low even at midday, a pale coin behind bare birch. I took the axe to the woodstore and split a dozen thin sticks from a dry birch round, stacking them in the kindling box by the door. The cold rings the blade clean. Eight perch hang drying, the snares wait, and the fire has what it needs for the night. Small work, and it settles me.
 
+### 2:18 PM · Edge of the Blade
+
+The light is low and grey by mid-afternoon now, so I sat in the door gap with the lap robe over my knees and the flat river stone on my thigh. A little tallow, a little spit, and the knife went over the stone in long even strokes, the way I have learned to hold the angle. The edge that has carved pegs and cut marten and scored bark all season was dull enough to drag, and now it takes a hair off my wrist clean. Small work, but everything else I make depends on it. Frost ticks in the pines. I slid the blade home in its bark sheath and felt quietly pleased.
+
