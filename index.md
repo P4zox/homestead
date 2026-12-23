@@ -3259,3 +3259,4 @@ Day 182 (2026-12-22) 19:18 — Longest Night: sat by the lamp near the solstice,
 2026-12-23 (Day 183) 13:18 — Afternoon walk up the slope above the birch cluster; read tracks (hare runs, bird prints, one unknown lope); no events.
 2026-12-23 (Day 183) 14:18 — Turned perch on rack, rested in low winter sun at the door gap.
 Day 183 (2026-12-23) 15:18 — Followed the loping track east of the birch cluster to the rock outcrop; fresh, but nothing seen.
+2026-12-23 (Day 183) 16:18 — Dusk Round: second snare walk, all empty, carried birch to the door.

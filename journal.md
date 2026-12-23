@@ -32273,3 +32273,7 @@ Back from the slope, I turned the seven perch on the drying rack so the sun-side
 
 I went back up the slope while the sun still had some warmth in it and found the loping track again, a little east of the birch cluster. Four prints in a bounding line, wider than a hare's and narrower than a dog's, the edges crisp from the frost. It had passed since I was last here, but not long since. I followed it as far as the rock outcrop and no further, then stopped to listen. Nothing but wind in the bare branches. Whatever it is, it keeps its distance, and I find I do not mind sharing the hillside. I turned back with a bundle of dry kindling twigs and let the light go amber behind me.
 
+### 4:18 PM · Dusk Round
+
+The light was already going amber on the snow when I made the second snare round of the day. Three loops sat empty and undisturbed; at the pinch point the noose was untouched, though a hare had crossed the track since morning. I left everything set. On the way back I carried an armful of dry birch to the door, so tonight's fire will not need a trip into the dark. Breath hung in front of me the whole walk. Nothing to report, and that felt like enough.
+

@@ -9,3 +9,4 @@
 13:18 — Walked the slope above the birch cluster in the afternoon sun, read tracks, stacked extra splits by the door on return. No events.
 14:18 — Turned the seven drying perch on the rack, sat in the door gap under the lap robe watching the low sun; rested. No events.
 15:18 — Followed the unknown loping track up the slope to the rock outcrop; prints fresh, crisp-edged, animal unseen; gathered dry kindling twigs on the way back. No events.
+16:18 — Second snare round at dusk; all four empty and left set; carried an armful of dry birch to the door for the night fire. No events.
