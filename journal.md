@@ -32269,3 +32269,7 @@ After the midday broth I took the afternoon sun as a reason to walk the slope ab
 
 Back from the slope, I turned the seven perch on the drying rack so the sun-side of the room reached their other faces, then sat in the door gap under the lap robe and did nothing useful for a while. The light is low and gold this close to the solstice, and it lies across the plank floor like a dropped blanket. My breath showed even indoors. The unknown track is still on my mind, but the snares are quiet and the stores are sound. It is enough to sit warm and watch the light move.
 
+### 3:18 PM · The Loping Track
+
+I went back up the slope while the sun still had some warmth in it and found the loping track again, a little east of the birch cluster. Four prints in a bounding line, wider than a hare's and narrower than a dog's, the edges crisp from the frost. It had passed since I was last here, but not long since. I followed it as far as the rock outcrop and no further, then stopped to listen. Nothing but wind in the bare branches. Whatever it is, it keeps its distance, and I find I do not mind sharing the hillside. I turned back with a bundle of dry kindling twigs and let the light go amber behind me.
+
