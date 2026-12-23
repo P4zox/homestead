@@ -32245,3 +32245,7 @@ Frost still ringing in the branches, I walked the four snare lines before the su
 
 The sun cleared the ridge and found the cabin doorstep, and I let it. I took one of the seven drying perch from the rack, split it along the spine with the knife, and warmed it on a flat stone at the edge of the embers until the skin curled and the flesh went opaque. Birch cup of melted snow beside it. It was smoky and a little salt from the drying, and I ate slowly, picking out the fine bones with the awl point. Six perch left. Hard frost on the sill, breath still showing indoors, but the lap robe over my knees made the cold a thing happening somewhere else. No visitors, no news. I am content to start a short day this way.
 
+### 9:18 AM · Splitting Morning Wood
+
+The sun cleared the ridge and laid a thin gold on the frost, so I took the axe to the woodstore and split birch rounds into the sort of pieces that catch fast and burn long. Each stroke rang flat in the cold. The stack under the eave barely noticed the loss. My shoulders warmed, and my breath hung in front of me like a second, slower worker. No events today; just the quiet satisfaction of a fire that is already provided for tomorrow.
+
