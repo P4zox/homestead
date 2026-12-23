@@ -32261,3 +32261,7 @@ The sun finally cleared the ridge and laid a thin warm stripe across the doorsil
 
 Noon, and the sun stands low but bright over the bare birch. I carried a handful of snow in, melted it in the birch cup on a stone at the embers, and warmed a dried perch in it until the broth turned faintly gold. I ate slowly beside the door gap with the lap robe over my knees. No new word from beyond the clearing today. The cold is absolute, and the cabin holds it off.
 
+### 1:18 PM · Tracks Past the Birch
+
+After the midday broth I took the afternoon sun as a reason to walk the slope above the birch cluster, somewhere I had not been since the frost set hard. The snow there holds everything: hare runs braided between the trunks, a line of small bird prints ending in a scuffed patch where something took off, and one long loping track I could not name, too wide for a hare and too light for a deer. It passed within thirty paces of the pinch-point snare and did not touch it. I stood a while with my breath hanging in front of me and was glad of the hood. Nothing needed doing up there. I came back down by my own boot prints, the cabin smoke already visible, and stacked a few extra splits by the door before the light turned.
+
