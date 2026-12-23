@@ -32253,3 +32253,7 @@ The sun cleared the ridge and laid a thin gold on the frost, so I took the axe t
 
 The sun cleared the pines and the frost held, so I took the jig, spool and ice float down to the stream. The hole I keep open had skinned over with a thin lid. I broke it with the axe butt and skimmed out the slush. Then I seated the float, dropped the jig to the second depth mark and worked it slowly. The cold came up through my boots, but the insoles and the fur layers held. After a long patient while the cord twitched, and I lifted out one fat perch, barred and bright against the white. One was enough for today. I scraped the hole clear and carried the fish home to hang. No events came, and the quiet was good.
 
+### 11:18 AM · Checking the Cold Box
+
+The sun finally cleared the ridge and laid a thin warm stripe across the doorsill, so I carried the bark lidded box out to look at what the frost had been keeping. Back legs and saddle halves were hard and sound, no gnaw marks at the lid, the corner lacing tight. I turned each piece, wiped the rime from the lid, and set it back in the shade of the woodstore. Seven perch hang drying inside, meat stored outside, wood under the eave: a quiet kind of wealth. I stood a moment with my breath smoking in the light before going in.
+

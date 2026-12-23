@@ -4,3 +4,4 @@
 08:18 — Breakfast: warmed one dried perch on a stone at the embers, melted-snow drink; six perch remain. No events.
 09:18 — Split a stack of birch rounds at the woodstore, restocked the hearth kindling pile. No events.
 10:18 — Ice fishing at the stream hole: broke the thin lid, jigged at the second depth mark, landed one perch; hung to dry (seven perch). No events.
+11:18 — Carried the bark cold-storage box into the sun, inspected back legs and saddle halves (sound, no gnaw marks), wiped rime off lid, returned it to woodstore shade. No events.
