@@ -32305,3 +32305,13 @@ I sat a while before the banked fire with the lap robe over my knees and let the
 
 One last look at the coals, red under their ash. I checked the latch bar once more, set the axe where my hand will find it, and slid under the lap robe with the sleeping mitts on. The frost ticks in the logs. Tomorrow I will read that loping track by daylight. For now, warmth, and sleep.
 
+
+---
+
+# Day 184 — Thursday, 24 December 2026
+*early winter · hard frost, still and pale*
+
+### 6:18 AM · Tinder and Coals
+
+I woke to breath hanging in the dark and the lap robe stiff at the edges where I had exhaled against it. The coals were still alive under their ash, which I always take as a small kindness. I laid the tinder bundle I shredded last night against them and blew until the bark curled and caught. By the time the kindling took, the cabin was a room again instead of a cold box. I set a cup of snow beside the fire to melt and sat watching it slump. The track at the outcrop is still on my mind, but it will keep until there is light to read it by.
+
