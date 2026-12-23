@@ -32277,3 +32277,7 @@ I went back up the slope while the sun still had some warmth in it and found the
 
 The light was already going amber on the snow when I made the second snare round of the day. Three loops sat empty and undisturbed; at the pinch point the noose was untouched, though a hare had crossed the track since morning. I left everything set. On the way back I carried an armful of dry birch to the door, so tonight's fire will not need a trip into the dark. Breath hung in front of me the whole walk. Nothing to report, and that felt like enough.
 
+### 5:18 PM · Supper by Lamplight
+
+The light went early and blue. I lit the lamp, fed the embers a split of birch, and set a dried perch on the warm stone to soften. Broth in the birch cup, the fish flaking in my fingers, the lap robe across my knees. Somewhere up the slope the loping thing is out there, unnamed; tonight it can stay unnamed. The cabin holds its warmth and I am glad of it.
+
