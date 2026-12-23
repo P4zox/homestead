@@ -3264,3 +3264,4 @@ Day 183 (2026-12-23) 15:18 — Followed the loping track east of the birch clust
 2026-12-23 (Day 183) 18:18 — Door Latch Check: stood in the doorway under the stars, barred the door, banked the fire; no events.
 2026-12-23 (Day 183) 19:18 — Trimmed the lamp wick, topped tallow, mused on the unknown track. No events.
 2026-12-23 20:18 Day 183 — Tinder for Morning: shredded birch bark tinder and set kindling by hearth for tomorrow's fire.
+2026-12-23 21:18 Day 183 — Axe Edge: stoned and tallowed the axe head, hung it by the door. No events.

@@ -14,3 +14,4 @@
 18:18 — Checked the door and latch bar after supper, looked at the stars, stacked last splits by the door, banked the embers for the night. No events.
 19:18 — Trimmed the lamp wick with the knife and topped the dish with a thumbnail of tallow; flame steady. Thought on the loping track; will look again by daylight. No events.
 20:18 — Shredded dry birch bark into a tinder bundle, cupped it with kindling twigs by the hearth for first-light fire. No events.
+21:18 — Stoned the axe edge on the flat river stone, rubbed tallow along the head against rust, hung it by the door for morning. No events.

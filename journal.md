@@ -32293,3 +32293,7 @@ The door is barred and the cabin is small and warm. I sat close to the lamp and 
 
 The lamp burns low and even, and the cabin is warm enough that I can feel my fingers. I spent the hour shredding dry birch bark into a loose bundle of tinder, then set it in a cup beside the hearth with a few of the day's kindling twigs. Cold mornings are easier if the first spark has something waiting for it. The loping track is still on my mind, but it will keep until daylight. Nothing in the clearing needs me tonight, and that feels like enough.
 
+### 9:18 PM · Axe Edge
+
+With the tinder laid ready, I took the axe down from its peg and ran a thumb of tallow along the head, wiping the winter damp from the steel before it could think of rust. The edge is still true; a few passes on the flat river stone brought back a clean bright line. Outside the frost ticks in the logs. I hung the axe back by the door, within reach in the dark, and sat a while with the lamp, content that morning will find everything in its place.
+
