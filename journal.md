@@ -32257,3 +32257,7 @@ The sun cleared the pines and the frost held, so I took the jig, spool and ice f
 
 The sun finally cleared the ridge and laid a thin warm stripe across the doorsill, so I carried the bark lidded box out to look at what the frost had been keeping. Back legs and saddle halves were hard and sound, no gnaw marks at the lid, the corner lacing tight. I turned each piece, wiped the rime from the lid, and set it back in the shade of the woodstore. Seven perch hang drying inside, meat stored outside, wood under the eave: a quiet kind of wealth. I stood a moment with my breath smoking in the light before going in.
 
+### 12:18 PM · Midday Broth
+
+Noon, and the sun stands low but bright over the bare birch. I carried a handful of snow in, melted it in the birch cup on a stone at the embers, and warmed a dried perch in it until the broth turned faintly gold. I ate slowly beside the door gap with the lap robe over my knees. No new word from beyond the clearing today. The cold is absolute, and the cabin holds it off.
+

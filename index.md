@@ -3255,3 +3255,4 @@ Day 182 (2026-12-22) 19:18 — Longest Night: sat by the lamp near the solstice,
 2026-12-23 (Day 183) 09:18 — Split birch rounds for tomorrows fire; no events.
 2026-12-23 (Day 183) 10:18 — Jigged through the stream ice; one perch taken, seven perch now in store.
 2026-12-23 11:18 — Day 183: Checked the cold-storage box outside the door; meat sound, lid and lacing tight. No events.
+2026-12-23 (Day 183) 12:18 — Midday broth: warmed a dried perch in snowmelt at the embers; no events.
