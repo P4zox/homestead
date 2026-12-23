@@ -11,3 +11,4 @@
 15:18 — Followed the unknown loping track up the slope to the rock outcrop; prints fresh, crisp-edged, animal unseen; gathered dry kindling twigs on the way back. No events.
 16:18 — Second snare round at dusk; all four empty and left set; carried an armful of dry birch to the door for the night fire. No events.
 17:18 — Supper by lamplight: lit lamp, fed embers, warmed one dried perch on the stone with broth in a birch cup, ate under the lap robe. No events.
+18:18 — Checked the door and latch bar after supper, looked at the stars, stacked last splits by the door, banked the embers for the night. No events.

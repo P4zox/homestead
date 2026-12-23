@@ -32281,3 +32281,7 @@ The light was already going amber on the snow when I made the second snare round
 
 The light went early and blue. I lit the lamp, fed the embers a split of birch, and set a dried perch on the warm stone to soften. Broth in the birch cup, the fish flaking in my fingers, the lap robe across my knees. Somewhere up the slope the loping thing is out there, unnamed; tonight it can stay unnamed. The cabin holds its warmth and I am glad of it.
 
+### 6:18 PM · Door Latch Check
+
+After supper I lifted the latch bar and stood a moment in the doorway. The cold came in clean and bright; the stars were already out over the bare birches. Somewhere up near the outcrop, my loping stranger left its marks, and I decided it can have the slope tonight. I stacked the last splits by the door, set the bar back down in its cradle, and banked the embers. A quiet evening, and I am glad of it.
+
