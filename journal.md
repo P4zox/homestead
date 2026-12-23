@@ -32301,3 +32301,7 @@ With the tinder laid ready, I took the axe down from its peg and ran a thumb of 
 
 I sat a while before the banked fire with the lap robe over my knees and let the day settle. One perch from the ice, a loping track I still cannot name, an axe with a clean edge hanging by the door. Nothing grand, and yet it all holds together. The frost presses on the walls and the walls do not care. I checked the latch bar once more, pulled the sleeping mitts on, and lay down glad to be here.
 
+### 11:00 PM · Last Embers
+
+One last look at the coals, red under their ash. I checked the latch bar once more, set the axe where my hand will find it, and slid under the lap robe with the sleeping mitts on. The frost ticks in the logs. Tomorrow I will read that loping track by daylight. For now, warmth, and sleep.
+

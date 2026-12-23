@@ -3266,3 +3266,4 @@ Day 183 (2026-12-23) 15:18 — Followed the loping track east of the birch clust
 2026-12-23 20:18 Day 183 — Tinder for Morning: shredded birch bark tinder and set kindling by hearth for tomorrow's fire.
 2026-12-23 21:18 Day 183 — Axe Edge: stoned and tallowed the axe head, hung it by the door. No events.
 Day 183 (2026-12-23) 22:18 — Last Embers: reflected by banked fire, latch checked, to bed.
+Day 183 23:00 — Last Embers: final check of coals and latch, to bed.
