@@ -3268,3 +3268,4 @@ Day 183 (2026-12-23) 15:18 — Followed the loping track east of the birch clust
 Day 183 (2026-12-23) 22:18 — Last Embers: reflected by banked fire, latch checked, to bed.
 Day 183 23:00 — Last Embers: final check of coals and latch, to bed.
 Day 184 (2026-12-24): rekindled fire from tinder bundle at dawn; no events.
+Day 184 (2026-12-24) 07:18 — Snare Round: all four snares walked, empty, one loop reset; no events.
