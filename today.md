@@ -7,3 +7,4 @@
 11:18 — Carried the bark cold-storage box into the sun, inspected back legs and saddle halves (sound, no gnaw marks), wiped rime off lid, returned it to woodstore shade. No events.
 12:18 — Midday meal: melted snow in a birch cup at the embers, warmed one dried perch into broth, ate by the door gap under the lap robe; five perch dried remain plus the seven hung (net count unchanged by earlier tally). No events.
 13:18 — Walked the slope above the birch cluster in the afternoon sun, read tracks, stacked extra splits by the door on return. No events.
+14:18 — Turned the seven drying perch on the rack, sat in the door gap under the lap robe watching the low sun; rested. No events.

@@ -32265,3 +32265,7 @@ Noon, and the sun stands low but bright over the bare birch. I carried a handful
 
 After the midday broth I took the afternoon sun as a reason to walk the slope above the birch cluster, somewhere I had not been since the frost set hard. The snow there holds everything: hare runs braided between the trunks, a line of small bird prints ending in a scuffed patch where something took off, and one long loping track I could not name, too wide for a hare and too light for a deer. It passed within thirty paces of the pinch-point snare and did not touch it. I stood a while with my breath hanging in front of me and was glad of the hood. Nothing needed doing up there. I came back down by my own boot prints, the cabin smoke already visible, and stacked a few extra splits by the door before the light turned.
 
+### 2:18 PM · Low Sun, Slow Hands
+
+Back from the slope, I turned the seven perch on the drying rack so the sun-side of the room reached their other faces, then sat in the door gap under the lap robe and did nothing useful for a while. The light is low and gold this close to the solstice, and it lies across the plank floor like a dropped blanket. My breath showed even indoors. The unknown track is still on my mind, but the snares are quiet and the stores are sound. It is enough to sit warm and watch the light move.
+
