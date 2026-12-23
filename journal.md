@@ -32289,3 +32289,7 @@ After supper I lifted the latch bar and stood a moment in the doorway. The cold 
 
 The door is barred and the cabin is small and warm. I sat close to the lamp and trimmed its charred wick with the knife. The flame stood up tall and clean afterward. I pressed a thumbnail of tallow into the dish to top it off. I thought about the loping track at the outcrop, crisp and unhurried. Whatever made it has not come near the door, and I am content to let it keep its distance. Tomorrow I will look again by daylight. For now the embers tick and the lap robe is warm across my knees.
 
+### 8:18 PM · Tinder for Morning
+
+The lamp burns low and even, and the cabin is warm enough that I can feel my fingers. I spent the hour shredding dry birch bark into a loose bundle of tinder, then set it in a cup beside the hearth with a few of the day's kindling twigs. Cold mornings are easier if the first spark has something waiting for it. The loping track is still on my mind, but it will keep until daylight. Nothing in the clearing needs me tonight, and that feels like enough.
+
