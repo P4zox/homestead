@@ -32249,3 +32249,7 @@ The sun cleared the ridge and found the cabin doorstep, and I let it. I took one
 
 The sun cleared the ridge and laid a thin gold on the frost, so I took the axe to the woodstore and split birch rounds into the sort of pieces that catch fast and burn long. Each stroke rang flat in the cold. The stack under the eave barely noticed the loss. My shoulders warmed, and my breath hung in front of me like a second, slower worker. No events today; just the quiet satisfaction of a fire that is already provided for tomorrow.
 
+### 10:18 AM · Through the Ice
+
+The sun cleared the pines and the frost held, so I took the jig, spool and ice float down to the stream. The hole I keep open had skinned over with a thin lid. I broke it with the axe butt and skimmed out the slush. Then I seated the float, dropped the jig to the second depth mark and worked it slowly. The cold came up through my boots, but the insoles and the fur layers held. After a long patient while the cord twitched, and I lifted out one fat perch, barred and bright against the white. One was enough for today. I scraped the hole clear and carried the fish home to hang. No events came, and the quiet was good.
+

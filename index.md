@@ -3253,3 +3253,4 @@ Day 182 (2026-12-22) 19:18 — Longest Night: sat by the lamp near the solstice,
 - Day 183 (2026-12-23) 07:18 — Snare Round: walked all four snares, empty, tracks at pinch point, one noose reset.
 - Day 183 (2026-12-23): Ate a warmed dried perch breakfast by the embers; six perch left. No events.
 2026-12-23 (Day 183) 09:18 — Split birch rounds for tomorrows fire; no events.
+2026-12-23 (Day 183) 10:18 — Jigged through the stream ice; one perch taken, seven perch now in store.

@@ -3,3 +3,4 @@
 07:18 — Walked the four snare lines at first sun; all empty, hare tracks at pinch point; reset one slipped noose. No events.
 08:18 — Breakfast: warmed one dried perch on a stone at the embers, melted-snow drink; six perch remain. No events.
 09:18 — Split a stack of birch rounds at the woodstore, restocked the hearth kindling pile. No events.
+10:18 — Ice fishing at the stream hole: broke the thin lid, jigged at the second depth mark, landed one perch; hung to dry (seven perch). No events.
