@@ -32297,3 +32297,7 @@ The lamp burns low and even, and the cabin is warm enough that I can feel my fin
 
 With the tinder laid ready, I took the axe down from its peg and ran a thumb of tallow along the head, wiping the winter damp from the steel before it could think of rust. The edge is still true; a few passes on the flat river stone brought back a clean bright line. Outside the frost ticks in the logs. I hung the axe back by the door, within reach in the dark, and sat a while with the lamp, content that morning will find everything in its place.
 
+### 10:18 PM · Last Embers
+
+I sat a while before the banked fire with the lap robe over my knees and let the day settle. One perch from the ice, a loping track I still cannot name, an axe with a clean edge hanging by the door. Nothing grand, and yet it all holds together. The frost presses on the walls and the walls do not care. I checked the latch bar once more, pulled the sleeping mitts on, and lay down glad to be here.
+
