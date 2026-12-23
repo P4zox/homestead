@@ -32285,3 +32285,7 @@ The light went early and blue. I lit the lamp, fed the embers a split of birch, 
 
 After supper I lifted the latch bar and stood a moment in the doorway. The cold came in clean and bright; the stars were already out over the bare birches. Somewhere up near the outcrop, my loping stranger left its marks, and I decided it can have the slope tonight. I stacked the last splits by the door, set the bar back down in its cradle, and banked the embers. A quiet evening, and I am glad of it.
 
+### 7:18 PM · Trimming the Wick
+
+The door is barred and the cabin is small and warm. I sat close to the lamp and trimmed its charred wick with the knife. The flame stood up tall and clean afterward. I pressed a thumbnail of tallow into the dish to top it off. I thought about the loping track at the outcrop, crisp and unhurried. Whatever made it has not come near the door, and I am content to let it keep its distance. Tomorrow I will look again by daylight. For now the embers tick and the lap robe is warm across my knees.
+
