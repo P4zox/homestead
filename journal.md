@@ -32241,3 +32241,7 @@ I woke to breath-smoke and the lap robe heavy with warmth. A birch split on the 
 
 Frost still ringing in the branches, I walked the four snare lines before the sun cleared the ridge. Two behind the deadfall, one at the stream bank, one at the pinch point: all four empty, loops undisturbed, only a scatter of hare tracks crossing the pinch point and going on. No disappointment in it; the tracks mean they are still here. I reset a slipped noose with cold fingers inside the mittens, and came back to the cabin with my breath trailing behind me.
 
+### 8:00 AM · Perch for Breakfast
+
+The sun cleared the ridge and found the cabin doorstep, and I let it. I took one of the seven drying perch from the rack, split it along the spine with the knife, and warmed it on a flat stone at the edge of the embers until the skin curled and the flesh went opaque. Birch cup of melted snow beside it. It was smoky and a little salt from the drying, and I ate slowly, picking out the fine bones with the awl point. Six perch left. Hard frost on the sill, breath still showing indoors, but the lap robe over my knees made the cold a thing happening somewhere else. No visitors, no news. I am content to start a short day this way.
+

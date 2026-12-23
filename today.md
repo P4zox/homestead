@@ -1,3 +1,4 @@
 # today.md — today's actions, in detail (cleared each new morning)
 06:18 — Day 183 begins. Woke under the lap robe, fed embers, did third conditioning pass on the fifteenth hare pelt at first light (tallow pressed in, spine-outward strokes with birch smoother); re-hung grain-side down. No events.
 07:18 — Walked the four snare lines at first sun; all empty, hare tracks at pinch point; reset one slipped noose. No events.
+08:18 — Breakfast: warmed one dried perch on a stone at the embers, melted-snow drink; six perch remain. No events.
