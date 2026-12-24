@@ -32339,3 +32339,7 @@ The sun is a pale coin behind grey, and the cold has not loosened its grip. I li
 
 The broth sat well. In the pale noon I split a small armful of dry birch into kindling on the chopping stump and stacked it under the eave, bark curls tucked on top for the morning tinder. The frost holds; the work warms me through the lap of the sun at the doorsill. Plain, good work.
 
+### 1:18 PM · Fox Sign Again
+
+After the kindling, I took the afternoon light to the stream bend and walked the bank slowly, reading the snow for the fox. One print at the willow stump, crisp and four-toed, a few hours old. It circled my snare at the pinch point and left it alone. I was oddly glad of its caution. Cold hands, steady breath, and the day half done.
+
