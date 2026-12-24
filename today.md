@@ -12,3 +12,4 @@
 16:18 — Braided two arm-lengths of two-ply bark cord on the doorsill bench in fading light; coil on shelf. No events.
 17:18 — Lit the lamp, took a second back leg from the cold box, simmered it with dried sorrel and ate under the lap robe; resealed box, stone on lid. No events.
 18:18 — Banked the fire with two birch splits, rinsed bowl with snow, looked at the stars from the door. No events.
+19:18 — Trimmed the lamp wick, checked the cold-box lid from the door, sat under the lap robe watching the flame. No events.

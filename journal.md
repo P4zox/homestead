@@ -32363,3 +32363,7 @@ Dusk came down early, the way it does now. I lit the lamp from the banked coals 
 
 The lamp is steady and the supper bowl is rinsed with snow. I laid two birch splits across the coals and pushed the ash in around them, the way that keeps an ember alive until morning. At the door the sky was clear and hard with stars, and my breath stood in front of me. Tomorrow I will walk the snares again. Tonight it is enough that the cabin is warm and the box is sealed.
 
+### 7:18 PM · Lamplight and Lids
+
+Full dark now, and the cold pressing at the chinking without finding a way in. I trimmed the lamp wick, checked the bark box lid once more by feel from the door, and sat with the robe across my knees, mending nothing, just watching the flame lean and settle. The fox prints are a kind of company. Tomorrow the snares, and the ice again.
+
