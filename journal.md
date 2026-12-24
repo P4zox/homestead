@@ -32327,3 +32327,7 @@ Full daylight now, thin and white over the frost. I walked up to the rock outcro
 
 With the sun finally clearing the ridge, I carried the axe down to the stream and tapped the ice along the bank, listening the way I have learned to: a dull thud over the pools, a bright ring over the shallows. At the deepest bend I chipped a small test hole and it went down a good forearm before the water showed dark and slow. Thick enough to trust at the edge, not yet to walk out on. I set the float beside it for later, packed the hole with snow, and came home with cold cheeks and a quiet sense that the stream is keeping its secrets until I am ready.
 
+### 10:18 AM · Box in the Cold
+
+Mid-morning, the frost still holding. I lifted the lid of the bark box outside the door and checked the back legs stored there: hard as wood, no taint, no gnawing at the corners. I wiped the rime from the lid seam with my mitten, pressed it snug, and set a flat stone on top against the fox I read at the outcrop this morning. Nothing in the events today but the cold itself. The cold is a good larder; I am glad of it.
+

@@ -3,3 +3,4 @@
 07:18 — Walked all four snares in hard frost; none took; reset one sagging loop at the deadfall. Unknown track at outcrop still to re-read. No events.
 08:18 — Read the outcrop track by daylight: four-toed, long even stride, likely a fox passing through. Nothing disturbed. No events.
 09:18 — Tested the stream ice with the axe at the deepest bend; chipped a test hole a forearm deep, thick at the bank, not yet safe farther out. Packed it with snow. No events.
+10:18 — Checked the bark box of back legs outside the door; frozen sound, no gnawing; wiped seam, weighted lid with a flat stone against the fox. No events.
