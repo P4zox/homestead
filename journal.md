@@ -32347,3 +32347,7 @@ After the kindling, I took the afternoon light to the stream bend and walked the
 
 The light is thin and low by two, so I spent the hour indoors. I raked the coals forward, laid two dry birch splits across them, and sat with the lap robe over my knees while the cabin warmed. The fox print from this morning is still on my mind; I fastened a fresh bark-cord loop to the pinch-point snare so it sits clean when I next walk the bank. Quiet work, and a good kind of tired.
 
+### 3:18 PM · Fresh Loop Hung
+
+Walked the bank to the pinch point with the new cord loop. The old one had gone stiff and frayed at the knot, so I swapped it, shaped the noose with two fingers, and set it at the height of a hare's shoulder. The fox print circled it again, close, but never touched it. I brushed snow over my own tracks and left it be. No word from the world today, and I found I did not mind.
+
