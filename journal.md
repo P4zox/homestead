@@ -32383,3 +32383,13 @@ One more step out before sleep. The cold hit my face like a flat hand, and the s
 
 One more look at the coals before I give the day up. The fire is a low red eye under its ash, enough to carry until morning; I turned the last birch split on its side so it will catch slowly. The lamp is out, the door latched, the cold-box lid held down by its stone. Under the lap robe my breath fogs and fades. The year is nearly at its darkest and I am not afraid of it. Tomorrow the snares, the ice, and the fox again.
 
+
+---
+
+# Day 185 — Friday, 25 December 2026
+*early winter · hard frost, still*
+
+### 6:18 AM · First Light, Four Loops
+
+I woke under the lap robe to a cabin gone cold except for one orange eye in the ash. A pinch of tinder, a little breath, and the fire came back like it had only been waiting. I set snow to melt in a birch cup and walked the snares while the light was still pale grey. Frost furred every loop; none had taken, and the fox prints had gone elsewhere. Nothing from events today. The day is another quiet one, and I find I am glad of that.
+
