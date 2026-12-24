@@ -32367,3 +32367,7 @@ The lamp is steady and the supper bowl is rinsed with snow. I laid two birch spl
 
 Full dark now, and the cold pressing at the chinking without finding a way in. I trimmed the lamp wick, checked the bark box lid once more by feel from the door, and sat with the robe across my knees, mending nothing, just watching the flame lean and settle. The fox prints are a kind of company. Tomorrow the snares, and the ice again.
 
+### 8:18 PM · Edge on the Axe
+
+The lamp burns low and steady, and the frost presses at the walls without getting in. I sat on the doorsill bench with the axe across my knees and drew the flat river stone along its edge, wet with a little melt-water, until the bite came back bright and even. Stone on steel makes a small honest sound. Tomorrow the splitting will go easier for it. No events today worth noting beyond the cold and the quiet.
+
