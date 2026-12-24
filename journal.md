@@ -32375,3 +32375,7 @@ The lamp burns low and steady, and the frost presses at the walls without gettin
 
 No new events today. I fed the fire one last split of pine, checked the door latch, and carried the cold-box stone-weight a hand further onto the lid before the fox returns. Hard frost presses on the walls. I pinched the lamp low, pulled the lap robe up to my chest, and listened to the stream ice tick in the dark. A full day, plainly spent. Glad to be here.
 
+### 10:00 PM · Last Frost Check
+
+One more step out before sleep. The cold hit my face like a flat hand, and the stream lay silent under its ice. I listened for the fox and heard nothing but the pines ticking in the freeze. Back inside I felt the stove-warmth gather around me, and drew the lap robe up. It is a good thing to be glad of a latch and a banked fire.
+
