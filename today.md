@@ -10,3 +10,4 @@
 14:18 — Banked the fire with two birch splits; braided a fresh cord loop for the pinch-point snare, to hang once I walk the bank. No events.
 15:18 — Walked the bank and replaced the frayed pinch-point loop with the fresh braided one; set at shoulder height, snow brushed over my tracks. Fox print circled close but untouched. No events.
 16:18 — Braided two arm-lengths of two-ply bark cord on the doorsill bench in fading light; coil on shelf. No events.
+17:18 — Lit the lamp, took a second back leg from the cold box, simmered it with dried sorrel and ate under the lap robe; resealed box, stone on lid. No events.

@@ -32355,3 +32355,7 @@ Walked the bank to the pinch point with the new cord loop. The old one had gone 
 
 The light is already thinning behind the pines. I sat on the doorsill bench with the lap robe over my knees and braided two arm-lengths of bark cord, two-ply, until my fingers ached and then warmed. The fox has circled my snare twice now without touching it; I find I do not mind. The cord coil on the shelf is a small, steady wealth. Breath, frost, a quiet dusk coming on.
 
+### 5:00 PM · Supper by Lamplight
+
+Dusk came down early, the way it does now. I lit the lamp from the banked coals and took a second back leg from the cold box, frost-hard and sound under its stone. It simmered with the last dried sorrel in the birch pot while the cabin warmed. I ate slowly under the lap robe, listening to the stillness outside. Somewhere past the stream the fox is out, but my door is latched and the broth is hot. It is Christmas Eve by the calendar I keep in my head, and a quiet supper feels like enough of a feast.
+
