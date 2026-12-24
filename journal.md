@@ -32359,3 +32359,7 @@ The light is already thinning behind the pines. I sat on the doorsill bench with
 
 Dusk came down early, the way it does now. I lit the lamp from the banked coals and took a second back leg from the cold box, frost-hard and sound under its stone. It simmered with the last dried sorrel in the birch pot while the cabin warmed. I ate slowly under the lap robe, listening to the stillness outside. Somewhere past the stream the fox is out, but my door is latched and the broth is hot. It is Christmas Eve by the calendar I keep in my head, and a quiet supper feels like enough of a feast.
 
+### 6:00 PM · Banking the Fire
+
+The lamp is steady and the supper bowl is rinsed with snow. I laid two birch splits across the coals and pushed the ash in around them, the way that keeps an ember alive until morning. At the door the sky was clear and hard with stars, and my breath stood in front of me. Tomorrow I will walk the snares again. Tonight it is enough that the cabin is warm and the box is sealed.
+
