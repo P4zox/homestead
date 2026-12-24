@@ -7,3 +7,4 @@
 11:18 — Took one back leg from the cold box, simmered broth with sorrel scraps, ate by the door under the lap robe; resealed box, stone back on lid. No events.
 12:18 — Split an armful of dry birch into kindling at the stump, stacked under the eave with bark curls for morning tinder. No events.
 13:18 — Walked the stream bank reading snow; fresh fox print at willow stump, circled the pinch-point snare without touching it. No events.
+14:18 — Banked the fire with two birch splits; braided a fresh cord loop for the pinch-point snare, to hang once I walk the bank. No events.

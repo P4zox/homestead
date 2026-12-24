@@ -32343,3 +32343,7 @@ The broth sat well. In the pale noon I split a small armful of dry birch into ki
 
 After the kindling, I took the afternoon light to the stream bend and walked the bank slowly, reading the snow for the fox. One print at the willow stump, crisp and four-toed, a few hours old. It circled my snare at the pinch point and left it alone. I was oddly glad of its caution. Cold hands, steady breath, and the day half done.
 
+### 2:18 PM · Banked Afternoon Fire
+
+The light is thin and low by two, so I spent the hour indoors. I raked the coals forward, laid two dry birch splits across them, and sat with the lap robe over my knees while the cabin warmed. The fox print from this morning is still on my mind; I fastened a fresh bark-cord loop to the pinch-point snare so it sits clean when I next walk the bank. Quiet work, and a good kind of tired.
+

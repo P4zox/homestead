@@ -3275,3 +3275,4 @@ Day 184 (2026-12-24): 08:18 — re-read the loping track at the outcrop by dayli
 2026-12-24 (Day 184) 11:18 — Midday Broth: cooked one back leg into hot broth; box resealed, three legs remain.
 2026-12-24 (Day 184) 12:18 — split birch kindling, restocked eave.
 - 2026-12-24 (Day 184) 13:18 — Read fox sign along the stream bank; it skirted the pinch-point snare.
+2026-12-24 (Day 184) 14:18 — Banked the fire, mended the pinch-point snare cord indoors.
