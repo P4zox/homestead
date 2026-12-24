@@ -32335,3 +32335,7 @@ Mid-morning, the frost still holding. I lifted the lid of the bark box outside t
 
 The sun is a pale coin behind grey, and the cold has not loosened its grip. I lifted the stone and lid from the bark box and took one frozen back leg, leaving three, then set a birch cup of snow-melt to heat beside the coals. I shaved meat into the water with the knife, added a few dried sorrel scraps, and let it come slowly to a murmur. I drank it from the serving bowl in the doorway with the lap robe across my knees, steam rising into still air. Plain, hot, enough. Resealed the box and weighted the lid again for the fox. No events today so far.
 
+### 12:18 PM · Kindling by the Door
+
+The broth sat well. In the pale noon I split a small armful of dry birch into kindling on the chopping stump and stacked it under the eave, bark curls tucked on top for the morning tinder. The frost holds; the work warms me through the lap of the sun at the doorsill. Plain, good work.
+
