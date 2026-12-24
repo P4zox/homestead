@@ -3282,3 +3282,4 @@ Day 184 (2026-12-24) 17:00 — Supper by Lamplight: simmered a back leg with sor
 2026-12-24 Day 184 18:00 — Banked the fire for the night; clear starry frost.
 2026-12-24 (Day 184) 19:18 — Lamplight and Lids: trimmed lamp, checked box lid, quiet evening.
 - 2026-12-24 (Day 184) 20:18 Edge on the Axe — whetted the axe on the river stone by lamplight.
+- Day 184 (2026-12-24) 21:18 — Last Coals: banked fire, checked latch, lamp low, to bed.

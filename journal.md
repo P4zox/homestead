@@ -32371,3 +32371,7 @@ Full dark now, and the cold pressing at the chinking without finding a way in. I
 
 The lamp burns low and steady, and the frost presses at the walls without getting in. I sat on the doorsill bench with the axe across my knees and drew the flat river stone along its edge, wet with a little melt-water, until the bite came back bright and even. Stone on steel makes a small honest sound. Tomorrow the splitting will go easier for it. No events today worth noting beyond the cold and the quiet.
 
+### 9:18 PM · Last Coals
+
+No new events today. I fed the fire one last split of pine, checked the door latch, and carried the cold-box stone-weight a hand further onto the lid before the fox returns. Hard frost presses on the walls. I pinched the lamp low, pulled the lap robe up to my chest, and listened to the stream ice tick in the dark. A full day, plainly spent. Glad to be here.
+

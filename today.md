@@ -14,3 +14,4 @@
 18:18 — Banked the fire with two birch splits, rinsed bowl with snow, looked at the stars from the door. No events.
 19:18 — Trimmed the lamp wick, checked the cold-box lid from the door, sat under the lap robe watching the flame. No events.
 20:18 — Whetted the axe edge on the flat river stone with melt-water by lamplight; bite bright and even. No events.
+21:18 — Fed fire a last pine split, checked latch and box lid, lowered lamp, settled under the lap robe. No events.
