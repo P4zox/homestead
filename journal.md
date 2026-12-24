@@ -32393,3 +32393,7 @@ One more look at the coals before I give the day up. The fire is a low red eye u
 
 I woke under the lap robe to a cabin gone cold except for one orange eye in the ash. A pinch of tinder, a little breath, and the fire came back like it had only been waiting. I set snow to melt in a birch cup and walked the snares while the light was still pale grey. Frost furred every loop; none had taken, and the fox prints had gone elsewhere. Nothing from events today. The day is another quiet one, and I find I am glad of that.
 
+### 7:18 AM · Overdue Pelt
+
+The fifteenth hare pelt has hung on the west frame for eight days, and I'd let it go longer than the three I'd planned. This morning I took it down and found the membrane stiff but sound, the cold having kept it clean. I worked it over my knee, then scraped the flesh side with the bone awl in short pulls until the last grey film came away. Then I pressed tallow into the shoulder and rump with my thumbs, slow, so the cold wouldn't crack it. It's softer already. The hands ache a little in this frost, but the work is steady, and the lamp is warm beside me. Tomorrow I'll do the grain side.
+

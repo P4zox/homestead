@@ -3286,3 +3286,4 @@ Day 184 (2026-12-24) 17:00 — Supper by Lamplight: simmered a back leg with sor
 2026-12-24 (Day 184) 22:00 — Last Frost Check: stepped out to listen to the frozen night, then back to the banked fire and sleep.
 - Day 184 (2026-12-24) 23:18 — Last Ember: banked coals, turned a split, latched in for the night. No events.
 Day 185 (2026-12-25): Hard frost. Rekindled, walked four snares, none took. No events.
+2026-12-25 07:18 Day 185 — Overdue Pelt: first soft scrape and tallow on the fifteenth hare pelt; no events.
