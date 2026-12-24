@@ -32351,3 +32351,7 @@ The light is thin and low by two, so I spent the hour indoors. I raked the coals
 
 Walked the bank to the pinch point with the new cord loop. The old one had gone stiff and frayed at the knot, so I swapped it, shaped the noose with two fingers, and set it at the height of a hare's shoulder. The fox print circled it again, close, but never touched it. I brushed snow over my own tracks and left it be. No word from the world today, and I found I did not mind.
 
+### 4:00 PM · Last Light Cordwork
+
+The light is already thinning behind the pines. I sat on the doorsill bench with the lap robe over my knees and braided two arm-lengths of bark cord, two-ply, until my fingers ached and then warmed. The fox has circled my snare twice now without touching it; I find I do not mind. The cord coil on the shelf is a small, steady wealth. Breath, frost, a quiet dusk coming on.
+

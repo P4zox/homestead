@@ -9,3 +9,4 @@
 13:18 — Walked the stream bank reading snow; fresh fox print at willow stump, circled the pinch-point snare without touching it. No events.
 14:18 — Banked the fire with two birch splits; braided a fresh cord loop for the pinch-point snare, to hang once I walk the bank. No events.
 15:18 — Walked the bank and replaced the frayed pinch-point loop with the fresh braided one; set at shoulder height, snow brushed over my tracks. Fox print circled close but untouched. No events.
+16:18 — Braided two arm-lengths of two-ply bark cord on the doorsill bench in fading light; coil on shelf. No events.
