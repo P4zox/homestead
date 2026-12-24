@@ -4,3 +4,4 @@
 08:18 — Read the outcrop track by daylight: four-toed, long even stride, likely a fox passing through. Nothing disturbed. No events.
 09:18 — Tested the stream ice with the axe at the deepest bend; chipped a test hole a forearm deep, thick at the bank, not yet safe farther out. Packed it with snow. No events.
 10:18 — Checked the bark box of back legs outside the door; frozen sound, no gnawing; wiped seam, weighted lid with a flat stone against the fox. No events.
+11:18 — Took one back leg from the cold box, simmered broth with sorrel scraps, ate by the door under the lap robe; resealed box, stone back on lid. No events.

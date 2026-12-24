@@ -3272,3 +3272,4 @@ Day 184 (2026-12-24) 07:18 — Snare Round: all four snares walked, empty, one l
 Day 184 (2026-12-24): 08:18 — re-read the loping track at the outcrop by daylight; fox-like, passing through, no harm done.
 2026-12-24 (Day 184) 09:18 — Tested stream ice with axe at deepest bend; about a forearm thick, safe at bank edge only. No events.
 2026-12-24 (Day 184) 10:18 — Box in the Cold: checked cold-storage box, weighted lid with a stone against the fox.
+2026-12-24 (Day 184) 11:18 — Midday Broth: cooked one back leg into hot broth; box resealed, three legs remain.

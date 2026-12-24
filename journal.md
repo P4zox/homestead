@@ -32331,3 +32331,7 @@ With the sun finally clearing the ridge, I carried the axe down to the stream an
 
 Mid-morning, the frost still holding. I lifted the lid of the bark box outside the door and checked the back legs stored there: hard as wood, no taint, no gnawing at the corners. I wiped the rime from the lid seam with my mitten, pressed it snug, and set a flat stone on top against the fox I read at the outcrop this morning. Nothing in the events today but the cold itself. The cold is a good larder; I am glad of it.
 
+### 11:18 AM · Midday Broth
+
+The sun is a pale coin behind grey, and the cold has not loosened its grip. I lifted the stone and lid from the bark box and took one frozen back leg, leaving three, then set a birch cup of snow-melt to heat beside the coals. I shaved meat into the water with the knife, added a few dried sorrel scraps, and let it come slowly to a murmur. I drank it from the serving bowl in the doorway with the lap robe across my knees, steam rising into still air. Plain, hot, enough. Resealed the box and weighted the lid again for the fox. No events today so far.
+
