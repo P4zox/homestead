@@ -32319,3 +32319,7 @@ I woke to breath hanging in the dark and the lap robe stiff at the edges where I
 
 The sky has gone from pale grey to a thin white, and the frost has not loosened its grip. I walked the snares with the hood up and my breath going ahead of me. The two behind the deadfall were untouched, the loops hanging clean. The stream-bank one was rimed over but undisturbed. At the pinch point east of the birch cluster, nothing either, only a tangle of old prints stiffened in the snow. I reset a loop that had sagged, checked each peg, and turned back. An empty round is still a round done. On the way home I looked once toward the rock outcrop, and the loping track lay there as before. Daylight will be kinder to it later. No events reached me today.
 
+### 8:00 AM · Reading the Track
+
+Full daylight now, thin and white over the frost. I walked up to the rock outcrop and crouched over the loping track. Four-toed, claws faint, the stride long and even, the prints pressed shallow into the crust. A fox, I think, or something near it, and it passed in the night and did not linger. Nothing taken, nothing disturbed. I felt oddly glad to know it by its shape. Back at the cabin I knocked frost from my sleeves and let the stove warmth find my fingers.
+
