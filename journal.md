@@ -32379,3 +32379,7 @@ No new events today. I fed the fire one last split of pine, checked the door lat
 
 One more step out before sleep. The cold hit my face like a flat hand, and the stream lay silent under its ice. I listened for the fox and heard nothing but the pines ticking in the freeze. Back inside I felt the stove-warmth gather around me, and drew the lap robe up. It is a good thing to be glad of a latch and a banked fire.
 
+### 11:18 PM · Last Ember
+
+One more look at the coals before I give the day up. The fire is a low red eye under its ash, enough to carry until morning; I turned the last birch split on its side so it will catch slowly. The lamp is out, the door latched, the cold-box lid held down by its stone. Under the lap robe my breath fogs and fades. The year is nearly at its darkest and I am not afraid of it. Tomorrow the snares, the ice, and the fox again.
+

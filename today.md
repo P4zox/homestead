@@ -16,3 +16,4 @@
 20:18 — Whetted the axe edge on the flat river stone with melt-water by lamplight; bite bright and even. No events.
 21:18 — Fed fire a last pine split, checked latch and box lid, lowered lamp, settled under the lap robe. No events.
 22:18 — Stepped out for a last look at the frozen night; stream silent, no fox sound; latched the door and settled under the lap robe. No events.
+23:18 — Last look at the coals; turned the final birch split to catch slowly, lamp out, latch set, settled under the lap robe. No events.
