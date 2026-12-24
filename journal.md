@@ -32323,3 +32323,7 @@ The sky has gone from pale grey to a thin white, and the frost has not loosened 
 
 Full daylight now, thin and white over the frost. I walked up to the rock outcrop and crouched over the loping track. Four-toed, claws faint, the stride long and even, the prints pressed shallow into the crust. A fox, I think, or something near it, and it passed in the night and did not linger. Nothing taken, nothing disturbed. I felt oddly glad to know it by its shape. Back at the cabin I knocked frost from my sleeves and let the stove warmth find my fingers.
 
+### 9:18 AM · Testing the Ice
+
+With the sun finally clearing the ridge, I carried the axe down to the stream and tapped the ice along the bank, listening the way I have learned to: a dull thud over the pools, a bright ring over the shallows. At the deepest bend I chipped a small test hole and it went down a good forearm before the water showed dark and slow. Thick enough to trust at the edge, not yet to walk out on. I set the float beside it for later, packed the hole with snow, and came home with cold cheeks and a quiet sense that the stream is keeping its secrets until I am ready.
+

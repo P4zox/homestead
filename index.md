@@ -3270,3 +3270,4 @@ Day 183 23:00 — Last Embers: final check of coals and latch, to bed.
 Day 184 (2026-12-24): rekindled fire from tinder bundle at dawn; no events.
 Day 184 (2026-12-24) 07:18 — Snare Round: all four snares walked, empty, one loop reset; no events.
 Day 184 (2026-12-24): 08:18 — re-read the loping track at the outcrop by daylight; fox-like, passing through, no harm done.
+2026-12-24 (Day 184) 09:18 — Tested stream ice with axe at deepest bend; about a forearm thick, safe at bank edge only. No events.
