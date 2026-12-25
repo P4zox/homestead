@@ -3291,3 +3291,4 @@ Day 185 (2026-12-25): Hard frost. Rekindled, walked four snares, none took. No e
 2026-12-25 (Day 185) 09:18 — Hot Broth: simmered a cold-stored back leg with sorrel; no events.
 2026-12-25 Day 185 10:18 — Spare Needle: ground a second bone needle from the broth bone.
 2026-12-25 (Day 185) 11:18 — Midday Snare Round: walked four snares, none took, fox tracks at pinch point; hauled birch in.
+- 2026-12-25 (Day 185) 12:18 — Cold Box Check: bark box sound, three back legs remain, stone set on lid.

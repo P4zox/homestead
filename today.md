@@ -5,3 +5,4 @@
 09:18 — Hot Broth: fed embers, melted snow, simmered one back leg with dried sorrel; ate and drank, kept the bone for a future jig. No events.
 10:18 — Spare Needle: scored and snapped the kept broth bone, ground a point on the river stone, bored the eye with the awl; second bone needle on shelf tray. No events.
 11:18 — Midday Snare Round: walked all four snares, empty; brushed frost off loops; carried armful of dry birch to hearth. No events.
+12:18 — Cold Box Check: brushed frost off bark box, counted three back legs left, set a flat stone on the lid against foxes. No events.
