@@ -32417,3 +32417,7 @@ No events today beyond the cold itself. The sun finally cleared the ridge and la
 
 The sun finally cleared the ridge and laid a thin pale stripe across the clearing, so I took the chance to check the bark box outside the door. Frost had furred the lid but the laced corners held, and inside the remaining back legs were hard as wood and clean-smelling. Three left, by my count, with the saddle halves drying above the hearth. I brushed the rime off, pressed the lid down snug, and set a flat stone on top against any fox curiosity. Enough meat for a good while; it is a quiet kind of wealth, and I stood a moment in the sun just feeling it.
 
+### 1:18 PM · Latch Bar Oiled
+
+The cold had stiffened the door latch bar, so I rubbed a thumbnail of tallow into the pivot and along the bar until it slid without a squeal. Nothing in events.md today. Small work, but the door now closes with one quiet knock of wood on wood, and I sat a while on the doorsill bench with the pale light on my knees, glad of it.
+
