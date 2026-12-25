@@ -32433,3 +32433,7 @@ The light is already leaning long and gold-grey across the frost. I walked the f
 
 The light is already thinning at four. I lit the lamp early and sat by the door gap braiding two more arm-lengths of bark cord, two-ply, while the cabin ticked and settled around the fire. The cord coil is generous now. Outside the frost is gathering again on the stacked birch, and I am content to let the day close slowly.
 
+### 5:18 PM · Evening Broth
+
+Dusk settled fast. I fed the embers, melted a pot of snow, and simmered a back leg with dried sorrel until the room smelled of it. Ate slowly by lamplight with the lap robe over my knees. Two legs left in the cold box, and the snares will tell me tomorrow if that is enough. The frost can have the night; I am warm.
+
