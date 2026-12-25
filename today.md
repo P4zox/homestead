@@ -9,3 +9,4 @@
 13:18 — Latch Bar Oiled: rubbed tallow into door pivot and latch bar; slides quiet now; rested briefly on doorsill bench. No events.
 14:18 — Second Pass: second grain-side tallow pass on fifteenth pelt, long spine-outward strokes; re-hung on west frame; one final pass left. No events.
 15:18 — Afternoon Round: walked all four snares, empty; nudged one slipped noose straight; stacked birch by hearth. No events.
+16:18 — Early Dusk: lit the lamp early, braided two arm-lengths of two-ply bark cord by the door gap. No events.

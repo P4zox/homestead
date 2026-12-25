@@ -32429,3 +32429,7 @@ The afternoon light came pale through the door gap, and I took the fifteenth pel
 
 The light is already leaning long and gold-grey across the frost. I walked the four snares once more: all empty, the pinch-point loop untouched, though the fox prints there had softened at the edges in the day's thin warmth. I reset a slipped noose by a finger-width and left them be. Back at the door I stacked an armful of birch by the hearth for the dark hours. A quiet day, and a quiet kind of enough.
 
+### 4:18 PM · Early Dusk
+
+The light is already thinning at four. I lit the lamp early and sat by the door gap braiding two more arm-lengths of bark cord, two-ply, while the cabin ticked and settled around the fire. The cord coil is generous now. Outside the frost is gathering again on the stacked birch, and I am content to let the day close slowly.
+
