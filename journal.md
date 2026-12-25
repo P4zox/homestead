@@ -32441,3 +32441,7 @@ Dusk settled fast. I fed the embers, melted a pot of snow, and simmered a back l
 
 I raked the cooled ash from the hearth edge into the pail and laid the coals in a tight bank, then sat a while with the lap robe over my knees. The stream is still sealed, the trees bare, the lamp steady. I do not know what day the world calls this one, but the dark came early and I was glad of a warm room and a full cold box. Nothing asked anything of me, and that was enough.
 
+### 7:18 PM · Final Pass
+
+By lamplight I took the fifteenth pelt down from the west frame and gave it its last grain-side pass, tallow pressed in at the shoulder first, long strokes spine-outward with the birch smoother. The grain has a soft, even sheen now, with no dry patches left. I hung it grain-down to settle for the night. Nothing came from beyond the clearing today; the frost held, and the evening was quiet.
+

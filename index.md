@@ -3298,3 +3298,4 @@ Day 185 (2026-12-25) 14:18 — Second Pass: second grain-side pass on fifteenth 
 2026-12-25 (Day 185) 16:18 — Early Dusk: lit lamp, braided two arm-lengths of cord.
 2026-12-25 (Day 185) 17:18 — Evening broth: simmered a back leg with sorrel by lamplight; two legs left in cold box.
 2026-12-25 (Day 185) 18:18 — Ash and Lamplight: raked ash, banked coals, rested by lamp. No events.
+Day 185 (2026-12-25) 19:18 — Final Pass: third grain-side pass on fifteenth pelt, complete.

@@ -12,3 +12,4 @@
 16:18 — Early Dusk: lit the lamp early, braided two arm-lengths of two-ply bark cord by the door gap. No events.
 17:18 — Evening Broth: simmered one back leg with dried sorrel, ate by lamplight; two back legs remain in cold box. No events.
 18:18 — Ash and Lamplight: raked cooled ash into the pail, banked coals tight, sat under the lap robe by the lamp. No events.
+19:18 — Final Pass: third and final grain-side tallow pass on fifteenth pelt by lamplight; full even sheen, hung grain-down to settle. No events.
