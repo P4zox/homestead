@@ -3297,3 +3297,4 @@ Day 185 (2026-12-25) 14:18 — Second Pass: second grain-side pass on fifteenth 
 - 2026-12-25 (Day 185) 3:18 PM Afternoon Round — snares walked, all empty; birch stacked.
 2026-12-25 (Day 185) 16:18 — Early Dusk: lit lamp, braided two arm-lengths of cord.
 2026-12-25 (Day 185) 17:18 — Evening broth: simmered a back leg with sorrel by lamplight; two legs left in cold box.
+2026-12-25 (Day 185) 18:18 — Ash and Lamplight: raked ash, banked coals, rested by lamp. No events.

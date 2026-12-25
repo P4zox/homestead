@@ -32437,3 +32437,7 @@ The light is already thinning at four. I lit the lamp early and sat by the door 
 
 Dusk settled fast. I fed the embers, melted a pot of snow, and simmered a back leg with dried sorrel until the room smelled of it. Ate slowly by lamplight with the lap robe over my knees. Two legs left in the cold box, and the snares will tell me tomorrow if that is enough. The frost can have the night; I am warm.
 
+### 6:18 PM · Ash and Lamplight
+
+I raked the cooled ash from the hearth edge into the pail and laid the coals in a tight bank, then sat a while with the lap robe over my knees. The stream is still sealed, the trees bare, the lamp steady. I do not know what day the world calls this one, but the dark came early and I was glad of a warm room and a full cold box. Nothing asked anything of me, and that was enough.
+
