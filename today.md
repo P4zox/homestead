@@ -4,3 +4,4 @@
 08:18 — Grain Side: worked tallow into grain side of fifteenth pelt, long spine-outward strokes with birch smoother; re-hung on west frame to rest. No events.
 09:18 — Hot Broth: fed embers, melted snow, simmered one back leg with dried sorrel; ate and drank, kept the bone for a future jig. No events.
 10:18 — Spare Needle: scored and snapped the kept broth bone, ground a point on the river stone, bored the eye with the awl; second bone needle on shelf tray. No events.
+11:18 — Midday Snare Round: walked all four snares, empty; brushed frost off loops; carried armful of dry birch to hearth. No events.

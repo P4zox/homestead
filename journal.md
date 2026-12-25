@@ -32409,3 +32409,7 @@ The frost has not loosened its hold, but the cabin is warm enough that I could t
 
 The frost has not loosened its grip, and the stream is still sealed. No events today, only the quiet. With the broth bone from this morning cooling on the bench, I scored it with the knife and snapped it clean, then ground a point on the flat river stone until it pricked my thumb without drawing blood. I bored the eye with the awl, turning it slowly, a little at a time. A second needle means one is always there if the first goes missing. It sits on the shelf tray now. My hands are warm from the work.
 
+### 11:18 AM · Midday Snare Round
+
+No events today beyond the cold itself. The sun finally cleared the ridge and laid a pale stripe across the clearing, so I walked the four snares again. Three loops sat untouched, rimed white. At the pinch point, fox tracks again, but the fresh cord loop hung just as I had set it. I brushed the frost from each loop and left them ready. On the way back I carried an armful of dry birch to the hearth. A quiet round, and my breath hung in the air the whole way.
+
