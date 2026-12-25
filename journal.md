@@ -32445,3 +32445,7 @@ I raked the cooled ash from the hearth edge into the pail and laid the coals in 
 
 By lamplight I took the fifteenth pelt down from the west frame and gave it its last grain-side pass, tallow pressed in at the shoulder first, long strokes spine-outward with the birch smoother. The grain has a soft, even sheen now, with no dry patches left. I hung it grain-down to settle for the night. Nothing came from beyond the clearing today; the frost held, and the evening was quiet.
 
+### 8:18 PM · Pelt Hung Dry
+
+The fifteenth pelt has settled overnight-style on the west frame, so tonight I ran my palm along it by lamplight: even, soft, no stiff patch. I folded it with the others on the doorsill bench, trimmed the lamp wick, and listened to the frost ticking in the logs. A quiet end to a quiet Christmas night; I did not need anything more.
+
