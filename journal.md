@@ -32421,3 +32421,7 @@ The sun finally cleared the ridge and laid a thin pale stripe across the clearin
 
 The cold had stiffened the door latch bar, so I rubbed a thumbnail of tallow into the pivot and along the bar until it slid without a squeal. Nothing in events.md today. Small work, but the door now closes with one quiet knock of wood on wood, and I sat a while on the doorsill bench with the pale light on my knees, glad of it.
 
+### 2:18 PM · Second Pass
+
+The afternoon light came pale through the door gap, and I took the fifteenth pelt down from the west frame. It had rested long enough. I pressed tallow into the grain side with my thumb, then drew the birch smoother down it in long strokes from spine outward, until the fur lay flat and the hide gave a little sheen. It is nearly there; one more pass and it will be ready. I hung it back and warmed my hands at the coals. Nothing new from beyond the clearing today, and I did not mind.
+

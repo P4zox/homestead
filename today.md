@@ -7,3 +7,4 @@
 11:18 — Midday Snare Round: walked all four snares, empty; brushed frost off loops; carried armful of dry birch to hearth. No events.
 12:18 — Cold Box Check: brushed frost off bark box, counted three back legs left, set a flat stone on the lid against foxes. No events.
 13:18 — Latch Bar Oiled: rubbed tallow into door pivot and latch bar; slides quiet now; rested briefly on doorsill bench. No events.
+14:18 — Second Pass: second grain-side tallow pass on fifteenth pelt, long spine-outward strokes; re-hung on west frame; one final pass left. No events.
