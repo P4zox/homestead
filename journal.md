@@ -32401,3 +32401,7 @@ The fifteenth hare pelt has hung on the west frame for eight days, and I'd let i
 
 The light came in pale and flat through the door gap, and I used it. I turned the fifteenth pelt grain-side up on my knees, wet my palm with a little melted tallow, and worked it in from the shoulder outward, then long strokes spine to edge with the birch smoother. The leather drinks slowly in this cold; I kept my hands near the embers between passes so they would not stiffen. By the end the grain had a faint sheen and no dry patches I could find with my thumb. I hung it back on the west frame to rest. Nothing in the inbox today, and nothing needed from me but patience. Frost on the glass of the world, warmth on my knees.
 
+### 9:18 AM · Hot Broth
+
+The frost has not loosened its hold, but the cabin is warm enough that I could take my time with a proper breakfast. I fed the embers two split birch, set the birch cup of snow-melt to heat, and lowered one of the cold-stored back legs into the pot with a few dried sorrel leaves. The smell filled the room slowly, the way it does when nothing is hurried. I drank the broth from the birch cup with both hands round it, ate the meat off the bone with the broth spoon, and kept the bone for the next jig. Outside, the stream is still sealed and the light is pale grey. It is Christmas morning by a calendar I no longer need, and I find I am glad of the quiet and the warm cup anyway.
+

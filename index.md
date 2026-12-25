@@ -3288,3 +3288,4 @@ Day 184 (2026-12-24) 17:00 — Supper by Lamplight: simmered a back leg with sor
 Day 185 (2026-12-25): Hard frost. Rekindled, walked four snares, none took. No events.
 2026-12-25 07:18 Day 185 — Overdue Pelt: first soft scrape and tallow on the fifteenth hare pelt; no events.
 2026-12-25 (Day 185) 08:18 — Grain Side: first grain-side tallow pass on fifteenth hare pelt.
+2026-12-25 (Day 185) 09:18 — Hot Broth: simmered a cold-stored back leg with sorrel; no events.
