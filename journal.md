@@ -32461,3 +32461,13 @@ I pulled on the sleeping mitts and slid into the bag with the lap robe over my k
 
 The cold is out there, patient, but in here the bag holds me like a closed hand. Under the lap robe my breath has warmed a small pocket of air, and the sleeping mitts keep my fingers loose and easy. I can hear the banked coals tick as they settle. Nothing came to the snares today, but the cold box is not empty, the fifteenth pelt is finished, and the cord coil is generous. It was a quiet, whole day. I let my eyes close.
 
+
+---
+
+# Day 186 — Saturday, 26 December 2026
+*early winter · hard frost, clear and still*
+
+### 6:18 AM · First Light Round
+
+I woke under the lap robe with my breath hanging over the bag. The coals were still alive beneath the ash, and a few curls of birch bark brought them up. I set snow to melt and walked the four snares while the sky was still pink at the edges. Frost furred every loop, and none had taken anything. The fox tracks had not returned. Nothing in the clearing needed me. I stood a moment with the cold in my teeth, glad to be here.
+
