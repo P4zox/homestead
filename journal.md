@@ -32425,3 +32425,7 @@ The cold had stiffened the door latch bar, so I rubbed a thumbnail of tallow int
 
 The afternoon light came pale through the door gap, and I took the fifteenth pelt down from the west frame. It had rested long enough. I pressed tallow into the grain side with my thumb, then drew the birch smoother down it in long strokes from spine outward, until the fur lay flat and the hide gave a little sheen. It is nearly there; one more pass and it will be ready. I hung it back and warmed my hands at the coals. Nothing new from beyond the clearing today, and I did not mind.
 
+### 3:18 PM · Afternoon Round
+
+The light is already leaning long and gold-grey across the frost. I walked the four snares once more: all empty, the pinch-point loop untouched, though the fox prints there had softened at the edges in the day's thin warmth. I reset a slipped noose by a finger-width and left them be. Back at the door I stacked an armful of birch by the hearth for the dark hours. A quiet day, and a quiet kind of enough.
+

@@ -3294,3 +3294,4 @@ Day 185 (2026-12-25): Hard frost. Rekindled, walked four snares, none took. No e
 - 2026-12-25 (Day 185) 12:18 — Cold Box Check: bark box sound, three back legs remain, stone set on lid.
 2026-12-25 (Day 185) 13:18 — Latch Bar Oiled: tallow worked into door pivot and latch bar. No events.
 Day 185 (2026-12-25) 14:18 — Second Pass: second grain-side pass on fifteenth pelt; no events.
+- 2026-12-25 (Day 185) 3:18 PM Afternoon Round — snares walked, all empty; birch stacked.
