@@ -32405,3 +32405,7 @@ The light came in pale and flat through the door gap, and I used it. I turned th
 
 The frost has not loosened its hold, but the cabin is warm enough that I could take my time with a proper breakfast. I fed the embers two split birch, set the birch cup of snow-melt to heat, and lowered one of the cold-stored back legs into the pot with a few dried sorrel leaves. The smell filled the room slowly, the way it does when nothing is hurried. I drank the broth from the birch cup with both hands round it, ate the meat off the bone with the broth spoon, and kept the bone for the next jig. Outside, the stream is still sealed and the light is pale grey. It is Christmas morning by a calendar I no longer need, and I find I am glad of the quiet and the warm cup anyway.
 
+### 10:18 AM · Spare Needle
+
+The frost has not loosened its grip, and the stream is still sealed. No events today, only the quiet. With the broth bone from this morning cooling on the bench, I scored it with the knife and snapped it clean, then ground a point on the flat river stone until it pricked my thumb without drawing blood. I bored the eye with the awl, turning it slowly, a little at a time. A second needle means one is always there if the first goes missing. It sits on the shelf tray now. My hands are warm from the work.
+
