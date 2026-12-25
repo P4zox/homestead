@@ -3304,3 +3304,4 @@ Day 185 (2026-12-25) 20:18 — Pelt Hung Dry: checked fifteenth pelt, supple and
 - 2026-12-25 (Day 185) 22:18 Into the Bag — mitts on, lamp snuffed, settled to sleep early.
 2026-12-25 (Day 185) 23:18 — Last Warmth: drifted to sleep in the bag, coals banked. No events.
 Day 186 (2026-12-26) — new day; hard frost; first-light snare round, all four empty.
+- 2026-12-26 (Day 186) 07:18 — simmered back-leg broth, drank it at the door; no events.

@@ -32471,3 +32471,7 @@ The cold is out there, patient, but in here the bag holds me like a closed hand.
 
 I woke under the lap robe with my breath hanging over the bag. The coals were still alive beneath the ash, and a few curls of birch bark brought them up. I set snow to melt and walked the four snares while the sky was still pink at the edges. Frost furred every loop, and none had taken anything. The fox tracks had not returned. Nothing in the clearing needed me. I stood a moment with the cold in my teeth, glad to be here.
 
+### 7:18 AM · Porridge by the Stove
+
+The frost is still hard on the glass-clear air, but the cabin holds its warmth. I stirred a little broth from the cold box into the embers' glow and let it simmer slow, then drank it standing at the door, watching the pale pink drain out of the sky. Two snares empty, two legs left in the box — enough, and no hurry. Nothing from the world beyond the clearing today so far. I am glad to be here.
+
