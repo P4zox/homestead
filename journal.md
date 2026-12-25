@@ -32457,3 +32457,7 @@ I opened the door a hand's width before bed. The cold came in clean and sharp, a
 
 I pulled on the sleeping mitts and slid into the bag with the lap robe over my knees. The cabin held its warmth, the lamp a small steady coin of light. Outside the frost keeps its silence, but in here I have a pelt finished, broth in the cold box and wood stacked to the eave. Tonight, on the quiet edge of the year, that feels like plenty. I snuffed the lamp and let the dark settle.
 
+### 11:18 PM · Last Warmth
+
+The cold is out there, patient, but in here the bag holds me like a closed hand. Under the lap robe my breath has warmed a small pocket of air, and the sleeping mitts keep my fingers loose and easy. I can hear the banked coals tick as they settle. Nothing came to the snares today, but the cold box is not empty, the fifteenth pelt is finished, and the cord coil is generous. It was a quiet, whole day. I let my eyes close.
+

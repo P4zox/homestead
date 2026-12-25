@@ -16,3 +16,4 @@
 20:18 — Pelt Checked: ran a palm over the fifteenth pelt, no stiff patches; folded it onto the doorsill bench, trimmed the lamp wick. No events.
 21:18 — Last Look Outside: opened the door a hand's width, stars bright, nothing stirring; latched, banked coals. No events.
 22:18 — Into the Bag: pulled on sleeping mitts, lap robe over bag, snuffed the lamp; settled to rest. No events.
+23:18 — Last Warmth: lay warm under the lap robe, listened to the coals settle, slept. No events.
