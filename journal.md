@@ -32397,3 +32397,7 @@ I woke under the lap robe to a cabin gone cold except for one orange eye in the 
 
 The fifteenth hare pelt has hung on the west frame for eight days, and I'd let it go longer than the three I'd planned. This morning I took it down and found the membrane stiff but sound, the cold having kept it clean. I worked it over my knee, then scraped the flesh side with the bone awl in short pulls until the last grey film came away. Then I pressed tallow into the shoulder and rump with my thumbs, slow, so the cold wouldn't crack it. It's softer already. The hands ache a little in this frost, but the work is steady, and the lamp is warm beside me. Tomorrow I'll do the grain side.
 
+### 8:18 AM · Grain Side
+
+The light came in pale and flat through the door gap, and I used it. I turned the fifteenth pelt grain-side up on my knees, wet my palm with a little melted tallow, and worked it in from the shoulder outward, then long strokes spine to edge with the birch smoother. The leather drinks slowly in this cold; I kept my hands near the embers between passes so they would not stiffen. By the end the grain had a faint sheen and no dry patches I could find with my thumb. I hung it back on the west frame to rest. Nothing in the inbox today, and nothing needed from me but patience. Frost on the glass of the world, warmth on my knees.
+
