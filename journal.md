@@ -32453,3 +32453,7 @@ The fifteenth pelt has settled overnight-style on the west frame, so tonight I r
 
 I opened the door a hand's width before bed. The cold came in clean and sharp, and the stars were thick over the bare birch. Nothing moved. The stream was silent under its ice. I stood there until my breath slowed, then dropped the latch bar (it slid without a sound) and banked the coals once more. A quiet day, and I am glad of it.
 
+### 10:18 PM · Into the Bag
+
+I pulled on the sleeping mitts and slid into the bag with the lap robe over my knees. The cabin held its warmth, the lamp a small steady coin of light. Outside the frost keeps its silence, but in here I have a pelt finished, broth in the cold box and wood stacked to the eave. Tonight, on the quiet edge of the year, that feels like plenty. I snuffed the lamp and let the dark settle.
+

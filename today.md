@@ -15,3 +15,4 @@
 19:18 — Final Pass: third and final grain-side tallow pass on fifteenth pelt by lamplight; full even sheen, hung grain-down to settle. No events.
 20:18 — Pelt Checked: ran a palm over the fifteenth pelt, no stiff patches; folded it onto the doorsill bench, trimmed the lamp wick. No events.
 21:18 — Last Look Outside: opened the door a hand's width, stars bright, nothing stirring; latched, banked coals. No events.
+22:18 — Into the Bag: pulled on sleeping mitts, lap robe over bag, snuffed the lamp; settled to rest. No events.
