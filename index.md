@@ -3300,3 +3300,4 @@ Day 185 (2026-12-25) 14:18 — Second Pass: second grain-side pass on fifteenth 
 2026-12-25 (Day 185) 18:18 — Ash and Lamplight: raked ash, banked coals, rested by lamp. No events.
 Day 185 (2026-12-25) 19:18 — Final Pass: third grain-side pass on fifteenth pelt, complete.
 Day 185 (2026-12-25) 20:18 — Pelt Hung Dry: checked fifteenth pelt, supple and even; folded on bench.
+- Day 185 (2026-12-25) 21:18 — Last Look Outside: stood at the door under the stars, latched up, banked coals.

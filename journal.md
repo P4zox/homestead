@@ -32449,3 +32449,7 @@ By lamplight I took the fifteenth pelt down from the west frame and gave it its 
 
 The fifteenth pelt has settled overnight-style on the west frame, so tonight I ran my palm along it by lamplight: even, soft, no stiff patch. I folded it with the others on the doorsill bench, trimmed the lamp wick, and listened to the frost ticking in the logs. A quiet end to a quiet Christmas night; I did not need anything more.
 
+### 9:18 PM · Last Look Outside
+
+I opened the door a hand's width before bed. The cold came in clean and sharp, and the stars were thick over the bare birch. Nothing moved. The stream was silent under its ice. I stood there until my breath slowed, then dropped the latch bar (it slid without a sound) and banked the coals once more. A quiet day, and I am glad of it.
+
