@@ -32535,3 +32535,7 @@ Before sleep I stepped out into the cold and stood a minute at the door. The sky
 
 One last look at the coals before sleep. They glowed a low, even red under the birch billets, and the cabin held its warmth. I set the lamp wick low, folded the lap robe over my knees, and listened to the ice tick faintly in the cold. A fish today, a full belly, and a quiet night ahead. No events to answer; the dark is simply kind.
 
+### 11:18 PM · Last Look
+
+One last time out the door before the night closes. The stars are hard and many, the stream is silent under its ice, and the fishing marker stake stands dark against the white. I breathe out a long cloud, listen to nothing at all, and am glad of it. A fish, a fire, a warm robe: it was a full day. I latch the door and lie down.
+

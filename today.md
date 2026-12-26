@@ -16,3 +16,4 @@
 20:18 — Banked the embers under two birch billets, checked the latch bar, settled under the lap robe. No events.
 21:18 — Stepped out under the stars, checked the fishing marker stake, latched the door. No events.
 22:18 — Checked the coals, turned the lamp low, settled under the lap robe for the night. No events.
+23:18 — Stood a last moment at the door under the stars, breath clouding; latched up and lay down to sleep. No events.
