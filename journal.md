@@ -32475,3 +32475,7 @@ I woke under the lap robe with my breath hanging over the bag. The coals were st
 
 The frost is still hard on the glass-clear air, but the cabin holds its warmth. I stirred a little broth from the cold box into the embers' glow and let it simmer slow, then drank it standing at the door, watching the pale pink drain out of the sky. Two snares empty, two legs left in the box — enough, and no hurry. Nothing from the world beyond the clearing today so far. I am glad to be here.
 
+### 8:00 AM · Edge of the Axe
+
+The frost let go of the doorsill a little by eight, enough that the light came pale gold along the woodstore. I took the axe down and worked its edge with the flat river stone, short strokes, the way I would for a knife, until the bevel caught the light as one clean line. It is a small thing, but every cold morning I lean on this blade, and it feels right to give it something back. Hard frost, clear sky, no events. I am warm and unhurried.
+
