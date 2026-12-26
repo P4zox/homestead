@@ -12,3 +12,4 @@
 16:18 — Jigged on; a slow heavy pull at last, hauled up a silvery fish through the ice hole, wrapped it in bark and carried it home inside the vest. No events.
 17:18 — Scaled, gutted and roasted the ice-caught fish on a birch skewer over the embers; ate it by lamplight; bones saved for broth. No events.
 18:18 — Simmered the saved fish bones into a light broth with snow-melt and dried sorrel; drank it by lamplight. No events.
+19:18 — Braided two arm-lengths of two-ply cord by lamplight under the lap robe. No events.

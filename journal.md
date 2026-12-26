@@ -32519,3 +32519,7 @@ The light was nearly gone when I unwrapped the fish on the doorsill bench. It wa
 
 Dusk came early and blue. I put the saved fish bones in the small pot with snow-melt and a pinch of dried sorrel, and set it at the edge of the embers to murmur. The smell filled the cabin, clean and faintly sweet. I drank it slowly under the lap robe, lamp steady, the stream outside sealed and silent. No news from beyond the clearing tonight; the ice hole will keep until morning. I am full, warm, and glad of it.
 
+### 7:18 PM · Lamplight Cord
+
+The broth warmed me through, and the evening settled in blue at the door gap. I sat with the lap robe over my knees and braided cord by lamplight, two-ply, two arm-lengths, the strands rolling easily under my palm. Tomorrow I will check the fishing hole for new ice. For now there is only the lamp, the steady work of hands, and the quiet.
+
