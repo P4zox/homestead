@@ -32491,3 +32491,7 @@ The sun cleared the ridge and laid a thin gold stripe across the frost, so I too
 
 The frost let go of the doorsill bench just enough that I could sit without feeling it through the lap robe. I took an hour to do nothing useful: the stream is sealed white, the birches stand bare and bright against the pines, and my breath hangs in the still air. No events came. A chickadee worked the woodstore edge, and I watched it instead of counting what needs doing. The stores are full, the snares are reset, and I am warm. It is a good thing to be glad of a quiet morning.
 
+### 12:18 PM · Ice at Noon
+
+I walked down to the stream at midday, when the light was strongest, and tested the ice with the butt of the axe. It rang dull and solid; no give, no hollow note. Under the clear skin I could see bubbles caught like frozen breath, and a few brown leaves held in place. I marked a spot below the bend with a scored birch stick, where the water ran deepest in autumn, for the day I cut a fishing hole. Then I filled the pot from the old drinking pool, chipped clear, and carried it home, my face stiff with cold and quietly glad. No events.
+

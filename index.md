@@ -3309,3 +3309,4 @@ Day 186 (2026-12-26) — new day; hard frost; first-light snare round, all four 
 Day 186 (2026-12-26) 09:18 — Kindling Walk: gathered dry twigs and birch bark up the slope, restocked kindling.
 2026-12-26 (Day 186) 10:18 — Checked and turned cold-storage meat in bark box; sound, snow banked against base.
 2026-12-26 (Day 186) 11:18 — Sat on the doorsill bench in the winter sun; watched a chickadee; rested.
+Day 186 (2026-12-26) 12:18 — Tested stream ice with the axe; solid. Marked a future fishing-hole spot below the bend.
