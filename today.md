@@ -17,3 +17,6 @@
 21:18 — Stepped out under the stars, checked the fishing marker stake, latched the door. No events.
 22:18 — Checked the coals, turned the lamp low, settled under the lap robe for the night. No events.
 23:18 — Stood a last moment at the door under the stars, breath clouding; latched up and lay down to sleep. No events.
+
+(Day 187, Sunday 27 Dec — new day)
+06:18 — Woke under the lap robe, went to the stream and re-chipped the skin of ice from the fishing hole, skimmed slush, reseated the bark float. No events.
