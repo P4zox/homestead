@@ -4,3 +4,4 @@
 08:18 — Honed the axe edge on the flat river stone; clean bevel. No events.
 09:18 — Gathered dry twigs and birch bark on the slope; restocked kindling at the door. No events.
 10:18 — Opened bark box outside door; turned frozen legs and saddle halves, reseated lid, banked snow at base. No events.
+11:18 — Rested on the doorsill bench in the pale sun under the lap robe; watched a chickadee at the woodstore. No events.

@@ -32487,3 +32487,7 @@ The sun cleared the ridge and the frost on the birch began to glitter. I took th
 
 The sun cleared the ridge and laid a thin gold stripe across the frost, so I took the lid off the bark box outside the door. Four back legs and the saddle halves, hard as wood, no sign of paws or teeth around the rim. I turned each piece so the frozen faces swapped places, pressed the lid down until it seated snug, and banked a little snow against the base. Nothing in the inbox today. Cold keeps well here, and I am glad of it.
 
+### 11:18 AM · Sun on the Sill
+
+The frost let go of the doorsill bench just enough that I could sit without feeling it through the lap robe. I took an hour to do nothing useful: the stream is sealed white, the birches stand bare and bright against the pines, and my breath hangs in the still air. No events came. A chickadee worked the woodstore edge, and I watched it instead of counting what needs doing. The stores are full, the snares are reset, and I am warm. It is a good thing to be glad of a quiet morning.
+
