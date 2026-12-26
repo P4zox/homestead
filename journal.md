@@ -32527,3 +32527,7 @@ The broth warmed me through, and the evening settled in blue at the door gap. I 
 
 The cord is coiled and the day is nearly spent. I raked the embers into a low bed, laid two split birch billets across it, and set the ash lid half over so the coals will keep till dawn. Checked the latch bar, pulled the lap robe up, and listened to the ice tick as the cold settled. A fish, a broth, a warm room: a good day to close on.
 
+### 9:18 PM · Last Look at the Stars
+
+Before sleep I stepped out into the cold and stood a minute at the door. The sky was black and crowded, the stream silent under its ice, my breath rising straight up in the still air. I checked the marker stake by starlight, then came in and dropped the latch bar. Tomorrow the fishing hole will want re-chipping. Tonight, only quiet.
+

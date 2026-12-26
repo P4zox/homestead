@@ -14,3 +14,4 @@
 18:18 — Simmered the saved fish bones into a light broth with snow-melt and dried sorrel; drank it by lamplight. No events.
 19:18 — Braided two arm-lengths of two-ply cord by lamplight under the lap robe. No events.
 20:18 — Banked the embers under two birch billets, checked the latch bar, settled under the lap robe. No events.
+21:18 — Stepped out under the stars, checked the fishing marker stake, latched the door. No events.
