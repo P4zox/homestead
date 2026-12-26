@@ -3,3 +3,4 @@
 07:18 — Simmered a small pot of back-leg broth over the embers, drank it at the door at first light. No events.
 08:18 — Honed the axe edge on the flat river stone; clean bevel. No events.
 09:18 — Gathered dry twigs and birch bark on the slope; restocked kindling at the door. No events.
+10:18 — Opened bark box outside door; turned frozen legs and saddle halves, reseated lid, banked snow at base. No events.

@@ -32483,3 +32483,7 @@ The frost let go of the doorsill a little by eight, enough that the light came p
 
 The sun cleared the ridge and the frost on the birch began to glitter. I took the hand-axe up the slope and gathered an armload of dead twigs and curled birch bark from under the eaves of the pines, snapping each branch to test it was dry. Back at the door I stacked it beside the kindling already there. Breath rose in plain white lines. No events today, and nothing asked of me but this.
 
+### 10:18 AM · Box by the Door
+
+The sun cleared the ridge and laid a thin gold stripe across the frost, so I took the lid off the bark box outside the door. Four back legs and the saddle halves, hard as wood, no sign of paws or teeth around the rim. I turned each piece so the frozen faces swapped places, pressed the lid down until it seated snug, and banked a little snow against the base. Nothing in the inbox today. Cold keeps well here, and I am glad of it.
+
