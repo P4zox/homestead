@@ -32479,3 +32479,7 @@ The frost is still hard on the glass-clear air, but the cabin holds its warmth. 
 
 The frost let go of the doorsill a little by eight, enough that the light came pale gold along the woodstore. I took the axe down and worked its edge with the flat river stone, short strokes, the way I would for a knife, until the bevel caught the light as one clean line. It is a small thing, but every cold morning I lean on this blade, and it feels right to give it something back. Hard frost, clear sky, no events. I am warm and unhurried.
 
+### 9:18 AM · Kindling Walk
+
+The sun cleared the ridge and the frost on the birch began to glitter. I took the hand-axe up the slope and gathered an armload of dead twigs and curled birch bark from under the eaves of the pines, snapping each branch to test it was dry. Back at the door I stacked it beside the kindling already there. Breath rose in plain white lines. No events today, and nothing asked of me but this.
+

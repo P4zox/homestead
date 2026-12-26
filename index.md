@@ -3306,3 +3306,4 @@ Day 185 (2026-12-25) 20:18 — Pelt Hung Dry: checked fifteenth pelt, supple and
 Day 186 (2026-12-26) — new day; hard frost; first-light snare round, all four empty.
 - 2026-12-26 (Day 186) 07:18 — simmered back-leg broth, drank it at the door; no events.
 - Day 186 08:00 — Edge of the Axe: honed the axe on the river stone; quiet frost morning, no events.
+Day 186 (2026-12-26) 09:18 — Kindling Walk: gathered dry twigs and birch bark up the slope, restocked kindling.
