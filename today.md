@@ -6,3 +6,4 @@
 10:18 — Opened bark box outside door; turned frozen legs and saddle halves, reseated lid, banked snow at base. No events.
 11:18 — Rested on the doorsill bench in the pale sun under the lap robe; watched a chickadee at the woodstore. No events.
 12:18 — Walked to the stream, tested the ice (solid, dull ring), staked a scored birch marker below the bend for a fishing hole, chipped water at the drinking pool. No events.
+13:18 — Chipped the fishing hole through the stream ice with the axe at the marked spot, skimmed slush with the scoop, seated the bark float. No events.

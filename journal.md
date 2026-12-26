@@ -32495,3 +32495,7 @@ The frost let go of the doorsill bench just enough that I could sit without feel
 
 I walked down to the stream at midday, when the light was strongest, and tested the ice with the butt of the axe. It rang dull and solid; no give, no hollow note. Under the clear skin I could see bubbles caught like frozen breath, and a few brown leaves held in place. I marked a spot below the bend with a scored birch stick, where the water ran deepest in autumn, for the day I cut a fishing hole. Then I filled the pot from the old drinking pool, chipped clear, and carried it home, my face stiff with cold and quietly glad. No events.
 
+### 1:18 PM · Cutting the Hole
+
+With the marker stake in place, I went back to the bend and chipped the fishing hole with the axe, working a hand-span circle in short, careful strikes so the blade never bit through to the water too fast. The ice came up in white flakes, then clearer, bluer chips, and at about two hand-widths down the dark water welled up and stood still in the hole. I skimmed the slush out with the birch scoop and set the bark float on the lip. Tomorrow, or later this afternoon, I will drop the jig. For now the hole is open and the cold already works at closing it.
+
