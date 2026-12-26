@@ -3317,3 +3317,4 @@ Day 186 (2026-12-26) 12:18 — Tested stream ice with the axe; solid. Marked a f
 Day 186 (2026-12-26) 17:18 — Cleaned and roasted the first ice-caught fish; ate by the fire; bones saved for broth.
 2026-12-26 (Day 186) 18:18 — Simmered fish-bone broth from the ice-caught fish; drank it by lamplight.
 2026-12-26 (Day 186) 19:18 — Braided two arm-lengths of cord by lamplight.
+2026-12-26 Day 186 20:18 — Banked the fire for the night; latch checked.

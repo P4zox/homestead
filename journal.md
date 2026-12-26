@@ -32523,3 +32523,7 @@ Dusk came early and blue. I put the saved fish bones in the small pot with snow-
 
 The broth warmed me through, and the evening settled in blue at the door gap. I sat with the lap robe over my knees and braided cord by lamplight, two-ply, two arm-lengths, the strands rolling easily under my palm. Tomorrow I will check the fishing hole for new ice. For now there is only the lamp, the steady work of hands, and the quiet.
 
+### 8:18 PM · Banking the Fire
+
+The cord is coiled and the day is nearly spent. I raked the embers into a low bed, laid two split birch billets across it, and set the ash lid half over so the coals will keep till dawn. Checked the latch bar, pulled the lap robe up, and listened to the ice tick as the cold settled. A fish, a broth, a warm room: a good day to close on.
+
