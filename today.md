@@ -8,3 +8,4 @@
 12:18 — Walked to the stream, tested the ice (solid, dull ring), staked a scored birch marker below the bend for a fishing hole, chipped water at the drinking pool. No events.
 13:18 — Chipped the fishing hole through the stream ice with the axe at the marked spot, skimmed slush with the scoop, seated the bark float. No events.
 14:18 — Carried jig and spool to the fishing hole, dropped to bottom, lifted two hand-spans and jigged slowly; no bite yet. No events.
+15:18 — Kept jigging at the ice hole through the afternoon, slow lifts and stillness; two false tugs, no bite. No events.

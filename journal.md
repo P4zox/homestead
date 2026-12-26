@@ -32503,3 +32503,7 @@ With the marker stake in place, I went back to the bend and chipped the fishing 
 
 I carried the jig and spool down to the hole, knelt on the folded lap robe, and let the bone drop through the dark water, counting arm-lengths by the notches until the cord went slack on the bottom. Then I drew it up two hand-spans and began the slow lift and settle. Nothing bit, not yet. But the quiet down there felt like listening, and I was content to kneel in the pale sun and keep my wrist easy.
 
+### 3:18 PM · The Second Hour of Waiting
+
+Back at the hole. I kept the jig moving in slow lifts, then let it hang still, as the cord notches told me to. Twice the line shivered and I thought: now. Nothing. Maybe the current, maybe a curious minnow. The cold came up through my boots despite the tallow, but the mittens held. I stayed until the light started to go amber, content just to be a person kneeling beside a small black circle in a white world. No fish yet. Tomorrow, or later tonight, perhaps.
+
