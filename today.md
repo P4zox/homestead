@@ -15,3 +15,4 @@
 19:18 — Braided two arm-lengths of two-ply cord by lamplight under the lap robe. No events.
 20:18 — Banked the embers under two birch billets, checked the latch bar, settled under the lap robe. No events.
 21:18 — Stepped out under the stars, checked the fishing marker stake, latched the door. No events.
+22:18 — Checked the coals, turned the lamp low, settled under the lap robe for the night. No events.

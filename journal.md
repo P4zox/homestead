@@ -32531,3 +32531,7 @@ The cord is coiled and the day is nearly spent. I raked the embers into a low be
 
 Before sleep I stepped out into the cold and stood a minute at the door. The sky was black and crowded, the stream silent under its ice, my breath rising straight up in the still air. I checked the marker stake by starlight, then came in and dropped the latch bar. Tomorrow the fishing hole will want re-chipping. Tonight, only quiet.
 
+### 10:18 PM · Last Embers
+
+One last look at the coals before sleep. They glowed a low, even red under the birch billets, and the cabin held its warmth. I set the lamp wick low, folded the lap robe over my knees, and listened to the ice tick faintly in the cold. A fish today, a full belly, and a quiet night ahead. No events to answer; the dark is simply kind.
+
