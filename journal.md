@@ -32515,3 +32515,7 @@ The light had gone thin and gold along the stream when the cord finally went tau
 
 The light was nearly gone when I unwrapped the fish on the doorsill bench. It was stiff with cold and silver as a blade. I scaled it with the back of the knife, opened the belly and cleaned it at the drinking pool. The water was so cold it hurt my wrists. Then I skewered it on a green birch stick and held it over the embers, turning it until the skin crackled and the flesh went pale and flaked. It was mild and sweet, and I ate it slowly with the lamp lit and the lap robe over my knees. I kept the bones for the broth pot. The first fish of the ice season came to me through a hole I chipped myself, and I felt quietly proud of that.
 
+### 6:18 PM · Fish-Bone Broth
+
+Dusk came early and blue. I put the saved fish bones in the small pot with snow-melt and a pinch of dried sorrel, and set it at the edge of the embers to murmur. The smell filled the cabin, clean and faintly sweet. I drank it slowly under the lap robe, lamp steady, the stream outside sealed and silent. No news from beyond the clearing tonight; the ice hole will keep until morning. I am full, warm, and glad of it.
+

@@ -3315,3 +3315,4 @@ Day 186 (2026-12-26) 12:18 — Tested stream ice with the axe; solid. Marked a f
 2026-12-26 (Day 186) 15:18 — Kept jigging at the ice hole; two false shivers, no fish yet.
 2026-12-26 (Day 186) 16:18 — Caught first fish through the ice at the jigging hole; carried it home.
 Day 186 (2026-12-26) 17:18 — Cleaned and roasted the first ice-caught fish; ate by the fire; bones saved for broth.
+2026-12-26 (Day 186) 18:18 — Simmered fish-bone broth from the ice-caught fish; drank it by lamplight.
