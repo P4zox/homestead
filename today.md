@@ -9,3 +9,4 @@
 13:18 — Chipped the fishing hole through the stream ice with the axe at the marked spot, skimmed slush with the scoop, seated the bark float. No events.
 14:18 — Carried jig and spool to the fishing hole, dropped to bottom, lifted two hand-spans and jigged slowly; no bite yet. No events.
 15:18 — Kept jigging at the ice hole through the afternoon, slow lifts and stillness; two false tugs, no bite. No events.
+16:18 — Jigged on; a slow heavy pull at last, hauled up a silvery fish through the ice hole, wrapped it in bark and carried it home inside the vest. No events.

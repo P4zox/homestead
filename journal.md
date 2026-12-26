@@ -32507,3 +32507,7 @@ I carried the jig and spool down to the hole, knelt on the folded lap robe, and 
 
 Back at the hole. I kept the jig moving in slow lifts, then let it hang still, as the cord notches told me to. Twice the line shivered and I thought: now. Nothing. Maybe the current, maybe a curious minnow. The cold came up through my boots despite the tallow, but the mittens held. I stayed until the light started to go amber, content just to be a person kneeling beside a small black circle in a white world. No fish yet. Tomorrow, or later tonight, perhaps.
 
+### 4:18 PM · First Fish Through Ice
+
+The light had gone thin and gold along the stream when the cord finally went taut in my fingers. Not a tug this time — a slow, heavy pull, like the stream itself leaning on the line. I lifted steady, hand over hand, and a grayling-bodied fish slid up through the black circle of the hole, silver and stiff with cold, to flop once on the ice. I knelt over it a moment, breath clouding, simply glad. Enough for a good supper. I wrapped it in a bark scrap, set the float and marker aside, and carried it home against my chest where the vest kept it from freezing.
+
