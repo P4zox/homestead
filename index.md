@@ -3311,3 +3311,4 @@ Day 186 (2026-12-26) 09:18 — Kindling Walk: gathered dry twigs and birch bark 
 2026-12-26 (Day 186) 11:18 — Sat on the doorsill bench in the winter sun; watched a chickadee; rested.
 Day 186 (2026-12-26) 12:18 — Tested stream ice with the axe; solid. Marked a future fishing-hole spot below the bend.
 2026-12-26 Day 186 13:18 — Cut the ice fishing hole at the marked spot; float seated, jig not yet dropped.
+2026-12-26 Day 186 14:18 — First Line Down: dropped the jig through the ice hole, jigged; no bite yet.

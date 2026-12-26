@@ -32499,3 +32499,7 @@ I walked down to the stream at midday, when the light was strongest, and tested 
 
 With the marker stake in place, I went back to the bend and chipped the fishing hole with the axe, working a hand-span circle in short, careful strikes so the blade never bit through to the water too fast. The ice came up in white flakes, then clearer, bluer chips, and at about two hand-widths down the dark water welled up and stood still in the hole. I skimmed the slush out with the birch scoop and set the bark float on the lip. Tomorrow, or later this afternoon, I will drop the jig. For now the hole is open and the cold already works at closing it.
 
+### 2:18 PM · First Line Down
+
+I carried the jig and spool down to the hole, knelt on the folded lap robe, and let the bone drop through the dark water, counting arm-lengths by the notches until the cord went slack on the bottom. Then I drew it up two hand-spans and began the slow lift and settle. Nothing bit, not yet. But the quiet down there felt like listening, and I was content to kneel in the pale sun and keep my wrist easy.
+
