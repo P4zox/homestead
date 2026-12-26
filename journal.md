@@ -32549,3 +32549,7 @@ One last time out the door before the night closes. The stars are hard and many,
 
 Woke under the lap robe to a grey-blue light and the quiet that only deep cold makes. I woke the coals, drank water, and went straight to the stream with the axe, because the fishing hole had skinned over in the night. A hand-width of fresh ice, clear as glass. I chipped it open in short, careful strokes, skimmed the slush with the scoop, and reseated the bark float on the lip. The water below was black and patient. Nothing on the calendar, no events to answer. I like that the stream asks only that I come back.
 
+### 7:00 AM · Walking the Snares
+
+Breath hanging in the blue light, I followed the frozen stream bank to the snares. Two behind the deadfall, one at the bank depression, one at the pinch point east of the birches. All four loops hung empty, but undisturbed, the snow around them unmarked. I checked each noose, shook the frost from the wire-bark and reset the triggers. Nothing today. The cold is quiet, and I am in no hurry. Walking back, the cabin smoke stood straight up in the windless air.
+

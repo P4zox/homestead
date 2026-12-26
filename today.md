@@ -1,2 +1,3 @@
 # today.md — today's actions, in detail (cleared each new morning)
 06:18 — Day 187 begins (Sunday 27 Dec). Woke under the lap robe, went to the stream and re-chipped the skin of ice from the fishing hole, skimmed slush, reseated the bark float. No events.
+07:00 — Walked all four snares, frost cleared, triggers reset; all empty. No events.
