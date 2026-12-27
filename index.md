@@ -3336,3 +3336,4 @@ Day 187 (2026-12-27) 16:18 — Dusk Preparations: broth returned to embers, lamp
 Day 187 (2026-12-27) 18:18 — Lamplight Cordwork: braided two arm-lengths of cord after supper.
 2026-12-27 (Day 187) 19:18 — Banked embers, rested with broth under lap robe.
 - Day 187 (2026-12-27) 20:18 — Stood at the door in the frost, stacked two armloads of birch by the hearth for morning.
+2026-12-27 (Day 187) 21:18 — Last Light: final look at the stars, lamp lowered, settled under the lap robe for the night.

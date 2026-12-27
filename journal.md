@@ -32605,3 +32605,7 @@ After the cord, I did nothing useful, and it felt right. I banked the embers wit
 
 I opened the door a hand's width and stood in the cold for a few breaths. The sky was hard and clear, the stars sharp over the bare birches, and the stream lay silent under its ice. Nothing moved. I carried in two armloads of dry birch from the eave and stacked them by the hearth for the morning, then pulled the door shut and latched it. No events came today; the quiet was enough.
 
+### 9:18 PM · Last Light
+
+One more look at the sky before bed. The stars are hard and close tonight, and the cold sits on the clearing like a held breath. I checked the latch, rolled the lap robe down across my legs, and let the lamp burn low. A good day: two fish, a full pot of broth, cord added to the coil. Tomorrow the snares and the hole again. For now, only the quiet and the warm.
+
