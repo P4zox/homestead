@@ -32553,3 +32553,7 @@ Woke under the lap robe to a grey-blue light and the quiet that only deep cold m
 
 Breath hanging in the blue light, I followed the frozen stream bank to the snares. Two behind the deadfall, one at the bank depression, one at the pinch point east of the birches. All four loops hung empty, but undisturbed, the snow around them unmarked. I checked each noose, shook the frost from the wire-bark and reset the triggers. Nothing today. The cold is quiet, and I am in no hurry. Walking back, the cabin smoke stood straight up in the windless air.
 
+### 8:00 AM · Patient Line
+
+The hole held its skin-thin ice, and I broke it again with the butt of the jig. Float seated, cord over the notch, I let the bone jig sink to the third mark and began the slow lift and fall. Nothing for a long while but the small ticking of frost in the trees and my own breath rising. Then one tug, a silver flicker below the ice, and it was gone. I did not mind. Warm hands inside the mittens, the lap robe folded on the bench behind me, and a clear grey-blue morning to spend. I will try again next hour.
+
