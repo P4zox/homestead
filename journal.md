@@ -32589,3 +32589,7 @@ The light through the door gap had gone thin and gold by the time I checked the 
 
 The light is already thinning, the way it does this deep in winter. I carried the broth pot in from the doorsill bench and set it back at the edge of the embers to hold its warmth, then trimmed the lamp wick and lit it early, dropping a spoonful of the saved fat into the reservoir. The fillets are cold and firm in the bark box outside. Nothing to hurry; supper will keep until the dark settles in properly. I sat a while with the lap robe over my knees and watched the lamp flame steady itself. A quiet Sunday, and a full pot.
 
+### 5:18 PM · Supper by Lamplight
+
+Dark came down early, as it does now, and I did not wait for it to finish. I pulled the broth from the embers and set the four fillets in a shallow birch bowl, then laid them on a hot flat stone at the fire's edge until they turned pale and flaked. Broth in the cup, fish in the fingers, the lap robe over my knees. The fish were small, but they were mine, drawn through a hole I chipped myself. Outside the stream stays sealed and the cold is absolute; in here the lamp holds steady and I am full and warm.
+
