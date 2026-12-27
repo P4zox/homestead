@@ -9,3 +9,4 @@
 13:18 — Cleared the hole skin, jigged at the third mark; second small silver fish landed, stored in bark box with fillets. No events.
 14:18 — Cleaned and filleted the second fish at the doorsill bench; fillets to bark box, bones added to the simmering broth pot. No events.
 15:18 — Drew the broth pot off the embers, skimmed fat into a birch cup for the lamp, lifted out the softened bones, set the pot on the doorsill bench to settle for supper. No events.
+16:18 — Returned broth pot to embers' edge to stay warm, trimmed and lit the lamp early with saved fat, rested under the lap robe awaiting supper. No events.

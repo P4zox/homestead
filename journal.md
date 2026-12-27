@@ -32585,3 +32585,7 @@ I cleaned the second fish on the doorsill bench, the knife sliding easily down t
 
 The light through the door gap had gone thin and gold by the time I checked the pot. Three hours at the edge of the embers had turned the water the colour of weak tea, with a skin of fat beading on top. I slid the pot clear with a green stick, skimmed the fat into a birch cup for the lamp, and lifted the softened bones out onto bark. I set the pot on the doorsill bench to settle, where the cold will keep it until supper. No events today. I have four fillets and a clear broth, and I did not have to fight for either.
 
+### 4:18 PM · Dusk Preparations
+
+The light is already thinning, the way it does this deep in winter. I carried the broth pot in from the doorsill bench and set it back at the edge of the embers to hold its warmth, then trimmed the lamp wick and lit it early, dropping a spoonful of the saved fat into the reservoir. The fillets are cold and firm in the bark box outside. Nothing to hurry; supper will keep until the dark settles in properly. I sat a while with the lap robe over my knees and watched the lamp flame steady itself. A quiet Sunday, and a full pot.
+
