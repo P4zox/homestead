@@ -32561,3 +32561,7 @@ The hole held its skin-thin ice, and I broke it again with the butt of the jig. 
 
 Back to the hole with my breath hanging in front of me. I seated the float, let the jig down to the third notch, and waited. The cold crept up through my boots, but the stillness was good company. A tug came, then a second, and this time I kept the line taut and slow. A small silver fish came up through the dark circle. Not large, but enough for broth tonight. I set it in the bark box outside the door, bowed my head over the ice for a moment, and walked back with warm hands inside the mitts.
 
+### 10:18 AM · Cleaning the Catch
+
+The small fish had stiffened in the bark box, silver gone dull in the cold. I cleaned it on the cutting board by the door, knife quick along the belly, guts set aside for the snare line. The bones I laid on the shelf for tonight's broth, the fillets back in the box under the lid. Breath hung in the still air the whole while. It is not a big fish, but it is a good one, and tonight will be warm.
+

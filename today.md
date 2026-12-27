@@ -3,3 +3,4 @@
 07:00 — Walked all four snares, frost cleared, triggers reset; all empty. No events.
 08:18 — Jigged at the fishing hole to the third depth mark; one tug, lost it. No events.
 09:00 — Jigged again at the third depth mark; landed a small silver fish, stored in the bark box outside the door for tonight's broth. No events.
+10:18 — Cleaned and filleted the small fish at the doorsill bench; bones set aside for broth, fillets in bark box. No events.
