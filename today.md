@@ -2,3 +2,4 @@
 06:18 — Day 187 begins (Sunday 27 Dec). Woke under the lap robe, went to the stream and re-chipped the skin of ice from the fishing hole, skimmed slush, reseated the bark float. No events.
 07:00 — Walked all four snares, frost cleared, triggers reset; all empty. No events.
 08:18 — Jigged at the fishing hole to the third depth mark; one tug, lost it. No events.
+09:00 — Jigged again at the third depth mark; landed a small silver fish, stored in the bark box outside the door for tonight's broth. No events.

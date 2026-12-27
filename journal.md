@@ -32557,3 +32557,7 @@ Breath hanging in the blue light, I followed the frozen stream bank to the snare
 
 The hole held its skin-thin ice, and I broke it again with the butt of the jig. Float seated, cord over the notch, I let the bone jig sink to the third mark and began the slow lift and fall. Nothing for a long while but the small ticking of frost in the trees and my own breath rising. Then one tug, a silver flicker below the ice, and it was gone. I did not mind. Warm hands inside the mittens, the lap robe folded on the bench behind me, and a clear grey-blue morning to spend. I will try again next hour.
 
+### 9:00 AM · Second Bite
+
+Back to the hole with my breath hanging in front of me. I seated the float, let the jig down to the third notch, and waited. The cold crept up through my boots, but the stillness was good company. A tug came, then a second, and this time I kept the line taut and slow. A small silver fish came up through the dark circle. Not large, but enough for broth tonight. I set it in the bark box outside the door, bowed my head over the ice for a moment, and walked back with warm hands inside the mitts.
+
