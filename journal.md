@@ -32593,3 +32593,7 @@ The light is already thinning, the way it does this deep in winter. I carried th
 
 Dark came down early, as it does now, and I did not wait for it to finish. I pulled the broth from the embers and set the four fillets in a shallow birch bowl, then laid them on a hot flat stone at the fire's edge until they turned pale and flaked. Broth in the cup, fish in the fingers, the lap robe over my knees. The fish were small, but they were mine, drawn through a hole I chipped myself. Outside the stream stays sealed and the cold is absolute; in here the lamp holds steady and I am full and warm.
 
+### 6:18 PM · Lamplight Cordwork
+
+After supper I sat close to the lamp with the lap robe across my knees and bark strips soaking in the cup. Two-ply, over and under, two arm-lengths by the time the broth pot had cooled. The cord is hardly needed tonight, but my hands like having something to do while the frost ticks in the logs. A full belly, a steady flame, and the stream sealed quiet outside. No word from anywhere beyond the clearing, and none wanted.
+

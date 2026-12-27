@@ -11,3 +11,4 @@
 15:18 — Drew the broth pot off the embers, skimmed fat into a birch cup for the lamp, lifted out the softened bones, set the pot on the doorsill bench to settle for supper. No events.
 16:18 — Returned broth pot to embers' edge to stay warm, trimmed and lit the lamp early with saved fat, rested under the lap robe awaiting supper. No events.
 17:18 — Cooked the four fillets on a hot flat stone at the fire's edge and ate supper with the warm broth by lamplight. No events.
+18:18 — Braided two arm-lengths of two-ply bark cord by lamplight, lap robe across knees; coil added to shelf. No events.

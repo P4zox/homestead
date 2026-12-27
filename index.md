@@ -3333,3 +3333,4 @@ Day 187 (2026-12-27) 12:18 — Bones in the Pot: set fish bones to simmer for ev
 2026-12-27 (Day 187) 15:18 — Took broth pot off embers, skimmed fat for lamp, set to settle for supper.
 Day 187 (2026-12-27) 16:18 — Dusk Preparations: broth returned to embers, lamp trimmed and lit with saved fat; fillets in cold box; supper at dark.
 2026-12-27 (Day 187) 17:18 — Supper by Lamplight: cooked fillets on a hot stone, ate with the broth.
+Day 187 (2026-12-27) 18:18 — Lamplight Cordwork: braided two arm-lengths of cord after supper.
