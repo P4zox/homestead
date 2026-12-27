@@ -32627,3 +32627,7 @@ One more step out into the cold before sleep. The stars are sharp over the bare 
 
 The cold woke me before the light did. I lay a moment under the lap robe, listening to the cabin tick, then pulled on the boots and went out into a pale grey stillness. The frost had furred every twig. I walked the four snares in order, brushing the rime off each trigger with my mitten. The first three were empty, but at the pinch point east of the birches a hare lay stiff and quiet in the loop. I thanked it, as I always do, and reset the snare with cold fingers. Nothing in the inbox from beyond the clearing today, just the land and me. Tomorrow there will be a fresh pelt to scrape, and a fish or two to coax from the ice.
 
+### 7:18 AM · Skinning by Daylight
+
+The hare from the pinch-point loop was stiff with frost, so I carried it inside and let it sit by the embers until the fur stopped crackling. Then I skinned it on the cutting board: a ring cut at the hocks, the pelt peeled down like a sleeve, the knife doing little more than nudging the membrane free. The pelt went onto the drying frame on the west wall, fur-side in, edges pressed flat. The meat I wrapped for the bark box outside the door, where the cold will keep it. Sixteen hares now. I notice I no longer count them with surprise, only with a quiet sort of thanks.
+
