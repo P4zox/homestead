@@ -32613,3 +32613,7 @@ One more look at the sky before bed. The stars are hard and close tonight, and t
 
 I could not quite sleep yet, so I knelt at the hearth and turned the banked embers with a birch twig until a small orange eye looked back at me. The cabin ticked as the cold tightened around the logs, but nothing got in. Tomorrow: snares, the fishing hole, and the same patient rhythm. I am glad of this life. I drew the lap robe up and let the lamp go dark.
 
+### 11:18 PM · Last Look
+
+One more step out into the cold before sleep. The stars are sharp over the bare birches, and the stream is silent under its ice. I checked the latch, felt the banked warmth at my back, and climbed into the bag beneath the lap robe. Tomorrow: snares and the fishing hole.
+

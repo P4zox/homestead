@@ -16,3 +16,4 @@
 20:18 — Stood a moment in the frost at the door, carried two armloads of dry birch in to the hearth for morning, latched up. No events.
 21:18 — Looked at the stars from the door, checked the latch, lowered the lamp and settled under the lap robe for the night. No events.
 22:18 — Knelt at the hearth and turned the banked embers with a birch twig, reflected on the day, put out the lamp. No events.
+23:18 — Final look at the stars from the door, checked the latch, climbed into the sleeping bag under the lap robe. No events.
