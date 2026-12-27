@@ -32569,3 +32569,7 @@ The small fish had stiffened in the bark box, silver gone dull in the cold. I cl
 
 I went back to the hole at midday. The sun was thin but it sat on the ice, and the skin that had formed since morning broke away in one clean sheet. I let the jig down to the third notch and held the cord against my fingers. Nothing. A long quiet, the kind where you stop waiting and just stand in it. Breath rising, the stream sealed and silent under me. One fish is enough for tonight, and the stillness was worth the walk. I pulled the cord in, wound it on the spool, and left the float seated for later.
 
+### 12:18 PM · Bones in the Pot
+
+Noon, and the hole gave me nothing, so I let it rest. I brought the saved fish bones in, covered them with stream water in the birch pot, and set it at the edge of the embers to murmur all afternoon. By evening it should be a proper broth. No visitors, nothing new on the wind. Just steam, the tick of the fire, and the slow work of a quiet day.
+
