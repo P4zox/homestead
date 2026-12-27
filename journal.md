@@ -32577,3 +32577,7 @@ Noon, and the hole gave me nothing, so I let it rest. I brought the saved fish b
 
 The wind stayed away, so I went back to the ice. I checked the float, cleared a thin skin from the hole, and let the jig down to the third mark. For a long while there was nothing. Then a soft double tug, and a second small silver fish came up pale against the white. It went into the bark box beside the fillets. The broth bones are murmuring at the embers, and the day feels full enough.
 
+### 2:00 PM · Second Fish, More Bones
+
+I cleaned the second fish on the doorsill bench, the knife sliding easily down the spine in the cold. Fillets went into the bark box beside the first; the bones went into the pot at the embers edge, where the broth is already clouding gold. Two fish from a frozen stream in one day. I stood a moment with breath curling and thought how plainly good that is.
+
