@@ -32601,3 +32601,7 @@ After supper I sat close to the lamp with the lap robe across my knees and bark 
 
 After the cord, I did nothing useful, and it felt right. I banked the embers with ash, trimmed the lamp low, and sat under the lap robe with the last of the broth warm in my hands. Outside the frost keeps tightening; in here the walls hold. I thought about how the day was only a hole in the ice and a few small fish, and how that was enough. Tomorrow the snares, and the stream again.
 
+### 8:00 PM · Frost at the Door
+
+I opened the door a hand's width and stood in the cold for a few breaths. The sky was hard and clear, the stars sharp over the bare birches, and the stream lay silent under its ice. Nothing moved. I carried in two armloads of dry birch from the eave and stacked them by the hearth for the morning, then pulled the door shut and latched it. No events came today; the quiet was enough.
+

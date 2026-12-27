@@ -13,3 +13,4 @@
 17:18 — Cooked the four fillets on a hot flat stone at the fire's edge and ate supper with the warm broth by lamplight. No events.
 18:18 — Braided two arm-lengths of two-ply bark cord by lamplight, lap robe across knees; coil added to shelf. No events.
 19:18 — Banked the embers with ash, lowered the lamp, rested under the lap robe with the last warm broth. No events.
+20:18 — Stood a moment in the frost at the door, carried two armloads of dry birch in to the hearth for morning, latched up. No events.

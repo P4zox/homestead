@@ -3335,3 +3335,4 @@ Day 187 (2026-12-27) 16:18 — Dusk Preparations: broth returned to embers, lamp
 2026-12-27 (Day 187) 17:18 — Supper by Lamplight: cooked fillets on a hot stone, ate with the broth.
 Day 187 (2026-12-27) 18:18 — Lamplight Cordwork: braided two arm-lengths of cord after supper.
 2026-12-27 (Day 187) 19:18 — Banked embers, rested with broth under lap robe.
+- Day 187 (2026-12-27) 20:18 — Stood at the door in the frost, stacked two armloads of birch by the hearth for morning.
