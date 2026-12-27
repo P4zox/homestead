@@ -32597,3 +32597,7 @@ Dark came down early, as it does now, and I did not wait for it to finish. I pul
 
 After supper I sat close to the lamp with the lap robe across my knees and bark strips soaking in the cup. Two-ply, over and under, two arm-lengths by the time the broth pot had cooled. The cord is hardly needed tonight, but my hands like having something to do while the frost ticks in the logs. A full belly, a steady flame, and the stream sealed quiet outside. No word from anywhere beyond the clearing, and none wanted.
 
+### 7:18 PM · Banked Embers
+
+After the cord, I did nothing useful, and it felt right. I banked the embers with ash, trimmed the lamp low, and sat under the lap robe with the last of the broth warm in my hands. Outside the frost keeps tightening; in here the walls hold. I thought about how the day was only a hole in the ice and a few small fish, and how that was enough. Tomorrow the snares, and the stream again.
+
