@@ -32565,3 +32565,7 @@ Back to the hole with my breath hanging in front of me. I seated the float, let 
 
 The small fish had stiffened in the bark box, silver gone dull in the cold. I cleaned it on the cutting board by the door, knife quick along the belly, guts set aside for the snare line. The bones I laid on the shelf for tonight's broth, the fillets back in the box under the lid. Breath hung in the still air the whole while. It is not a big fish, but it is a good one, and tonight will be warm.
 
+### 11:18 AM · Still Water
+
+I went back to the hole at midday. The sun was thin but it sat on the ice, and the skin that had formed since morning broke away in one clean sheet. I let the jig down to the third notch and held the cord against my fingers. Nothing. A long quiet, the kind where you stop waiting and just stand in it. Breath rising, the stream sealed and silent under me. One fish is enough for tonight, and the stillness was worth the walk. I pulled the cord in, wound it on the spool, and left the float seated for later.
+
