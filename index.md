@@ -3328,3 +3328,4 @@ Day 186 (2026-12-26) 17:18 — Cleaned and roasted the first ice-caught fish; at
 2026-12-27 (Day 187) 10:18 — Cleaned the small fish; bones kept for broth, fillets back in cold box.
 2026-12-27 (Day 187) 11:18 — Jigged again at midday; no bite, a quiet stretch on the ice. No events.
 Day 187 (2026-12-27) 12:18 — Bones in the Pot: set fish bones to simmer for evening broth.
+2026-12-27 (Day 187) 13:18 — Jigged again at the ice hole; caught a second small fish.

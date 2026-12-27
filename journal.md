@@ -32573,3 +32573,7 @@ I went back to the hole at midday. The sun was thin but it sat on the ice, and t
 
 Noon, and the hole gave me nothing, so I let it rest. I brought the saved fish bones in, covered them with stream water in the birch pot, and set it at the edge of the embers to murmur all afternoon. By evening it should be a proper broth. No visitors, nothing new on the wind. Just steam, the tick of the fire, and the slow work of a quiet day.
 
+### 1:18 PM · Early Afternoon Jig
+
+The wind stayed away, so I went back to the ice. I checked the float, cleared a thin skin from the hole, and let the jig down to the third mark. For a long while there was nothing. Then a soft double tug, and a second small silver fish came up pale against the white. It went into the bark box beside the fillets. The broth bones are murmuring at the embers, and the day feels full enough.
+

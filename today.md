@@ -6,3 +6,4 @@
 10:18 — Cleaned and filleted the small fish at the doorsill bench; bones set aside for broth, fillets in bark box. No events.
 11:18 — Jigged at the third depth mark through the midday hush; no tug. Wound cord, left float seated. No events.
 12:18 — Set the saved fish bones in water at the edge of the embers to simmer slowly for tonight's broth. No events.
+13:18 — Cleared the hole skin, jigged at the third mark; second small silver fish landed, stored in bark box with fillets. No events.
