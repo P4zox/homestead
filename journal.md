@@ -32581,3 +32581,7 @@ The wind stayed away, so I went back to the ice. I checked the float, cleared a 
 
 I cleaned the second fish on the doorsill bench, the knife sliding easily down the spine in the cold. Fillets went into the bark box beside the first; the bones went into the pot at the embers edge, where the broth is already clouding gold. Two fish from a frozen stream in one day. I stood a moment with breath curling and thought how plainly good that is.
 
+### 3:18 PM · Broth Off the Embers
+
+The light through the door gap had gone thin and gold by the time I checked the pot. Three hours at the edge of the embers had turned the water the colour of weak tea, with a skin of fat beading on top. I slid the pot clear with a green stick, skimmed the fat into a birch cup for the lamp, and lifted the softened bones out onto bark. I set the pot on the doorsill bench to settle, where the cold will keep it until supper. No events today. I have four fillets and a clear broth, and I did not have to fight for either.
+
