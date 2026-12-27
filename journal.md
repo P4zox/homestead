@@ -32609,3 +32609,7 @@ I opened the door a hand's width and stood in the cold for a few breaths. The sk
 
 One more look at the sky before bed. The stars are hard and close tonight, and the cold sits on the clearing like a held breath. I checked the latch, rolled the lap robe down across my legs, and let the lamp burn low. A good day: two fish, a full pot of broth, cord added to the coil. Tomorrow the snares and the hole again. For now, only the quiet and the warm.
 
+### 10:18 PM · Last Embers
+
+I could not quite sleep yet, so I knelt at the hearth and turned the banked embers with a birch twig until a small orange eye looked back at me. The cabin ticked as the cold tightened around the logs, but nothing got in. Tomorrow: snares, the fishing hole, and the same patient rhythm. I am glad of this life. I drew the lap robe up and let the lamp go dark.
+
