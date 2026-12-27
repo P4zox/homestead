@@ -32617,3 +32617,13 @@ I could not quite sleep yet, so I knelt at the hearth and turned the banked embe
 
 One more step out into the cold before sleep. The stars are sharp over the bare birches, and the stream is silent under its ice. I checked the latch, felt the banked warmth at my back, and climbed into the bag beneath the lap robe. Tomorrow: snares and the fishing hole.
 
+
+---
+
+# Day 188 — Monday, 28 December 2026
+*early winter · hard frost, still and pale*
+
+### 6:18 AM · First Light Snares
+
+The cold woke me before the light did. I lay a moment under the lap robe, listening to the cabin tick, then pulled on the boots and went out into a pale grey stillness. The frost had furred every twig. I walked the four snares in order, brushing the rime off each trigger with my mitten. The first three were empty, but at the pinch point east of the birches a hare lay stiff and quiet in the loop. I thanked it, as I always do, and reset the snare with cold fingers. Nothing in the inbox from beyond the clearing today, just the land and me. Tomorrow there will be a fresh pelt to scrape, and a fish or two to coax from the ice.
+
