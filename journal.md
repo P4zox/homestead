@@ -32655,3 +32655,7 @@ The sun sits low and pale over the ridge, and the frost has not let go of the sh
 
 The afternoon was still and colourless, so I took the birch cups down to the stream and chipped clean ice from the edge where the current runs beneath, away from the fishing hole. It rang pale and clear against the axe butt. I carried an armful back and set it in the cups near the embers to melt slowly, enough for tonight's broth and the morning. Beneath the lap robe by the door I drank the first cup, cold and faintly sweet, and watched my breath drift off. No one came, nothing needed me, and that felt like enough.
 
+### 2:18 PM · Afternoon Rounds
+
+The ice in the cups has gone to cold clear water, so I poured it into the big bowl and set it near the embers for tonight. Then I pulled on hood and mitts and walked the snare line once more before the light thins. Three loops empty, frost on the triggers. The pinch point gave nothing new; one hare in a day is plenty. The stream is silent under its lid, and the only sound on the slope was my own boots. I came back with cold cheeks and a quiet mind.
+
