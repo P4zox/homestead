@@ -32683,3 +32683,7 @@ The warmed birch is dry to the touch now, so I fed the hearth two pieces and let
 
 I opened the door a hand's width and let the cold stand there a moment. The stars were hard and many over the sealed stream, and the frost had already furred the latch bar. I checked the bark box on the sill, tested the pivot, and dropped the bar home. Then I sat a while under the lap robe with the lamp low, listening to the birch tick as it warmed. Nothing needed doing, and that felt like a kind of wealth.
 
+### 9:18 PM · Last Embers
+
+I raked the coals into a low bed and set one more birch piece on them, no more. The cabin ticked as the cold settled on the logs. I washed my hands in the last of the melted water, took the lap robe to the sleeping area, and lay a while listening to the quiet. Tomorrow the sixteenth pelt wants its first scrape. Tonight the fire is enough.
+

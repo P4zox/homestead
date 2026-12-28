@@ -14,3 +14,4 @@
 18:18 — Braided two arm-lengths of two-ply bark cord by lamplight under the lap robe; coil on shelf. No events.
 19:18 — Fed the hearth two warmed birch pieces, settled the fire low and steady; rested under the lap robe by lamplight. No events.
 20:18 — Opened door a hand's width to look at the night; checked bark box and latch, dropped the bar; sat under the lap robe by low lamp. No events.
+21:18 — Banked the coals with one last birch piece, washed hands in melt water, moved lap robe to the sleeping area and lay down to rest. No events.
