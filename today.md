@@ -13,3 +13,4 @@
 17:18 — Simmered the saved small silver fish in melted ice water over the embers; ate broth on the doorsill bench under the lap robe. No events.
 18:18 — Braided two arm-lengths of two-ply bark cord by lamplight under the lap robe; coil on shelf. No events.
 19:18 — Fed the hearth two warmed birch pieces, settled the fire low and steady; rested under the lap robe by lamplight. No events.
+20:18 — Opened door a hand's width to look at the night; checked bark box and latch, dropped the bar; sat under the lap robe by low lamp. No events.

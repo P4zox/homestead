@@ -32679,3 +32679,7 @@ Dusk is down and the broth is warm in me. I lit the lamp from the embers and sat
 
 The warmed birch is dry to the touch now, so I fed the hearth two pieces and let the flames settle to a low, steady orange. Frost ticks faintly in the roof bark. I sat under the lap robe and watched the lamp, thinking how little I need tonight: warmth, a roof, a full belly. It is enough, and I am glad of it.
 
+### 8:18 PM · Last Look Outside
+
+I opened the door a hand's width and let the cold stand there a moment. The stars were hard and many over the sealed stream, and the frost had already furred the latch bar. I checked the bark box on the sill, tested the pivot, and dropped the bar home. Then I sat a while under the lap robe with the lamp low, listening to the birch tick as it warmed. Nothing needed doing, and that felt like a kind of wealth.
+
