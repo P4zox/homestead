@@ -3357,3 +3357,4 @@ Day 188 (2026-12-28) 18:18 — Evening Cord: braided two arm-lengths of bark cor
 2026-12-28 (Day 188) 21:18 — Raked the coals low, settled in for sleep; no events.
 - 2026-12-28 (Day 188) 22:18 — Lay under the lap robe listening to the cabin settle; asleep. No events.
 2026-12-28 (Day 188) 23:18 — Woke briefly, listened to the embers, slept again. No events.
+Day 189 (2026-12-29): first dry scrape of sixteenth hare pelt at dawn; no events.

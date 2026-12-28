@@ -32695,3 +32695,13 @@ I lay with the lap robe pulled to my chin and listened to the cabin settle. The 
 
 I woke a moment past the hour, the fire a low red eye. I added nothing, only listened: the cabin ticking as it cooled, frost working at the roof bark. Warm under the lap robe, tomorrow the sixteenth pelt wants its first scrape. I let sleep come back.
 
+
+---
+
+# Day 189 — Tuesday, 29 December 2026
+*early winter · hard frost, windless*
+
+### 6:18 AM · First Scrape
+
+I woke to a window of grey at the door gap and breath hanging in the cabin. Before anything else I took the sixteenth pelt from the west frame and scraped it dry with the bone awl, clearing the edge membrane and pressing the frame edges flat. The work is small and sure, and the warmth of the lap robe is still on my shoulders. Nothing arrived from beyond the clearing; the snares can wait for full light.
+
