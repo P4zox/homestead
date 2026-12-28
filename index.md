@@ -3349,3 +3349,4 @@ Day 187 (2026-12-27) 18:18 — Lamplight Cordwork: braided two arm-lengths of co
 2026-12-28 (Day 188) 13:18 — Chipped clean stream ice and set it to melt for tonight's broth.
 - 2026-12-28 (Day 188) 14:18 — Afternoon snare round; all empty; melted water poured and set by embers.
 - 2026-12-28 (Day 188) 3:18 PM — Roof Check: inspected bark roof and ridge lashings, all sound; no events.
+2026-12-28 (Day 188) 16:18 — Carried three armloads of dry wood to the hearth before dark.

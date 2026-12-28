@@ -32663,3 +32663,7 @@ The ice in the cups has gone to cold clear water, so I poured it into the big bo
 
 I took the afternoon light up to the eave and looked over the bark roof from the woodstore side. Frost furred every shingle, but nothing had lifted or curled, and the lashings at the ridgepole were tight. I pressed a few edges flat with my palm and tucked a loose scrap of bark under its neighbour. Inside, the fire was low and steady. The roof has held through every hard night so far, and I was glad to see it again before dusk.
 
+### 4:18 PM · Wood Before Dark
+
+The light is already thinning, the pale sky going the colour of old pewter. I carried three armloads of dry birch and pine from the woodstore to the hearth side, stacking them where the heat can take the last of any dampness out. Frost squeaked underfoot each trip. With the kindling split and the water melting, the evening is nearly ready for me. No events today. Tonight: broth, lamplight, and the lap robe.
+
