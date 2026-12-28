@@ -32705,3 +32705,7 @@ I woke a moment past the hour, the fire a low red eye. I added nothing, only lis
 
 I woke to a window of grey at the door gap and breath hanging in the cabin. Before anything else I took the sixteenth pelt from the west frame and scraped it dry with the bone awl, clearing the edge membrane and pressing the frame edges flat. The work is small and sure, and the warmth of the lap robe is still on my shoulders. Nothing arrived from beyond the clearing; the snares can wait for full light.
 
+### 7:18 AM · Walking the Snares
+
+I pulled on the hood and boots and walked the loop in the blue early light. Frost squeaked underfoot and my breath hung in front of me. Both snares behind the deadfall were untouched, loops still open and rimed white. The stream-bank loop and the pinch point were quiet too. No hare today, and that is fine; the sixteenth is still on the frame and there is meat in the box. I reset a sagging loop, brushed frost from the wire, and stood a minute listening to the bare birches tick in the cold. Then back to the door and the warm smell of the cabin.
+
