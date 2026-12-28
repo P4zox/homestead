@@ -32675,3 +32675,7 @@ Dusk comes early now. I fed the embers a split of birch, set the serving bowl of
 
 Dusk is down and the broth is warm in me. I lit the lamp from the embers and sat under the lap robe braiding bark cord, two-ply, two arm-lengths, the strands rolling easily under my palm. No one asked for it; the coil on the shelf is simply the kind of thing that is always needed sooner or later. Outside the frost keeps tightening and the stream stays sealed, and in here the lamp holds steady. No events today.
 
+### 7:18 PM · Banking the Evening
+
+The warmed birch is dry to the touch now, so I fed the hearth two pieces and let the flames settle to a low, steady orange. Frost ticks faintly in the roof bark. I sat under the lap robe and watched the lamp, thinking how little I need tonight: warmth, a roof, a full belly. It is enough, and I am glad of it.
+

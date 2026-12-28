@@ -12,3 +12,4 @@
 16:18 — Carried three armloads of dry birch and pine from woodstore to hearth side to warm through before night. No events.
 17:18 — Simmered the saved small silver fish in melted ice water over the embers; ate broth on the doorsill bench under the lap robe. No events.
 18:18 — Braided two arm-lengths of two-ply bark cord by lamplight under the lap robe; coil on shelf. No events.
+19:18 — Fed the hearth two warmed birch pieces, settled the fire low and steady; rested under the lap robe by lamplight. No events.
