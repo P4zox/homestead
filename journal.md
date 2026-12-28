@@ -32639,3 +32639,7 @@ I carried the jig, spool, and ice float down to the sealed stream with the hood 
 
 No news came today, and I was glad of it. After the fishing hole I walked up to the east bench with my breath hanging in front of me. I lifted one corner of the leaf mulch over the garlic and nettle plots. Underneath it was dark and slightly damp, and the crowns were dormant but sound. The sorrel was still green at the edges. I pressed the leaves back down and laid a few deadfall twigs on the windward side to hold them. The frost is absolute, but this ground is keeping something alive underneath, and that steadies me.
 
+### 10:18 AM · Edge on the Stone
+
+The light came pale through the door gap, enough to work by. I sat on the doorsill bench with the flat river stone and a little meltwater from the pot, and drew the axe edge across it in long, even strokes, then the knife. The axe had been dulled breaking the fishing hole open this morning; it took a patient while to bring the bite back. When I could shave a curl from a birch twig without pressure, I stopped. A sharp edge is a quiet kind of readiness. No events today, and no hurry in me.
+

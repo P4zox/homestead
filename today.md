@@ -3,3 +3,4 @@
 07:18 — Skinned sixteenth hare by the embers; pelt pegged on west drying frame; meat wrapped for bark box outside door.
 08:18 — Fishing hole reopened with axe butt; jigged at second depth mark; one small silver fish landed, wrapped in bark for tonight's broth. No events.
 09:18 — Checked east bench mulch; garlic/nettle crowns dormant and sound, sorrel green; weighted windward edge with twigs. No events.
+10:18 — Whetted axe and knife on flat river stone with meltwater; axe edge restored after breaking fishing hole; shaves birch twig clean. No events.
