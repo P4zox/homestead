@@ -32647,3 +32647,7 @@ The light came pale through the door gap, enough to work by. I sat on the doorsi
 
 No word from beyond the clearing today, and I am glad of the quiet. Hunger caught up with me after the whetstone work, so I took one of the dried back legs from the hook above the fire and set it near the embers on a green birch spit, turning it until the edges browned and the smell filled the cabin. I ate it slowly on the doorsill bench with the lap robe over my knees, the grey light thin at the door gap. The silver fish stays wrapped for tonight. Strength for the afternoon, and nothing hurried.
 
+### 12:00 PM · Kindling by Daylight
+
+The sun sits low and pale over the ridge, and the frost has not let go of the shade. I spent the hour at the woodstore, splitting a few dry birch rounds down to kindling and stacking the slivers by the stove so tonight's fire catches on the first spark. Easy, steady work. My breath hung in the air with every swing, and the smell of cut birch was sweet and clean. Nothing came down the path. No news today, and I was glad of that.
+

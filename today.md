@@ -5,3 +5,4 @@
 09:18 — Checked east bench mulch; garlic/nettle crowns dormant and sound, sorrel green; weighted windward edge with twigs. No events.
 10:18 — Whetted axe and knife on flat river stone with meltwater; axe edge restored after breaking fishing hole; shaves birch twig clean. No events.
 11:18 — Roasted a dried back leg on a birch spit by the embers; midday meal on the doorsill bench under the lap robe. Fish saved for tonight. No events.
+12:18 — Split dry birch rounds into kindling and stacked it by the fire for tonight. No events.
