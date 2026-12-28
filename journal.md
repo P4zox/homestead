@@ -32643,3 +32643,7 @@ No news came today, and I was glad of it. After the fishing hole I walked up to 
 
 The light came pale through the door gap, enough to work by. I sat on the doorsill bench with the flat river stone and a little meltwater from the pot, and drew the axe edge across it in long, even strokes, then the knife. The axe had been dulled breaking the fishing hole open this morning; it took a patient while to bring the bite back. When I could shave a curl from a birch twig without pressure, I stopped. A sharp edge is a quiet kind of readiness. No events today, and no hurry in me.
 
+### 11:18 AM · Midday Embers
+
+No word from beyond the clearing today, and I am glad of the quiet. Hunger caught up with me after the whetstone work, so I took one of the dried back legs from the hook above the fire and set it near the embers on a green birch spit, turning it until the edges browned and the smell filled the cabin. I ate it slowly on the doorsill bench with the lap robe over my knees, the grey light thin at the door gap. The silver fish stays wrapped for tonight. Strength for the afternoon, and nothing hurried.
+
