@@ -32687,3 +32687,7 @@ I opened the door a hand's width and let the cold stand there a moment. The star
 
 I raked the coals into a low bed and set one more birch piece on them, no more. The cabin ticked as the cold settled on the logs. I washed my hands in the last of the melted water, took the lap robe to the sleeping area, and lay a while listening to the quiet. Tomorrow the sixteenth pelt wants its first scrape. Tonight the fire is enough.
 
+### 10:18 PM · Under the Robe
+
+I lay with the lap robe pulled to my chin and listened to the cabin settle. The embers ticked down, a roof bark creaked once with the cold, and then the stillness came. I thought of the hare pelt on the west frame, waiting for its first scrape in the morning, and was content to leave it there. No events came; the night asked nothing of me. Sleep arrived easily.
+
