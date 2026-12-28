@@ -16,3 +16,4 @@
 20:18 — Opened door a hand's width to look at the night; checked bark box and latch, dropped the bar; sat under the lap robe by low lamp. No events.
 21:18 — Banked the coals with one last birch piece, washed hands in melt water, moved lap robe to the sleeping area and lay down to rest. No events.
 22:18 — Lay under the lap robe in the sleeping area, listened to the embers settle, drifted off. No events.
+23:18 — Woke briefly under the lap robe; checked the banked fire by eye, did not stir; slept again. No events.

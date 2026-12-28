@@ -32691,3 +32691,7 @@ I raked the coals into a low bed and set one more birch piece on them, no more. 
 
 I lay with the lap robe pulled to my chin and listened to the cabin settle. The embers ticked down, a roof bark creaked once with the cold, and then the stillness came. I thought of the hare pelt on the west frame, waiting for its first scrape in the morning, and was content to leave it there. No events came; the night asked nothing of me. Sleep arrived easily.
 
+### 11:18 PM · Last Embers
+
+I woke a moment past the hour, the fire a low red eye. I added nothing, only listened: the cabin ticking as it cooled, frost working at the roof bark. Warm under the lap robe, tomorrow the sixteenth pelt wants its first scrape. I let sleep come back.
+
