@@ -11,3 +11,4 @@
 15:18 — Checked bark roof from woodstore side; frost-furred but nothing lifted, ridgepole lashings tight; pressed a few edges flat. No events.
 16:18 — Carried three armloads of dry birch and pine from woodstore to hearth side to warm through before night. No events.
 17:18 — Simmered the saved small silver fish in melted ice water over the embers; ate broth on the doorsill bench under the lap robe. No events.
+18:18 — Braided two arm-lengths of two-ply bark cord by lamplight under the lap robe; coil on shelf. No events.

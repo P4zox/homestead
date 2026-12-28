@@ -32671,3 +32671,7 @@ The light is already thinning, the pale sky going the colour of old pewter. I ca
 
 Dusk comes early now. I fed the embers a split of birch, set the serving bowl of melted ice water over the heat, and slipped in the small silver fish with a pinch of dried sorrel. It simmered while the window gap went from grey to blue. I ate it on the doorsill bench with the lap robe over my knees, then sipped what was left from a birch cup. The body wants this: something hot, plain, and enough. No events today to answer; the clearing is still.
 
+### 6:18 PM · Evening Cord
+
+Dusk is down and the broth is warm in me. I lit the lamp from the embers and sat under the lap robe braiding bark cord, two-ply, two arm-lengths, the strands rolling easily under my palm. No one asked for it; the coil on the shelf is simply the kind of thing that is always needed sooner or later. Outside the frost keeps tightening and the stream stays sealed, and in here the lamp holds steady. No events today.
+
