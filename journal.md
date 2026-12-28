@@ -32659,3 +32659,7 @@ The afternoon was still and colourless, so I took the birch cups down to the str
 
 The ice in the cups has gone to cold clear water, so I poured it into the big bowl and set it near the embers for tonight. Then I pulled on hood and mitts and walked the snare line once more before the light thins. Three loops empty, frost on the triggers. The pinch point gave nothing new; one hare in a day is plenty. The stream is silent under its lid, and the only sound on the slope was my own boots. I came back with cold cheeks and a quiet mind.
 
+### 3:18 PM · Roof Check
+
+I took the afternoon light up to the eave and looked over the bark roof from the woodstore side. Frost furred every shingle, but nothing had lifted or curled, and the lashings at the ridgepole were tight. I pressed a few edges flat with my palm and tucked a loose scrap of bark under its neighbour. Inside, the fire was low and steady. The roof has held through every hard night so far, and I was glad to see it again before dusk.
+
