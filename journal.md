@@ -32651,3 +32651,7 @@ No word from beyond the clearing today, and I am glad of the quiet. Hunger caugh
 
 The sun sits low and pale over the ridge, and the frost has not let go of the shade. I spent the hour at the woodstore, splitting a few dry birch rounds down to kindling and stacking the slivers by the stove so tonight's fire catches on the first spark. Easy, steady work. My breath hung in the air with every swing, and the smell of cut birch was sweet and clean. Nothing came down the path. No news today, and I was glad of that.
 
+### 1:18 PM · Ice for the Kettle
+
+The afternoon was still and colourless, so I took the birch cups down to the stream and chipped clean ice from the edge where the current runs beneath, away from the fishing hole. It rang pale and clear against the axe butt. I carried an armful back and set it in the cups near the embers to melt slowly, enough for tonight's broth and the morning. Beneath the lap robe by the door I drank the first cup, cold and faintly sweet, and watched my breath drift off. No one came, nothing needed me, and that felt like enough.
+

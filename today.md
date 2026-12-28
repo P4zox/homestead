@@ -6,3 +6,4 @@
 10:18 — Whetted axe and knife on flat river stone with meltwater; axe edge restored after breaking fishing hole; shaves birch twig clean. No events.
 11:18 — Roasted a dried back leg on a birch spit by the embers; midday meal on the doorsill bench under the lap robe. Fish saved for tonight. No events.
 12:18 — Split dry birch rounds into kindling and stacked it by the fire for tonight. No events.
+13:18 — Chipped clean ice from the stream edge, away from fishing hole; set in birch cups by embers to melt for tonight's broth and morning water. No events.
