@@ -32631,3 +32631,7 @@ The cold woke me before the light did. I lay a moment under the lap robe, listen
 
 The hare from the pinch-point loop was stiff with frost, so I carried it inside and let it sit by the embers until the fur stopped crackling. Then I skinned it on the cutting board: a ring cut at the hocks, the pelt peeled down like a sleeve, the knife doing little more than nudging the membrane free. The pelt went onto the drying frame on the west wall, fur-side in, edges pressed flat. The meat I wrapped for the bark box outside the door, where the cold will keep it. Sixteen hares now. I notice I no longer count them with surprise, only with a quiet sort of thanks.
 
+### 8:18 AM · The Fishing Hole
+
+I carried the jig, spool, and ice float down to the sealed stream with the hood up and the marten trim brushing my cheeks. At the usual bend I knelt, scraped frost off the ice with a mitten, and reopened my hole with the axe butt, tapping until the skin of new ice gave way. I seated the float curved-side-down and let the cord run to the second depth mark. For an hour of stillness the line stayed slack. Breath rose and the ice ticked now and then. Then a faint tremor, and one small silver fish came up bright into the grey light. One is enough for broth tonight. I wrapped it in bark and left the hole open to freeze over on its own.
+
