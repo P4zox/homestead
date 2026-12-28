@@ -10,3 +10,4 @@
 14:18 — Poured melted ice water into serving bowl by embers; walked all four snares in afternoon light, all empty, triggers cleared of frost. No events.
 15:18 — Checked bark roof from woodstore side; frost-furred but nothing lifted, ridgepole lashings tight; pressed a few edges flat. No events.
 16:18 — Carried three armloads of dry birch and pine from woodstore to hearth side to warm through before night. No events.
+17:18 — Simmered the saved small silver fish in melted ice water over the embers; ate broth on the doorsill bench under the lap robe. No events.

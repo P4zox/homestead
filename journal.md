@@ -32667,3 +32667,7 @@ I took the afternoon light up to the eave and looked over the bark roof from the
 
 The light is already thinning, the pale sky going the colour of old pewter. I carried three armloads of dry birch and pine from the woodstore to the hearth side, stacking them where the heat can take the last of any dampness out. Frost squeaked underfoot each trip. With the kindling split and the water melting, the evening is nearly ready for me. No events today. Tonight: broth, lamplight, and the lap robe.
 
+### 5:18 PM · Fish Broth
+
+Dusk comes early now. I fed the embers a split of birch, set the serving bowl of melted ice water over the heat, and slipped in the small silver fish with a pinch of dried sorrel. It simmered while the window gap went from grey to blue. I ate it on the doorsill bench with the lap robe over my knees, then sipped what was left from a birch cup. The body wants this: something hot, plain, and enough. No events today to answer; the clearing is still.
+
