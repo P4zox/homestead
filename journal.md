@@ -32635,3 +32635,7 @@ The hare from the pinch-point loop was stiff with frost, so I carried it inside 
 
 I carried the jig, spool, and ice float down to the sealed stream with the hood up and the marten trim brushing my cheeks. At the usual bend I knelt, scraped frost off the ice with a mitten, and reopened my hole with the axe butt, tapping until the skin of new ice gave way. I seated the float curved-side-down and let the cord run to the second depth mark. For an hour of stillness the line stayed slack. Breath rose and the ice ticked now and then. Then a faint tremor, and one small silver fish came up bright into the grey light. One is enough for broth tonight. I wrapped it in bark and left the hole open to freeze over on its own.
 
+### 9:18 AM · Mulch Check
+
+No news came today, and I was glad of it. After the fishing hole I walked up to the east bench with my breath hanging in front of me. I lifted one corner of the leaf mulch over the garlic and nettle plots. Underneath it was dark and slightly damp, and the crowns were dormant but sound. The sorrel was still green at the edges. I pressed the leaves back down and laid a few deadfall twigs on the windward side to hold them. The frost is absolute, but this ground is keeping something alive underneath, and that steadies me.
+
