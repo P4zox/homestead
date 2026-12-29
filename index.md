@@ -3366,3 +3366,4 @@ Day 189 (2026-12-29) 07:18 — Walked all four snares at first light; none taken
 2026-12-29 Day 189 12:18 — Midday Broth: simmered a hare back leg in melted ice by the coals; no events.
 2026-12-29 (Day 189) 13:18 — Tallowed the door pivot and latch bar; no events.
 2026-12-29 Day 189 14:18 — Split birch kindling, stacked by hearth; no events.
+2026-12-29 Day 189 15:18 — Pressed membrane free along sixteenth pelt edge; quiet afternoon by the door.

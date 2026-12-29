@@ -8,3 +8,4 @@
 12:18 — Simmered a back leg from the bark box in melted ice with sorrel stalk; ate by the hearth. No events.
 13:18 — Rubbed tallow into the door pivot and latch bar, worked the door until it ran easy. No events.
 14:18 — Split two birch rounds into kindling at the block, stacked beside the hearth to warm. No events.
+15:18 — Sat on the doorsill bench under the lap robe, worked a stubborn bit of membrane from the sixteenth pelt's frame edge with the awl. No events.

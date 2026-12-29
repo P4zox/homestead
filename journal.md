@@ -32737,3 +32737,7 @@ The afternoon light is thin and grey at the door gap, and the door has started t
 
 The light at the door gap is thin and grey, but it is enough to see a grain by. I took two birch rounds from the woodstore and split them down into kindling on the chopping block, sleeve-deep in cold, each split ringing sharp in the still air. I carried the armful in and stacked it beside the hearth to take the chill off. Nothing came by today. No word from beyond the clearing, and I did not mind. The stack is neat, and the evening fire will light on the first spark.
 
+### 3:18 PM · Light on Frost
+
+The grey light slants low through the door gap now, and I sit on the doorsill bench with the lap robe over my knees. I take the bone awl and go over the sixteenth pelt once more, pressing a stubborn bit of membrane free along the frame edge. Nothing hurries. The fire ticks, the stream stays sealed, and the cold stays on the other side of the wall. Plenty of days are made of small, steady things, and I am glad of this one.
+
