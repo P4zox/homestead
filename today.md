@@ -5,3 +5,4 @@
 09:18 — Raked the hearth ash into the bark scoop, spread it in the drainage ditch, kept a thin bed under the coals, fed two birch splits. No events.
 10:18 — Jigged through the chipped stream hole with bone jig, spool and bark float; one small silver fish for tonight's broth. No events.
 11:18 — Walked the roof edge and checked the bark shingles under frost; pressed one loose eave corner flat and weighted it with a stone. No events.
+12:18 — Simmered a back leg from the bark box in melted ice with sorrel stalk; ate by the hearth. No events.

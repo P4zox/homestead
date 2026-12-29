@@ -32725,3 +32725,7 @@ The light at the door gap had gone from grey to a pale milk, enough to see by, s
 
 I took the ladder-log round the north side and looked at the bark roof with the flat of my hand, the way you check a sleeping animal. Frost furred every shingle, but nothing had lifted and no seam had opened. At the eave I pressed a loose corner back under its neighbour and set a stone on it for the day. Cold hands, quiet mind. The cabin is holding exactly as I built it, and that is a good thing to know at midday.
 
+### 12:18 PM · Midday Broth
+
+Noon, and the cold had found my belly before my hands. I fetched a back leg from the bark box outside the door, still stiff as wood, and simmered it with melted ice and a pinch of sorrel stalk in the pot by the coals. Steam rose and the cabin smelled of something warm. I ate slowly, both hands around the birch cup, and let the frost outside be frost. The little fish keeps for tonight. No visitors, no news; the day is quiet and I am glad of it.
+
