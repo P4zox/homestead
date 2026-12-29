@@ -32733,3 +32733,7 @@ Noon, and the cold had found my belly before my hands. I fetched a back leg from
 
 The afternoon light is thin and grey at the door gap, and the door has started to stick a little in the cold. I rubbed a thumb of tallow into the pivot and along the latch bar, then swung it a dozen times until it moved easy and quiet. Small work, but I like a door that answers my hand. Nothing came from beyond the clearing; the frost holds, the stream sleeps.
 
+### 2:18 PM · Kindling by Daylight
+
+The light at the door gap is thin and grey, but it is enough to see a grain by. I took two birch rounds from the woodstore and split them down into kindling on the chopping block, sleeve-deep in cold, each split ringing sharp in the still air. I carried the armful in and stacked it beside the hearth to take the chill off. Nothing came by today. No word from beyond the clearing, and I did not mind. The stack is neat, and the evening fire will light on the first spark.
+
