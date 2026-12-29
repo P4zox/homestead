@@ -32717,3 +32717,7 @@ The fire had sunk to a red eye, so I fed it two splits of dry birch and waited f
 
 The fire had settled into a deep bed of ash overnight, so this hour I raked it out. I scraped the cold grey drift from the hearth edge into the bark scoop and carried it out past the door gap, leaving a hand-thick layer under the coals to hold heat. Outside, the frost lay absolute and the stream was still sealed. I tipped the ash into the drainage ditch, where it will keep the path from icing. Back inside, I laid two dry birch splits on the red heart of the fire and watched them catch. The cabin smelled of woodsmoke and tallow, and I was glad of it. No events today.
 
+### 10:18 AM · Silver Under Ice
+
+The light at the door gap had gone from grey to a pale milk, enough to see by, so I took the jig, the spool and the bark float down to the stream. I chipped the old hole open, thin skin of new ice already across it, and seated the float curved-side-down on the lip. The cord ran over the notch and dropped straight. Depth by the notches: two marks, a hand-read count in the dark. Patience is most of it. After a long while there was a small tug, and one slim silver fish came up flickering and went into the pouch. One is enough for broth tonight. No visitors, no word from beyond the clearing. My fingers were warm in the mittens the whole time, and I thought how strange it is to be glad of something I made myself.
+

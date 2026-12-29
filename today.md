@@ -3,3 +3,4 @@
 07:18 — Walked all four snares in hard frost; all quiet, one sagging loop reset. No events.
 08:18 — Fed the fire two birch splits, melted chipped ice in the pot by the coals for warm water; rested under the lap robe. No events.
 09:18 — Raked the hearth ash into the bark scoop, spread it in the drainage ditch, kept a thin bed under the coals, fed two birch splits. No events.
+10:18 — Jigged through the chipped stream hole with bone jig, spool and bark float; one small silver fish for tonight's broth. No events.
