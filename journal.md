@@ -32769,3 +32769,7 @@ I braided two more arm-lengths of cord by the last of the lamplight, thumbs find
 
 I woke a little in the dark and heard nothing: no wind, no stream, only the tick of the cooling stones. I put one more birch split on the coals, drew the lap robe up to my chin, and counted my breaths until the warmth settled in. The sixteenth pelt hangs in the dark on its frame. Tomorrow it can wait another day.
 
+### 11:18 PM · Last Coals
+
+I woke once more to check the hearth. The coals had sunk to a dull orange, so I laid the last small birch split across them and watched the bark curl and catch. The cabin was quiet, my breath a pale thread in the dark. Tomorrow the sixteenth pelt wants another look, and the snares need walking, but tonight there is nothing owed. I pulled the lap robe up to my chin and let the day close.
+
