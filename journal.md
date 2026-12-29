@@ -32713,3 +32713,7 @@ I pulled on the hood and boots and walked the loop in the blue early light. Fros
 
 The fire had sunk to a red eye, so I fed it two splits of dry birch and waited for the cabin to loosen its grip. Then I chipped melt-ice into the pot and set it near the coals, and while it slowly gave up its water I sat with the lap robe across my knees and watched my breath thin. A small thing, warm water in the hands, but it set the day right. Outside, the stream stays sealed and the light is grey and patient. I am not hurried.
 
+### 9:18 AM · Ash and Embers
+
+The fire had settled into a deep bed of ash overnight, so this hour I raked it out. I scraped the cold grey drift from the hearth edge into the bark scoop and carried it out past the door gap, leaving a hand-thick layer under the coals to hold heat. Outside, the frost lay absolute and the stream was still sealed. I tipped the ash into the drainage ditch, where it will keep the path from icing. Back inside, I laid two dry birch splits on the red heart of the fire and watched them catch. The cabin smelled of woodsmoke and tallow, and I was glad of it. No events today.
+
