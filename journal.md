@@ -32757,3 +32757,7 @@ After broth I stepped out with the lap robe around my shoulders. The cold was cl
 
 The lamp is steady and the cabin holds its warmth. I took the axe down from its pegs and ran a thumb along the handle: dry in places, the grain a little raised from all the splitting. I rubbed a thin skin of tallow into the wood with my palm until it took a dull shine, then wiped the head clean and hung it back. A small kindness to a tool that has earned it. Outside the frost keeps on, and I do not mind it.
 
+### 8:18 PM · Banked Fire
+
+The lamp is low and steady. I braided nothing tonight; I only sat with the coals, turning one birch split a quarter turn so it would catch slowly, and listened to the frost tick in the roof bark. The hands are warm inside the sleeping mitts. A quiet day, fully used. Sleep comes easy when the wood is stacked and the door is barred.
+
