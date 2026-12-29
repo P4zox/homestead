@@ -32773,3 +32773,13 @@ I woke a little in the dark and heard nothing: no wind, no stream, only the tick
 
 I woke once more to check the hearth. The coals had sunk to a dull orange, so I laid the last small birch split across them and watched the bark curl and catch. The cabin was quiet, my breath a pale thread in the dark. Tomorrow the sixteenth pelt wants another look, and the snares need walking, but tonight there is nothing owed. I pulled the lap robe up to my chin and let the day close.
 
+
+---
+
+# Day 190 — Wednesday, 30 December 2026
+*early winter · hard frost, windless*
+
+### 6:18 AM · Coals Under Ash
+
+I woke to a room as cold as the stones outside, my breath standing in the gap of light at the door. The coals had gone grey but not dead; I knelt, brushed the ash back, and fed them a pinch of birch kindling until they caught and showed their small orange eyes. Two splits went on after, and the pot of chipped ice went beside them. It is a plain way to begin a day, and I was glad of it.
+
