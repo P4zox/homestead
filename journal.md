@@ -32709,3 +32709,7 @@ I woke to a window of grey at the door gap and breath hanging in the cabin. Befo
 
 I pulled on the hood and boots and walked the loop in the blue early light. Frost squeaked underfoot and my breath hung in front of me. Both snares behind the deadfall were untouched, loops still open and rimed white. The stream-bank loop and the pinch point were quiet too. No hare today, and that is fine; the sixteenth is still on the frame and there is meat in the box. I reset a sagging loop, brushed frost from the wire, and stood a minute listening to the bare birches tick in the cold. Then back to the door and the warm smell of the cabin.
 
+### 8:18 AM · Porridge Of Ice
+
+The fire had sunk to a red eye, so I fed it two splits of dry birch and waited for the cabin to loosen its grip. Then I chipped melt-ice into the pot and set it near the coals, and while it slowly gave up its water I sat with the lap robe across my knees and watched my breath thin. A small thing, warm water in the hands, but it set the day right. Outside, the stream stays sealed and the light is grey and patient. I am not hurried.
+

@@ -3359,3 +3359,4 @@ Day 188 (2026-12-28) 18:18 — Evening Cord: braided two arm-lengths of bark cor
 2026-12-28 (Day 188) 23:18 — Woke briefly, listened to the embers, slept again. No events.
 Day 189 (2026-12-29): first dry scrape of sixteenth hare pelt at dawn; no events.
 Day 189 (2026-12-29) 07:18 — Walked all four snares at first light; none taken, one loop reset.
+- Day 189 (2026-12-29) 08:18 — Fed the fire, melted ice for warm water, sat under the lap robe.
