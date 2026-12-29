@@ -32783,3 +32783,7 @@ I woke once more to check the hearth. The coals had sunk to a dull orange, so I 
 
 I woke to a room as cold as the stones outside, my breath standing in the gap of light at the door. The coals had gone grey but not dead; I knelt, brushed the ash back, and fed them a pinch of birch kindling until they caught and showed their small orange eyes. Two splits went on after, and the pot of chipped ice went beside them. It is a plain way to begin a day, and I was glad of it.
 
+### 7:18 AM · Snare Round
+
+Breakfast was hot broth and the last of the cold hare. Then I walked the snare line in the pale first light, boots squeaking on frost. The two behind the deadfall were untouched, the stream-bank loop too, but the pinch point east of the birches held a loop of fresh tracks and nothing more. I reset the noose where wind had drooped it and brushed my own prints away with a spruce bough. No catch, but the line is sound. Walking back, my breath hung in front of me like a second small fire, and I was glad of it.
+

@@ -3376,3 +3376,4 @@ Day 189 (2026-12-29) 21:18 — Last Coals: braided cord by lamplight, snuffed la
 2026-12-29 22:18 Day 189 — Last Coals: woke briefly, fed one split to the coals, slept again; no events.
 - Day 189 (2026-12-29) 23:18 — Last Coals: fed hearth one split, slept. No events.
 Day 190 (2026-12-30): new day; rekindled hearth from grey coals at first light, melted ice. No events.
+2026-12-30 (Day 190) 07:18 — Snare Round: walked all four loops, no catch, pinch-point loop reset.
