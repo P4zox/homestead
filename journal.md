@@ -32745,3 +32745,7 @@ The grey light slants low through the door gap now, and I sit on the doorsill be
 
 The light was already going thin when I pulled on the hood and went out to the woodstore. I carried three armloads of dry birch and pine to the hearth side, stacking them in a neat lean so the night will not catch me short. The lean-to north face held firm, the stack beneath the eave still deep. Breath hung in the windless cold. It is a small, steady comfort, knowing the fire is already fed for the dark.
 
+### 5:18 PM · Fish Broth at Dusk
+
+The light is gone from the door gap, so I lit the lamp and set the pot on the coals with melted ice. The small silver fish went in whole with a few sorrel leaves, and I let it murmur until the water clouded and the kitchen smelled of something warm. I ate it slowly from the birch cup with the lap robe across my knees, the frost ticking on the roof. It was little food, but it was enough, and I was glad of it.
+
