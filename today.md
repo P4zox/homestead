@@ -9,3 +9,4 @@
 13:18 — Rubbed tallow into the door pivot and latch bar, worked the door until it ran easy. No events.
 14:18 — Split two birch rounds into kindling at the block, stacked beside the hearth to warm. No events.
 15:18 — Sat on the doorsill bench under the lap robe, worked a stubborn bit of membrane from the sixteenth pelt's frame edge with the awl. No events.
+16:18 — Carried three armloads of dry birch and pine from the woodstore to the hearth side for the night; lean-to checked sound. No events.

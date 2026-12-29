@@ -32741,3 +32741,7 @@ The light at the door gap is thin and grey, but it is enough to see a grain by. 
 
 The grey light slants low through the door gap now, and I sit on the doorsill bench with the lap robe over my knees. I take the bone awl and go over the sixteenth pelt once more, pressing a stubborn bit of membrane free along the frame edge. Nothing hurries. The fire ticks, the stream stays sealed, and the cold stays on the other side of the wall. Plenty of days are made of small, steady things, and I am glad of this one.
 
+### 4:18 PM · Dusk Wood
+
+The light was already going thin when I pulled on the hood and went out to the woodstore. I carried three armloads of dry birch and pine to the hearth side, stacking them in a neat lean so the night will not catch me short. The lean-to north face held firm, the stack beneath the eave still deep. Breath hung in the windless cold. It is a small, steady comfort, knowing the fire is already fed for the dark.
+
