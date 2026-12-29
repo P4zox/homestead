@@ -32765,3 +32765,7 @@ The lamp is low and steady. I braided nothing tonight; I only sat with the coals
 
 I braided two more arm-lengths of cord by the last of the lamplight, thumbs finding the twist without my eyes. The coil on the shelf is fat now, more than I have a use for, and that feels like its own kind of wealth. Snuffed the lamp, checked the bar once more, and lay down in the warm dark with the frost ticking on the bark roof.
 
+### 10:18 PM · Last Coals
+
+I woke a little in the dark and heard nothing: no wind, no stream, only the tick of the cooling stones. I put one more birch split on the coals, drew the lap robe up to my chin, and counted my breaths until the warmth settled in. The sixteenth pelt hangs in the dark on its frame. Tomorrow it can wait another day.
+
