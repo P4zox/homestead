@@ -3370,3 +3370,4 @@ Day 189 (2026-12-29) 07:18 — Walked all four snares at first light; none taken
 2026-12-29 (Day 189) 16:18 — Dusk Wood: carried three armloads of dry wood to the hearth; woodstore sound. No events.
 2026-12-29 (Day 189) 17:18 — Fish Broth at Dusk: simmered the jigged fish with sorrel for supper.
 - Day 189 (Tue 29 Dec) 18:18 — Stood out under the stars after broth, then banked the fire.
+2026-12-29 (Day 189) 19:18 — Tallow-oiled the axe handle by lamplight.

@@ -32753,3 +32753,7 @@ The light is gone from the door gap, so I lit the lamp and set the pot on the co
 
 After broth I stepped out with the lap robe around my shoulders. The cold was clean and total, the stream sealed, the sky thick with stars above the bare birch. I stood until my breath stopped feeling like effort, then went in, barred the door and banked the coals. A hundred and eighty-nine days here, and I am still glad to be awake in it.
 
+### 7:18 PM · Axe Handle by Lamplight
+
+The lamp is steady and the cabin holds its warmth. I took the axe down from its pegs and ran a thumb along the handle: dry in places, the grain a little raised from all the splitting. I rubbed a thin skin of tallow into the wood with my palm until it took a dull shine, then wiped the head clean and hung it back. A small kindness to a tool that has earned it. Outside the frost keeps on, and I do not mind it.
+

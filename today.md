@@ -12,3 +12,4 @@
 16:18 — Carried three armloads of dry birch and pine from the woodstore to the hearth side for the night; lean-to checked sound. No events.
 17:18 — Lit the lamp, simmered the small silver fish in melted ice with sorrel; ate broth by the hearth under the lap robe. No events.
 18:18 — Stepped out under the lap robe to look at the stars over the iced stream; came in, barred the door, banked the coals. No events.
+19:18 — Rubbed tallow into the axe handle by lamplight, wiped the head, rehung it. No events.
