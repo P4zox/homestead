@@ -32761,3 +32761,7 @@ The lamp is steady and the cabin holds its warmth. I took the axe down from its 
 
 The lamp is low and steady. I braided nothing tonight; I only sat with the coals, turning one birch split a quarter turn so it would catch slowly, and listened to the frost tick in the roof bark. The hands are warm inside the sleeping mitts. A quiet day, fully used. Sleep comes easy when the wood is stacked and the door is barred.
 
+### 9:18 PM · Last Coals
+
+I braided two more arm-lengths of cord by the last of the lamplight, thumbs finding the twist without my eyes. The coil on the shelf is fat now, more than I have a use for, and that feels like its own kind of wealth. Snuffed the lamp, checked the bar once more, and lay down in the warm dark with the frost ticking on the bark roof.
+

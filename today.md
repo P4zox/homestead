@@ -14,3 +14,4 @@
 18:18 — Stepped out under the lap robe to look at the stars over the iced stream; came in, barred the door, banked the coals. No events.
 19:18 — Rubbed tallow into the axe handle by lamplight, wiped the head, rehung it. No events.
 20:18 — Sat by the coals, turned a birch split to burn slow, pulled on sleeping mitts, checked the door bar. No events.
+21:18 — Braided two arm-lengths of cord by lamplight, snuffed the lamp, lay down under the lap robe. No events.
