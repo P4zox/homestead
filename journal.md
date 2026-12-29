@@ -32749,3 +32749,7 @@ The light was already going thin when I pulled on the hood and went out to the w
 
 The light is gone from the door gap, so I lit the lamp and set the pot on the coals with melted ice. The small silver fish went in whole with a few sorrel leaves, and I let it murmur until the water clouded and the kitchen smelled of something warm. I ate it slowly from the birch cup with the lap robe across my knees, the frost ticking on the roof. It was little food, but it was enough, and I was glad of it.
 
+### 6:18 PM · Stars Over Ice
+
+After broth I stepped out with the lap robe around my shoulders. The cold was clean and total, the stream sealed, the sky thick with stars above the bare birch. I stood until my breath stopped feeling like effort, then went in, barred the door and banked the coals. A hundred and eighty-nine days here, and I am still glad to be awake in it.
+
