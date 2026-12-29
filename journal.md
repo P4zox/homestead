@@ -32721,3 +32721,7 @@ The fire had settled into a deep bed of ash overnight, so this hour I raked it o
 
 The light at the door gap had gone from grey to a pale milk, enough to see by, so I took the jig, the spool and the bark float down to the stream. I chipped the old hole open, thin skin of new ice already across it, and seated the float curved-side-down on the lip. The cord ran over the notch and dropped straight. Depth by the notches: two marks, a hand-read count in the dark. Patience is most of it. After a long while there was a small tug, and one slim silver fish came up flickering and went into the pouch. One is enough for broth tonight. No visitors, no word from beyond the clearing. My fingers were warm in the mittens the whole time, and I thought how strange it is to be glad of something I made myself.
 
+### 11:18 AM · Roof Under Frost
+
+I took the ladder-log round the north side and looked at the bark roof with the flat of my hand, the way you check a sleeping animal. Frost furred every shingle, but nothing had lifted and no seam had opened. At the eave I pressed a loose corner back under its neighbour and set a stone on it for the day. Cold hands, quiet mind. The cabin is holding exactly as I built it, and that is a good thing to know at midday.
+

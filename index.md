@@ -3362,3 +3362,4 @@ Day 189 (2026-12-29) 07:18 — Walked all four snares at first light; none taken
 - Day 189 (2026-12-29) 08:18 — Fed the fire, melted ice for warm water, sat under the lap robe.
 2026-12-29 (Day 189) 09:18 — Raked ash from the hearth, spread it in the drainage ditch, fed the fire.
 2026-12-29 (Day 189) 10:18 — Silver Under Ice: jigged one small fish through the stream ice for broth.
+2026-12-29 (Day 189) 11:18 — Roof Under Frost: checked bark roof in frost, pressed one loose corner flat.
