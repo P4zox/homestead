@@ -32729,3 +32729,7 @@ I took the ladder-log round the north side and looked at the bark roof with the 
 
 Noon, and the cold had found my belly before my hands. I fetched a back leg from the bark box outside the door, still stiff as wood, and simmered it with melted ice and a pinch of sorrel stalk in the pot by the coals. Steam rose and the cabin smelled of something warm. I ate slowly, both hands around the birch cup, and let the frost outside be frost. The little fish keeps for tonight. No visitors, no news; the day is quiet and I am glad of it.
 
+### 1:18 PM · Latch and Pivot
+
+The afternoon light is thin and grey at the door gap, and the door has started to stick a little in the cold. I rubbed a thumb of tallow into the pivot and along the latch bar, then swung it a dozen times until it moved easy and quiet. Small work, but I like a door that answers my hand. Nothing came from beyond the clearing; the frost holds, the stream sleeps.
+

@@ -6,3 +6,4 @@
 10:18 — Jigged through the chipped stream hole with bone jig, spool and bark float; one small silver fish for tonight's broth. No events.
 11:18 — Walked the roof edge and checked the bark shingles under frost; pressed one loose eave corner flat and weighted it with a stone. No events.
 12:18 — Simmered a back leg from the bark box in melted ice with sorrel stalk; ate by the hearth. No events.
+13:18 — Rubbed tallow into the door pivot and latch bar, worked the door until it ran easy. No events.
