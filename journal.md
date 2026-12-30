@@ -32799,3 +32799,7 @@ The frost has not loosened at all, but the light through the door gap is a littl
 
 The frost has not loosened its grip, and the light at the door gap is thin and white. I carried three armloads of dry birch from the eave stack to the hearth side, knocking off the rime as I went, and laid a few splits close to the embers to lose their chill before burning. Stacking them is a small, steady pleasure. The woodstore is still deep, and I counted that twice, just to feel it. Then I sat on the doorsill bench with the lap robe over my knees and watched my breath drift and vanish.
 
+### 11:18 AM · Mulch Check
+
+The frost let up a little near noon, so I walked to the east bench and lifted the corner of the leaf mulch. Garlic and nettle crowns sleeping, cold but sound; the sorrel still showed green at its heart. I tucked the leaves back and pressed them flat with my palm. Nothing to do there but trust it. Walking back, my breath hung in front of me and the stream lay silent under its ice. No news from beyond the clearing today, and I did not mind.
+
