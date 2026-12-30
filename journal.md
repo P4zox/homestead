@@ -32861,3 +32861,7 @@ One last round before sleep. I raked the coals into a tight heap, laid a single 
 
 I woke to grey coals and breath hanging in the air. A handful of birch-bark tinder, a few kindling sticks, and a slow breath brought the flame back, and I set the pot of ice beside it to melt. It is the last morning of the year, though the frost does not know it. I sat a while with the warm pot between my hands and thought how the clearing was only a tent and an axe once. Now the roof holds and the stores are sound. The snares can wait until the water is hot.
 
+### 7:18 AM · Last Snare Walk
+
+The frost had the whole clearing in its fist, and my boots squeaked on every step. I walked the four loops in order: the two behind the deadfall, the stream-bank depression, the pinch point east of the birches. All four were empty, undisturbed, rimed white. I reset a slipped noose at the deadfall and brushed frost from the triggers. No hare today, and I find I do not mind. The sixteenth pelt is waiting on its drying frame, the bark box holds meat, and the year ends with plenty. Event check: nothing in the inbox, only the quiet. I came back with cold cheeks and a good appetite.
+
