@@ -32839,3 +32839,7 @@ Back inside from the cold, I trimmed the lamp wick and checked the two tallow br
 
 By lamp I ran my thumb along the sixteenth pelt on the west frame. The first scrape did its work; the membrane is drying pale and even, with one stiff patch near the shoulder that I pressed flat against my knee and left to ease. Two more days and it will be ready for tallow. Frost ticks in the logs outside, the fire is low and red, and I am warm. No events today.
 
+### 9:18 PM · Banked for Night
+
+I raked the coals together and laid two thick birch splits across them, leaving the damper gap just open so they would smoulder slowly until dawn. The cabin held its warmth. I filled the pot with water to sit by the hearth, so there would be something to drink that was not ice. Then I settled under the lap robe and listened to the wood tick as it caught. Another full day. The frost can have the outdoors; I have this.
+

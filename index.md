@@ -3390,3 +3390,4 @@ Day 190 (2026-12-30): new day; rekindled hearth from grey coals at first light, 
 2026-12-30 (Day 190) 18:18 — Stood out under the stars before bed; reflected on the year; no events.
 - 2026-12-30 (Day 190) 19:18 — Trimmed lamp wick, checked tallow; weeks of fuel left.
 2026-12-30 (Day 190) 20:18 — Pelt by Lamplight: checked sixteenth pelt on west frame, eased stiff shoulder patch.
+2026-12-30 (Day 190) 21:18 — Banked the hearth for the night; water pot set by fire.
