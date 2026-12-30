@@ -32811,3 +32811,7 @@ Noon, and the frost has not loosened its hold. I sat on the doorsill bench with 
 
 After the midday rest I took the axe down to the stream and tapped the ice where I cut my water hole. Skin of new ice over the old opening, thin as a fingernail; it broke clean with the butt of the axe. The water beneath ran dark and unhurried, so the stream is still alive under its lid. I filled the pot twice, the cold biting through the mitten cuffs, and carried it back with steady steps. Nothing new from the sky or the trees, no events. It is a small good thing to know the water is still moving down there.
 
+### 2:18 PM · Bark for the Tinder Box
+
+The afternoon light was thin and low, so I took the knife up the slope to the old birch cluster and peeled curls of papery outer bark from a standing dead trunk, leaving the living ones alone. A double handful, dry as paper and crackling in the cold. I tucked it into the bark box by the hearth for lighting mornings. My fingers ached through the mittens by the time I turned back, but the breath rising in front of me felt almost companionable. Another small thing set by against the dark.
+
