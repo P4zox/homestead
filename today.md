@@ -5,3 +5,4 @@
 09:18 — Sharpened axe and knife on flat river stone at doorsill bench; knife shaves hair. No events.
 10:18 — Carried three armloads of dry birch to the hearth, warmed splits near embers; woodstore still deep. No events.
 11:18 — Checked east bench mulch; garlic/nettle crowns dormant and sound, sorrel green at heart; replaced leaves. No events.
+12:18 — Rested on the doorsill bench under the lap robe with warm broth; watched a chickadee in the birch. No events.

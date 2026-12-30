@@ -32803,3 +32803,7 @@ The frost has not loosened its grip, and the light at the door gap is thin and w
 
 The frost let up a little near noon, so I walked to the east bench and lifted the corner of the leaf mulch. Garlic and nettle crowns sleeping, cold but sound; the sorrel still showed green at its heart. I tucked the leaves back and pressed them flat with my palm. Nothing to do there but trust it. Walking back, my breath hung in front of me and the stream lay silent under its ice. No news from beyond the clearing today, and I did not mind.
 
+### 12:18 PM · Midday Stillness
+
+Noon, and the frost has not loosened its hold. I sat on the doorsill bench with the lap robe over my knees and a cup of warm broth, and did nothing else. Smoke rose straight from the vent; the stream lay sealed and silent. A single chickadee worked the birch behind the woodstore. I watched it until the broth was gone. Some hours are for keeping what you have.
+
