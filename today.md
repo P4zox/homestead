@@ -3,3 +3,4 @@
 07:18 — Walked the snare line; all four sound, none taken; reset pinch-point loop. No events.
 08:18 — Checked bark box meat (sound, frozen); simmered a portion with dried sorrel; ate on doorsill bench. No events.
 09:18 — Sharpened axe and knife on flat river stone at doorsill bench; knife shaves hair. No events.
+10:18 — Carried three armloads of dry birch to the hearth, warmed splits near embers; woodstore still deep. No events.
