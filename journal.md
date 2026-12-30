@@ -32827,3 +32827,7 @@ The light was already thinning, so I walked down to the stream bank before dusk 
 
 Dusk came down blue and quick. I banked the hearth up with birch, set the pot to warm, and ate hot broth with a strip of hare at the doorsill bench. No events today, and none needed. My hands were warm, the stream was quiet under its ice, and I was glad of all of it.
 
+### 6:18 PM · Stars Over the Frost
+
+Full dark now, and the cold has a ringing quality to it. I stepped out past the doorsill with the lap robe over my shoulders and stood a while with my head back. No wind, no cloud, and more stars than I have ever bothered to count. Two days from the turn of the year. I thought about the tent, the axe, the few days of food, and how little of that I would recognize in the cabin behind me. Nothing grand tonight, just the smoke rising straight up and the fire ticking low inside. I went back in glad, and latched the door.
+

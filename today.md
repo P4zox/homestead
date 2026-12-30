@@ -11,3 +11,4 @@
 15:18 — Braided two arm-lengths of two-ply bark cord on the doorsill bench under the lap robe; coil added to shelf. No events.
 16:18 — Walked the stream bank before dusk; hare, fox and small bird tracks, snares undisturbed. No events.
 17:18 — Banked the hearth with birch and ate hot broth with hare at the doorsill bench. No events.
+18:18 — Stepped out under a clear frozen sky wrapped in the lap robe; reflected on how far the homestead has come; latched door. No events.
