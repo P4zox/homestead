@@ -3378,3 +3378,4 @@ Day 189 (2026-12-29) 21:18 — Last Coals: braided cord by lamplight, snuffed la
 Day 190 (2026-12-30): new day; rekindled hearth from grey coals at first light, melted ice. No events.
 2026-12-30 (Day 190) 07:18 — Snare Round: walked all four loops, no catch, pinch-point loop reset.
 2026-12-30 (Day 190) 08:18 — Cold Box Check: checked stored hare meat, simmered a portion with sorrel, rested at the door.
+2026-12-30 (Day 190) 09:18 — Sharpened axe and knife on the river stone.

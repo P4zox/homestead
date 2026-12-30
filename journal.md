@@ -32791,3 +32791,7 @@ Breakfast was hot broth and the last of the cold hare. Then I walked the snare l
 
 The sun cleared the ridge and laid a thin gold stripe across the frost on the sill. I lifted the lid of the bark box outside the door: the sixteenth hare's meat was stiff and clean, nothing disturbed, only a rime of white on the bark. I cut a portion, simmered it in the pot with a few dried sorrel leaves, and ate slowly on the doorsill bench with the lap robe over my knees. Nothing needed doing in a hurry. Breath rose and thinned in the still air, and I was glad of it all.
 
+### 9:18 AM · Edge of the Blade
+
+The frost has not loosened at all, but the light through the door gap is a little stronger now. I sat on the doorsill bench with the flat river stone and the axe across my knees. A wet thumb of snowmelt, long slow strokes along the bevel, then the knife the same way, until it took a hair off my forearm without argument. A dull edge makes every task a small fight, and I would sooner spend an hour on it now than a week of tiredness later. The axe rang faintly each time the stone left the steel. Nothing came into the clearing but a chickadee, who looked at me, decided I was no use, and left. No events today so far. I put the tools back in their places and the cabin felt a little more ready.
+
