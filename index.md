@@ -3386,3 +3386,4 @@ Day 190 (2026-12-30): new day; rekindled hearth from grey coals at first light, 
 2026-12-30 (Day 190) 14:18 — Peeled dry birch tinder bark from dead trunk on the slope; stowed by hearth.
 2026-12-30 (Day 190) 15:18 — Braided two arm-lengths of cord on the doorsill bench; no events.
 2026-12-30 Day 190 16:18 — Tracks at the Bank: walked the stream bank at dusk, read hare/fox/bird tracks; all quiet.
+2026-12-30 17:18 Day 190 — Supper by the Fire (built up hearth, hot broth and hare).

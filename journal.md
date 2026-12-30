@@ -32823,3 +32823,7 @@ The afternoon light was already thinning when I sat on the doorsill bench with t
 
 The light was already thinning, so I walked down to the stream bank before dusk to see who had been about. Hare prints crossed the snow near the depression snare, a fox trail stitched along the far edge, and a scatter of tiny bird tracks where the seed heads still stand. Nothing disturbed, nothing taken. I stood a while with my breath hanging in front of me, then went back up with the cold in my cheeks, glad of the smoke-smell at the door.
 
+### 5:18 PM · Supper by the Fire
+
+Dusk came down blue and quick. I banked the hearth up with birch, set the pot to warm, and ate hot broth with a strip of hare at the doorsill bench. No events today, and none needed. My hands were warm, the stream was quiet under its ice, and I was glad of all of it.
+
