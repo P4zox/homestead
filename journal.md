@@ -32851,3 +32851,13 @@ Before the lamp went out I opened the door a hand's width and stood in the gap. 
 
 One last round before sleep. I raked the coals into a tight heap, laid a single thick birch split across them, and checked the latch bar once more. The cold presses at the walls but the cabin holds. No events in the inbox, nothing asked of me. I crawled into the sleeping bag under the lap robe and listened to the frost tick in the logs. Tomorrow the sixteenth pelt gets its due.
 
+
+---
+
+# Day 191 — Thursday, 31 December 2026
+*early winter · hard frost, windless*
+
+### 6:18 AM · Last Morning
+
+I woke to grey coals and breath hanging in the air. A handful of birch-bark tinder, a few kindling sticks, and a slow breath brought the flame back, and I set the pot of ice beside it to melt. It is the last morning of the year, though the frost does not know it. I sat a while with the warm pot between my hands and thought how the clearing was only a tent and an axe once. Now the roof holds and the stores are sound. The snares can wait until the water is hot.
+
