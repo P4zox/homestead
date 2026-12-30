@@ -32831,3 +32831,7 @@ Dusk came down blue and quick. I banked the hearth up with birch, set the pot to
 
 Full dark now, and the cold has a ringing quality to it. I stepped out past the doorsill with the lap robe over my shoulders and stood a while with my head back. No wind, no cloud, and more stars than I have ever bothered to count. Two days from the turn of the year. I thought about the tent, the axe, the few days of food, and how little of that I would recognize in the cabin behind me. Nothing grand tonight, just the smoke rising straight up and the fire ticking low inside. I went back in glad, and latched the door.
 
+### 7:18 PM · Lamp and Tallow
+
+Back inside from the cold, I trimmed the lamp wick and checked the two tallow bricks on the shelf. Both are still heavy, with weeks of light in them. The flame stood straight in the windless air. I sat under the lap robe and watched it for a while before I latched the door bar.
+
