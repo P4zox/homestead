@@ -32819,3 +32819,7 @@ The afternoon light was thin and low, so I took the knife up the slope to the ol
 
 The afternoon light was already thinning when I sat on the doorsill bench with the lap robe across my knees. I stripped a few lengths of inner bark and braided two arm-lengths of two-ply cord, rolling each strand against my thigh the way my hands now know without asking. Nothing urgent hangs on it; the coil on the shelf is ample. But hands that are busy let the mind settle, and the frost outside held its stillness. No events today so far. The tinder by the hearth is dry, the snares are set, and the day is quietly kind.
 
+### 4:18 PM · Tracks at the Bank
+
+The light was already thinning, so I walked down to the stream bank before dusk to see who had been about. Hare prints crossed the snow near the depression snare, a fox trail stitched along the far edge, and a scatter of tiny bird tracks where the seed heads still stand. Nothing disturbed, nothing taken. I stood a while with my breath hanging in front of me, then went back up with the cold in my cheeks, glad of the smoke-smell at the door.
+

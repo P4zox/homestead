@@ -9,3 +9,4 @@
 13:18 — Reopened the stream water hole (thin new ice, broke with axe butt); stream still running beneath; filled pot twice. No events.
 14:18 — Gathered a double handful of dry birch-bark tinder from a dead trunk on the slope; stowed by the hearth. No events.
 15:18 — Braided two arm-lengths of two-ply bark cord on the doorsill bench under the lap robe; coil added to shelf. No events.
+16:18 — Walked the stream bank before dusk; hare, fox and small bird tracks, snares undisturbed. No events.
