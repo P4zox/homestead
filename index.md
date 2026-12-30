@@ -3382,3 +3382,4 @@ Day 190 (2026-12-30): new day; rekindled hearth from grey coals at first light, 
 2026-12-30 (Day 190) 10:18 — Hauled dry birch from eave stack to hearth; stack still deep.
 2026-12-30 (Day 190) 11:18 — Mulch Check: east bench crowns sound under leaves; no events.
 - Day 190 (2026-12-30) 12:18 — Midday Stillness: rested on doorsill bench with broth, watched a chickadee.
+2026-12-30 (Day 190) 13:18 — Ice and Water: reopened stream water hole, filled pot twice.

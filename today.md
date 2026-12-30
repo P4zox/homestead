@@ -6,3 +6,4 @@
 10:18 — Carried three armloads of dry birch to the hearth, warmed splits near embers; woodstore still deep. No events.
 11:18 — Checked east bench mulch; garlic/nettle crowns dormant and sound, sorrel green at heart; replaced leaves. No events.
 12:18 — Rested on the doorsill bench under the lap robe with warm broth; watched a chickadee in the birch. No events.
+13:18 — Reopened the stream water hole (thin new ice, broke with axe butt); stream still running beneath; filled pot twice. No events.

@@ -32807,3 +32807,7 @@ The frost let up a little near noon, so I walked to the east bench and lifted th
 
 Noon, and the frost has not loosened its hold. I sat on the doorsill bench with the lap robe over my knees and a cup of warm broth, and did nothing else. Smoke rose straight from the vent; the stream lay sealed and silent. A single chickadee worked the birch behind the woodstore. I watched it until the broth was gone. Some hours are for keeping what you have.
 
+### 1:18 PM · Ice and Water
+
+After the midday rest I took the axe down to the stream and tapped the ice where I cut my water hole. Skin of new ice over the old opening, thin as a fingernail; it broke clean with the butt of the axe. The water beneath ran dark and unhurried, so the stream is still alive under its lid. I filled the pot twice, the cold biting through the mitten cuffs, and carried it back with steady steps. Nothing new from the sky or the trees, no events. It is a small good thing to know the water is still moving down there.
+
