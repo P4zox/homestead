@@ -32843,3 +32843,7 @@ By lamp I ran my thumb along the sixteenth pelt on the west frame. The first scr
 
 I raked the coals together and laid two thick birch splits across them, leaving the damper gap just open so they would smoulder slowly until dawn. The cabin held its warmth. I filled the pot with water to sit by the hearth, so there would be something to drink that was not ice. Then I settled under the lap robe and listened to the wood tick as it caught. Another full day. The frost can have the outdoors; I have this.
 
+### 10:18 PM · Last Look at the Night
+
+Before the lamp went out I opened the door a hand's width and stood in the gap. The frost had settled hard and the stars were thick over the bare birch. I checked that the woodstore was dry and the latch bar sat true, then pinched the wick and let the coals glow low. Tomorrow the sixteenth pelt is still two days from its soft work, and the snares will want walking. For tonight the warmth is enough.
+
