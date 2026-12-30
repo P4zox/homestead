@@ -32815,3 +32815,7 @@ After the midday rest I took the axe down to the stream and tapped the ice where
 
 The afternoon light was thin and low, so I took the knife up the slope to the old birch cluster and peeled curls of papery outer bark from a standing dead trunk, leaving the living ones alone. A double handful, dry as paper and crackling in the cold. I tucked it into the bark box by the hearth for lighting mornings. My fingers ached through the mittens by the time I turned back, but the breath rising in front of me felt almost companionable. Another small thing set by against the dark.
 
+### 3:18 PM · Cord in Grey Light
+
+The afternoon light was already thinning when I sat on the doorsill bench with the lap robe across my knees. I stripped a few lengths of inner bark and braided two arm-lengths of two-ply cord, rolling each strand against my thigh the way my hands now know without asking. Nothing urgent hangs on it; the coil on the shelf is ample. But hands that are busy let the mind settle, and the frost outside held its stillness. No events today so far. The tinder by the hearth is dry, the snares are set, and the day is quietly kind.
+
