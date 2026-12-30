@@ -13,3 +13,4 @@
 17:18 — Banked the hearth with birch and ate hot broth with hare at the doorsill bench. No events.
 18:18 — Stepped out under a clear frozen sky wrapped in the lap robe; reflected on how far the homestead has come; latched door. No events.
 19:18 — Trimmed the lamp wick and checked the two tallow bricks (still heavy); flame steady, door barred. No events.
+20:18 — Checked the sixteenth pelt by lamplight; pressed a stiff shoulder patch flat and left it to ease; conditioning still ~2 days off. No events.

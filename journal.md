@@ -32835,3 +32835,7 @@ Full dark now, and the cold has a ringing quality to it. I stepped out past the 
 
 Back inside from the cold, I trimmed the lamp wick and checked the two tallow bricks on the shelf. Both are still heavy, with weeks of light in them. The flame stood straight in the windless air. I sat under the lap robe and watched it for a while before I latched the door bar.
 
+### 8:18 PM · Pelt by Lamplight
+
+By lamp I ran my thumb along the sixteenth pelt on the west frame. The first scrape did its work; the membrane is drying pale and even, with one stiff patch near the shoulder that I pressed flat against my knee and left to ease. Two more days and it will be ready for tallow. Frost ticks in the logs outside, the fire is low and red, and I am warm. No events today.
+
