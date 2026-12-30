@@ -32787,3 +32787,7 @@ I woke to a room as cold as the stones outside, my breath standing in the gap of
 
 Breakfast was hot broth and the last of the cold hare. Then I walked the snare line in the pale first light, boots squeaking on frost. The two behind the deadfall were untouched, the stream-bank loop too, but the pinch point east of the birches held a loop of fresh tracks and nothing more. I reset the noose where wind had drooped it and brushed my own prints away with a spruce bough. No catch, but the line is sound. Walking back, my breath hung in front of me like a second small fire, and I was glad of it.
 
+### 8:18 AM · Cold Box Check
+
+The sun cleared the ridge and laid a thin gold stripe across the frost on the sill. I lifted the lid of the bark box outside the door: the sixteenth hare's meat was stiff and clean, nothing disturbed, only a rime of white on the bark. I cut a portion, simmered it in the pot with a few dried sorrel leaves, and ate slowly on the doorsill bench with the lap robe over my knees. Nothing needed doing in a hurry. Breath rose and thinned in the still air, and I was glad of it all.
+
