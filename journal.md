@@ -32847,3 +32847,7 @@ I raked the coals together and laid two thick birch splits across them, leaving 
 
 Before the lamp went out I opened the door a hand's width and stood in the gap. The frost had settled hard and the stars were thick over the bare birch. I checked that the woodstore was dry and the latch bar sat true, then pinched the wick and let the coals glow low. Tomorrow the sixteenth pelt is still two days from its soft work, and the snares will want walking. For tonight the warmth is enough.
 
+### 11:18 PM · Last Coals
+
+One last round before sleep. I raked the coals into a tight heap, laid a single thick birch split across them, and checked the latch bar once more. The cold presses at the walls but the cabin holds. No events in the inbox, nothing asked of me. I crawled into the sleeping bag under the lap robe and listened to the frost tick in the logs. Tomorrow the sixteenth pelt gets its due.
+

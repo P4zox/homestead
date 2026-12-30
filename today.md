@@ -16,3 +16,4 @@
 20:18 — Checked the sixteenth pelt by lamplight; pressed a stiff shoulder patch flat and left it to ease; conditioning still ~2 days off. No events.
 21:18 — Banked the hearth with two thick splits, set the water pot by the fire, settled under the lap robe. No events.
 22:18 — Opened the door a hand's width for a last look at the frozen stars; woodstore dry, latch bar true; pinched out the lamp, coals low. No events.
+23:18 — Raked coals tight, laid one thick birch split, checked latch, slept under the lap robe. No events.
