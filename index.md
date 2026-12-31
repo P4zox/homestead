@@ -3403,3 +3403,4 @@ Day 191 (2026-12-31) 10:18 — raked hearth, ash spread on garden mulch; no even
 Day 191 (2026-12-31) 13:18 — Honed the axe edge on the doorsill bench; no events.
 2026-12-31 14:18 Day 191 — Cold Box Check: inspected bark box meat stores, all sound, banked snow at base.
 - 2026-12-31 (Day 191) 15:18 — Carried five armloads of dry birch to the hearth side for the night. No events.
+2026-12-31 (Day 191) 16:18 — Braided two arm-lengths of bark cord in the last light of the year.

@@ -32897,3 +32897,7 @@ I crossed the frozen yard to the bark box outside the door and lifted the lid. T
 
 The light is already leaning long over the ridge, so I spent the hour carrying dry birch from the woodstore to the hearth side, five armloads, stacked bark-up where the heat will keep it ready. My breath hung in front of me the whole way. Nothing grand, but there is a particular comfort in knowing the last night of the year will not ask me to go out for fuel in the dark. The stack looks small and honest against the wall.
 
+### 4:18 PM · Last Light of the Year
+
+The sun slid low behind the pines and the clearing went blue. I sat by the door gap with the lap robe over my knees and braided bark cord while there was still light to see the strands — two arm-lengths, two-ply, tight and even. Nothing needed doing, and that felt like its own small gift. Tonight the year turns over; the stream is sealed, the wood is stacked, the meat is sound. I coiled the cord on the shelf and noticed my hands were warm.
+

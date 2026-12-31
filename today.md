@@ -9,3 +9,4 @@
 13:18 — Honed the axe edge with the whetstone on the doorsill bench; set it by the woodstore. No events.
 14:18 — Checked the cold-storage bark box outside the door; meat sound and frozen, banked snow against base. No events.
 15:18 — Hauled five armloads of dry birch from the woodstore to the hearth side for the long last night of the year. No events.
+16:18 — Braided two arm-lengths of two-ply bark cord by the door gap in the fading light; coiled on shelf. No events.
