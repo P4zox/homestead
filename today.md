@@ -13,3 +13,4 @@
 17:18 — Lit the evening fire with stacked birch, ate warmed hare and sorrel broth on the doorsill bench under the lap robe. No events.
 18:18 — Fed one birch split to the fire and sat quietly through the year's last light, resting under the lap robe. No events.
 19:18 — Checked every south wall peg and the east fork peg for play with thumb and awl by the fire; all firm. No events.
+20:18 — Steeped pine-needle tea in snowmelt over the coals and drank it under the lap robe, the year's quiet end. No events.

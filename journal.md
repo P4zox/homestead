@@ -32913,3 +32913,7 @@ The broth bowl is rinsed and the fire burns low and steady. I sit on the doorsil
 
 I took the bone awl and the spare cord coil to the fire and went over the south wall pegs with my thumb, testing each for play. All six held, and the fork peg for the hood sat as snug as the day I drove it. A small thing to spend the year's last full hour on, but I like knowing the walls will hold what hangs on them. Outside the frost ticked in the logs. Tomorrow is a new year, and the cabin is warm.
 
+### 8:00 PM · Last Evening Embers
+
+I heated a pot of snowmelt on the coals and steeped a handful of pine needles in it, then drank it slowly on the sleeping-bench with the lap robe over my knees. Nothing in the clearing stirred; the cold pressed at the walls and the walls held. No new events today. I thought about how little I carried in at the start and how much now hangs on the pegs. Tomorrow is a new year, and the pelt on the west frame will want its conditioning.
+
