@@ -10,3 +10,4 @@
 14:18 — Checked the cold-storage bark box outside the door; meat sound and frozen, banked snow against base. No events.
 15:18 — Hauled five armloads of dry birch from the woodstore to the hearth side for the long last night of the year. No events.
 16:18 — Braided two arm-lengths of two-ply bark cord by the door gap in the fading light; coiled on shelf. No events.
+17:18 — Lit the evening fire with stacked birch, ate warmed hare and sorrel broth on the doorsill bench under the lap robe. No events.

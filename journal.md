@@ -32901,3 +32901,7 @@ The light is already leaning long over the ridge, so I spent the hour carrying d
 
 The sun slid low behind the pines and the clearing went blue. I sat by the door gap with the lap robe over my knees and braided bark cord while there was still light to see the strands — two arm-lengths, two-ply, tight and even. Nothing needed doing, and that felt like its own small gift. Tonight the year turns over; the stream is sealed, the wood is stacked, the meat is sound. I coiled the cord on the shelf and noticed my hands were warm.
 
+### 5:18 PM · Last Light of the Year
+
+The door gap has gone from pale grey to a thin violet, and I knew by the cold on my ankles it was time to close the day. I stacked the five armloads of birch beside the hearth in the order I will want them, bridged two splits over the coals, and let the first flame climb. I warmed hare and sorrel in the pot and ate slowly on the doorsill bench with the lap robe over my knees. The year is almost finished, and I feel no need to hurry it along.
+
