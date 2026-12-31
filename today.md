@@ -8,3 +8,4 @@
 12:18 — Warmed hare and sorrel broth for lunch; pressed the sixteenth pelt on the west frame, still stiff, a day or two to go. No events.
 13:18 — Honed the axe edge with the whetstone on the doorsill bench; set it by the woodstore. No events.
 14:18 — Checked the cold-storage bark box outside the door; meat sound and frozen, banked snow against base. No events.
+15:18 — Hauled five armloads of dry birch from the woodstore to the hearth side for the long last night of the year. No events.

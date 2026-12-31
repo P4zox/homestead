@@ -32893,3 +32893,7 @@ After lunch I took the whetstone out to the doorsill bench and gave the axe a fe
 
 I crossed the frozen yard to the bark box outside the door and lifted the lid. The back legs and saddle halves sat hard and clean, no taint, frost furred along the seams. I pressed the lid down snug, banked a little snow against the base, and stood a moment while my breath hung in the still air. Plenty for the new year's first days. No events today, and that suits me.
 
+### 3:18 PM · Wood for the Night
+
+The light is already leaning long over the ridge, so I spent the hour carrying dry birch from the woodstore to the hearth side, five armloads, stacked bark-up where the heat will keep it ready. My breath hung in front of me the whole way. Nothing grand, but there is a particular comfort in knowing the last night of the year will not ask me to go out for fuel in the dark. The stack looks small and honest against the wall.
+
