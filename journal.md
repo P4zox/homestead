@@ -32889,3 +32889,7 @@ Noon, and the sun stripe has slid off the doorsill onto the floor planks. I warm
 
 After lunch I took the whetstone out to the doorsill bench and gave the axe a few light passes along its edge, just enough to bring back the bite for the new year. The frost held the whole clearing still, and each stroke rang small and clean in the quiet. No new events today. I set the axe by the woodstore, glad to start the year with sharp tools.
 
+### 2:18 PM · Cold Box Check
+
+I crossed the frozen yard to the bark box outside the door and lifted the lid. The back legs and saddle halves sat hard and clean, no taint, frost furred along the seams. I pressed the lid down snug, banked a little snow against the base, and stood a moment while my breath hung in the still air. Plenty for the new year's first days. No events today, and that suits me.
+
