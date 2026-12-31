@@ -32865,3 +32865,7 @@ I woke to grey coals and breath hanging in the air. A handful of birch-bark tind
 
 The frost had the whole clearing in its fist, and my boots squeaked on every step. I walked the four loops in order: the two behind the deadfall, the stream-bank depression, the pinch point east of the birches. All four were empty, undisturbed, rimed white. I reset a slipped noose at the deadfall and brushed frost from the triggers. No hare today, and I find I do not mind. The sixteenth pelt is waiting on its drying frame, the bark box holds meat, and the year ends with plenty. Event check: nothing in the inbox, only the quiet. I came back with cold cheeks and a good appetite.
 
+### 8:18 AM · Last Breakfast of the Year
+
+I brought a portion of cold-stored hare in from the bark box, stiff as wood and sparkling with frost, and let it thaw by the hearth while I fed the coals. A little water from the reopened hole, a few dried sorrel leaves, and the pot settled into a low simmer. The steam rose and clung to the rafters. I ate slowly from the birch bowl with the broth spoon, the lap robe over my knees, and thought about how this year began with a tent and an axe and ends with a door that latches, a roof that holds, and a pot that is never empty. No visitors, nothing in the inbox. Just the last morning of the year, quiet and warm enough.
+

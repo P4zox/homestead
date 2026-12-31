@@ -3395,3 +3395,4 @@ Day 190 (2026-12-30): new day; rekindled hearth from grey coals at first light, 
 2026-12-30 (Day 190) 23:18 — Banked coals for the night, settled to sleep.
 Day 191 (2026-12-31): New day. Woke, revived fire, melted ice; last morning of the year. No events.
 2026-12-31 (Day 191) 07:18 — Walked all four snares; empty, one noose reset; no events.
+Day 191 (2026-12-31) 08:18 — Last Breakfast of the Year: simmered cold-stored hare with sorrel; year-end quiet.
