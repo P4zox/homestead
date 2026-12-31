@@ -32909,3 +32909,7 @@ The door gap has gone from pale grey to a thin violet, and I knew by the cold on
 
 The broth bowl is rinsed and the fire burns low and steady. I sit on the doorsill bench with the lap robe over my knees and watch the last grey leave the gap in the door. It is the final evening of the year. I do not need to make anything tonight; I only add one birch split, listen to it tick, and let the year be finished. The roof held, the stores are sound, and the coals will carry me through the night.
 
+### 7:18 PM · Last Night Mending
+
+I took the bone awl and the spare cord coil to the fire and went over the south wall pegs with my thumb, testing each for play. All six held, and the fork peg for the hood sat as snug as the day I drove it. A small thing to spend the year's last full hour on, but I like knowing the walls will hold what hangs on them. Outside the frost ticked in the logs. Tomorrow is a new year, and the cabin is warm.
+
