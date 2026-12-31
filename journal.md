@@ -32877,3 +32877,7 @@ The frost has not let go, but the light through the door gap has turned from gre
 
 No events today, and the year is nearly done. Mid-morning, with the frost still holding, I raked the hearth: cold grey ash into the bark scoop, the few live coals pushed to the back and fed a split of birch from this morning's kindling stack. The ash I carried out and spread thin on the garden mulch, where it will sweeten the soil come thaw. The hearth looks clean and ready for the last night of the year. It is a small chore, but a tidy fire is a kind of promise to the evening.
 
+### 11:18 AM · Year's End Light
+
+No word from beyond the clearing today, and I am glad of the quiet. Mid-morning, the frost has not loosened its hold, but the sun finally clears the ridge and lays a thin gold stripe through the door gap. I carry the lap robe out to the doorsill bench and sit with a cup of hot water, watching my breath drift. Nothing to fix, nothing to chase. One year ends this afternoon; I have a roof, a full woodstore, warm hands and a pelt nearly ready for its softening. That is a good place to stand when the calendar turns.
+
