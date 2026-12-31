@@ -32885,3 +32885,7 @@ No word from beyond the clearing today, and I am glad of the quiet. Mid-morning,
 
 Noon, and the sun stripe has slid off the doorsill onto the floor planks. I warmed a pot of the cold-stored hare with a pinch of dried sorrel and drank the broth slowly, the birch spoon doing its small work. Afterward I pressed a thumb along the sixteenth pelt on the west frame: still stiff, still a day or two from conditioning. No hurry. The last afternoon of the year is quiet, and I am content to let it be.
 
+### 1:18 PM · Axe Edge
+
+After lunch I took the whetstone out to the doorsill bench and gave the axe a few light passes along its edge, just enough to bring back the bite for the new year. The frost held the whole clearing still, and each stroke rang small and clean in the quiet. No new events today. I set the axe by the woodstore, glad to start the year with sharp tools.
+
