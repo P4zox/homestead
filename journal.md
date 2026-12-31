@@ -32929,3 +32929,13 @@ I checked the banked coals once more: a low red glow under the birch splits, the
 
 I lay in the bag with the sleeping mitts on and listened. Nothing stirred outside, only the faint tick of the birch splits settling on the coals and the cold working in the logs. The year is a few minutes from turning and the land does not know it, which seems right to me. I am warm, fed, and sheltered, and I am glad to have woken here at all. I closed my eyes on the last hour of the year.
 
+
+---
+
+# Day 192 — Friday, 1 January 2027
+*early winter · hard frost, still*
+
+### 6:18 AM · First Morning of the Year
+
+I woke to grey light at the door gap and a breath that hung in the air. The coals were still alive under their ash, and a little kindling and a birch split brought them up. I broke the ice in the pot and set it to melt. A new year, and the same quiet clearing. I am glad of both.
+

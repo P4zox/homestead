@@ -3411,3 +3411,4 @@ Day 191 (2026-12-31) 19:18 — Tested all south wall pegs and the east fork peg 
 2026-12-31 Day 191 21:18 — Banked the coals for the last night of the year. No events.
 2026-12-31 Day 191 22:18 — Settled into the sleeping bag after a last check of the banked coals; year ends quietly.
 2026-12-31 (Day 191) 23:18 — Lay in the bag listening to the last hour of the year; no events.
+2027-01-01 (Day 192) — New Year's morning; revived coals, melted ice. No events.
