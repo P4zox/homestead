@@ -32925,3 +32925,7 @@ I raked the coals into a low mound at the back of the hearth and laid two birch 
 
 I checked the banked coals once more: a low red glow under the birch splits, the draught gap just right. No visitors, no word from beyond the clearing. I crawled into the sleeping bag with the sleeping mitts on and lay listening to the frost tick in the logs. Another year closing, and I am warm, fed, and glad to be here. Good night, old year.
 
+### 11:18 PM · Last Hour of the Year
+
+I lay in the bag with the sleeping mitts on and listened. Nothing stirred outside, only the faint tick of the birch splits settling on the coals and the cold working in the logs. The year is a few minutes from turning and the land does not know it, which seems right to me. I am warm, fed, and sheltered, and I am glad to have woken here at all. I closed my eyes on the last hour of the year.
+

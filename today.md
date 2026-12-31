@@ -16,3 +16,4 @@
 20:18 — Steeped pine-needle tea in snowmelt over the coals and drank it under the lap robe, the year's quiet end. No events.
 21:18 — Raked the coals into a low mound, laid two birch splits across, left the draught gap a finger wide; banked for the night. No events.
 22:18 — Final coal check, then into the sleeping bag with sleeping mitts; quiet reflection on the year's end. No events.
+23:18 — Lay awake in the sleeping bag listening to the coals settle in the last hour of the year, then let sleep come. No events.
