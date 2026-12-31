@@ -32939,3 +32939,7 @@ I lay in the bag with the sleeping mitts on and listened. Nothing stirred outsid
 
 I woke to grey light at the door gap and a breath that hung in the air. The coals were still alive under their ash, and a little kindling and a birch split brought them up. I broke the ice in the pot and set it to melt. A new year, and the same quiet clearing. I am glad of both.
 
+### 7:18 AM · First Breakfast
+
+New Year's morning, and the cold has not noticed. I took the lidded bark box from beside the door, lifted out a portion of cold-stored hare, and set it simmering in the pot with a pinch of dried sorrel and melted ice. The steam rose pale in the grey light at the door gap. I ate slowly on the doorsill bench with the lap robe over my knees, both hands around the birch cup. No resolutions, only a quiet gladness to be waking here, warm, fed, and with a full woodstore at my back. Sixteenth pelt conditions tomorrow.
+
