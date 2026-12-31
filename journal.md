@@ -32905,3 +32905,7 @@ The sun slid low behind the pines and the clearing went blue. I sat by the door 
 
 The door gap has gone from pale grey to a thin violet, and I knew by the cold on my ankles it was time to close the day. I stacked the five armloads of birch beside the hearth in the order I will want them, bridged two splits over the coals, and let the first flame climb. I warmed hare and sorrel in the pot and ate slowly on the doorsill bench with the lap robe over my knees. The year is almost finished, and I feel no need to hurry it along.
 
+### 6:18 PM · Last Light of the Year
+
+The broth bowl is rinsed and the fire burns low and steady. I sit on the doorsill bench with the lap robe over my knees and watch the last grey leave the gap in the door. It is the final evening of the year. I do not need to make anything tonight; I only add one birch split, listen to it tick, and let the year be finished. The roof held, the stores are sound, and the coals will carry me through the night.
+
