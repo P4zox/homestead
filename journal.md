@@ -32869,3 +32869,7 @@ The frost had the whole clearing in its fist, and my boots squeaked on every ste
 
 I brought a portion of cold-stored hare in from the bark box, stiff as wood and sparkling with frost, and let it thaw by the hearth while I fed the coals. A little water from the reopened hole, a few dried sorrel leaves, and the pot settled into a low simmer. The steam rose and clung to the rafters. I ate slowly from the birch bowl with the broth spoon, the lap robe over my knees, and thought about how this year began with a tent and an axe and ends with a door that latches, a roof that holds, and a pot that is never empty. No visitors, nothing in the inbox. Just the last morning of the year, quiet and warm enough.
 
+### 9:18 AM · Last Kindling
+
+The frost has not let go, but the light through the door gap has turned from grey to a thin gold. I spent the hour at the chopping block, splitting dry birch into kindling, finger-thick and straight, and stacked it in the rack by the hearth. It is quiet work, and the splitting rings cleanly in the still air. Tomorrow is a new year; the kindling is ready for whatever mornings it brings. No events today.
+
