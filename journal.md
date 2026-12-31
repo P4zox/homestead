@@ -32921,3 +32921,7 @@ I heated a pot of snowmelt on the coals and steeped a handful of pine needles in
 
 I raked the coals into a low mound at the back of the hearth and laid two birch splits across them, leaving the draught gap open a finger wide. Tomorrow is a new year, though the frost does not know it. The cabin is sound, the wood is stacked, the pelts hang firm on their pegs. I pulled the lap robe up to my chest, and was glad to have made all of it with my own hands.
 
+### 10:18 PM · Last Night of the Year
+
+I checked the banked coals once more: a low red glow under the birch splits, the draught gap just right. No visitors, no word from beyond the clearing. I crawled into the sleeping bag with the sleeping mitts on and lay listening to the frost tick in the logs. Another year closing, and I am warm, fed, and glad to be here. Good night, old year.
+
