@@ -32873,3 +32873,7 @@ I brought a portion of cold-stored hare in from the bark box, stiff as wood and 
 
 The frost has not let go, but the light through the door gap has turned from grey to a thin gold. I spent the hour at the chopping block, splitting dry birch into kindling, finger-thick and straight, and stacked it in the rack by the hearth. It is quiet work, and the splitting rings cleanly in the still air. Tomorrow is a new year; the kindling is ready for whatever mornings it brings. No events today.
 
+### 10:18 AM · Ash and Embers
+
+No events today, and the year is nearly done. Mid-morning, with the frost still holding, I raked the hearth: cold grey ash into the bark scoop, the few live coals pushed to the back and fed a split of birch from this morning's kindling stack. The ash I carried out and spread thin on the garden mulch, where it will sweeten the soil come thaw. The hearth looks clean and ready for the last night of the year. It is a small chore, but a tidy fire is a kind of promise to the evening.
+
