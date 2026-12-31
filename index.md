@@ -3408,3 +3408,4 @@ Day 191 (2026-12-31) 17:18 — Last Light of the Year: lit the evening fire, ate
 2026-12-31 (Day 191) 18:18 — Sat out the last evening of the year by the fire, resting under the lap robe. No events.
 Day 191 (2026-12-31) 19:18 — Tested all south wall pegs and the east fork peg by lamplight; all firm. No events.
 2026-12-31 20:00 Day 191 — Last Evening Embers: pine-needle tea by the fire, quiet end of the year.
+2026-12-31 Day 191 21:18 — Banked the coals for the last night of the year. No events.

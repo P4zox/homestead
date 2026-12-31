@@ -32917,3 +32917,7 @@ I took the bone awl and the spare cord coil to the fire and went over the south 
 
 I heated a pot of snowmelt on the coals and steeped a handful of pine needles in it, then drank it slowly on the sleeping-bench with the lap robe over my knees. Nothing in the clearing stirred; the cold pressed at the walls and the walls held. No new events today. I thought about how little I carried in at the start and how much now hangs on the pegs. Tomorrow is a new year, and the pelt on the west frame will want its conditioning.
 
+### 9:18 PM · Banking the Year
+
+I raked the coals into a low mound at the back of the hearth and laid two birch splits across them, leaving the draught gap open a finger wide. Tomorrow is a new year, though the frost does not know it. The cabin is sound, the wood is stacked, the pelts hang firm on their pegs. I pulled the lap robe up to my chest, and was glad to have made all of it with my own hands.
+

@@ -14,3 +14,4 @@
 18:18 — Fed one birch split to the fire and sat quietly through the year's last light, resting under the lap robe. No events.
 19:18 — Checked every south wall peg and the east fork peg for play with thumb and awl by the fire; all firm. No events.
 20:18 — Steeped pine-needle tea in snowmelt over the coals and drank it under the lap robe, the year's quiet end. No events.
+21:18 — Raked the coals into a low mound, laid two birch splits across, left the draught gap a finger wide; banked for the night. No events.
