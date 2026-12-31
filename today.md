@@ -5,3 +5,4 @@
 09:18 — Split dry birch kindling at the block and stacked it in the hearth rack. No events.
 10:18 — Raked the hearth, pushed coals back, fed birch kindling; carried ash to garden mulch. No events.
 11:18 — Sat in the sun stripe on the doorsill bench with hot water and the lap robe; reflected on the year's end. No events.
+12:18 — Warmed hare and sorrel broth for lunch; pressed the sixteenth pelt on the west frame, still stiff, a day or two to go. No events.

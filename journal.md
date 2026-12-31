@@ -32881,3 +32881,7 @@ No events today, and the year is nearly done. Mid-morning, with the frost still 
 
 No word from beyond the clearing today, and I am glad of the quiet. Mid-morning, the frost has not loosened its hold, but the sun finally clears the ridge and lays a thin gold stripe through the door gap. I carry the lap robe out to the doorsill bench and sit with a cup of hot water, watching my breath drift. Nothing to fix, nothing to chase. One year ends this afternoon; I have a roof, a full woodstore, warm hands and a pelt nearly ready for its softening. That is a good place to stand when the calendar turns.
 
+### 12:18 PM · Year's End Noon
+
+Noon, and the sun stripe has slid off the doorsill onto the floor planks. I warmed a pot of the cold-stored hare with a pinch of dried sorrel and drank the broth slowly, the birch spoon doing its small work. Afterward I pressed a thumb along the sixteenth pelt on the west frame: still stiff, still a day or two from conditioning. No hurry. The last afternoon of the year is quiet, and I am content to let it be.
+
