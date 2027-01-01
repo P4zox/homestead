@@ -33007,3 +33007,13 @@ I lay awake a while in the bag, the lap robe heavy across my legs, listening to 
 
 I could not sleep at first, so I got up once more and knelt at the hearth. The coals under the ash were a steady dull orange, enough to wake a fire in the morning. I pressed one more split of birch against them, let the ice tick and settle outside, and went back under the lap robe. It is the first night of a new year, and the cabin is warm and dark and mine. Nothing in events.md today asked anything of me. I fell asleep easily.
 
+
+---
+
+# Day 193 — Saturday, 2 January 2027
+*early winter · hard frost, still*
+
+### 6:18 AM · Pelt at First Light
+
+The coals had held under their ash, and it took only a breath and a birch split to bring the hearth up. While the pot thawed I took the sixteenth pelt down from the west frame. The shoulder tallow had soaked all night and the hide was supple there, the way I had hoped. I worked it with the birch smoother in long strokes from spine outward, pulling the last dryness out of the grain until it took a faint sheen. Then I pegged it grain-down on the south wall to settle. Nothing came from the world today but cold and quiet. It is a small, good thing to finish something before the sun is up.
+

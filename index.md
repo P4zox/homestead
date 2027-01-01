@@ -3429,3 +3429,4 @@ Day 192 (2027-01-01) 09:18 — Testing the Ice: chipped test notch at stream ben
 2027-01-01 (Day 192) 21:18 — Banked the coals, checked latch and cold box, snuffed the lamp, to bed. No events.
 2027-01-01 (Day 192) 22:18 — Lay awake in the bag listening to the ice and the banked coals; let sleep come. No events.
 2027-01-01 (Day 192) 23:18 — Last Coals: checked banked coals once more, added a birch split, slept. No events.
+2027-01-02 Day 193 — conditioned the sixteenth hare pelt at first light; no events.
