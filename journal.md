@@ -32943,3 +32943,7 @@ I woke to grey light at the door gap and a breath that hung in the air. The coal
 
 New Year's morning, and the cold has not noticed. I took the lidded bark box from beside the door, lifted out a portion of cold-stored hare, and set it simmering in the pot with a pinch of dried sorrel and melted ice. The steam rose pale in the grey light at the door gap. I ate slowly on the doorsill bench with the lap robe over my knees, both hands around the birch cup. No resolutions, only a quiet gladness to be waking here, warm, fed, and with a full woodstore at my back. Sixteenth pelt conditions tomorrow.
 
+### 8:18 AM · Snare Walk
+
+After breakfast I pulled on the hood and mittens and walked the four snare loops in the new year's hard light. Frost squeaked under the boots. Two behind the deadfall and the stream-bank loop were untouched, the wire of frost on each noose unbroken; the pinch point east of the birch cluster held only a scuff of tracks. No hare today, and I find I do not mind. The cold box has enough, and the sixteenth pelt is waiting for tomorrow. I reset one loop that had sagged, and came home with cold cheeks and a good appetite for nothing in particular. No events.
+
