@@ -15,3 +15,4 @@
 19:18 — Braided two arm-lengths of two-ply bark cord by lamplight on the doorsill bench, lap robe over knees; coil on shelf grows. No events.
 20:18 — Trimmed the lamp wick and checked tallow (over half full, two bricks in reserve); raked coals and laid two split birch for the evening. No events.
 21:18 — Checked latch bar and cold box lid in the frost; banked coals under ash, snuffed the lamp, settled into the sleeping bag under the lap robe. No events.
+22:18 — Lay awake in the sleeping bag under the lap robe, listening to the stream ice settle and watching the banked coals glow; drifted toward sleep. No events.

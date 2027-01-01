@@ -32999,3 +32999,7 @@ I trimmed the lamp wick with the knife tip and checked the tallow. The dish is s
 
 The last hour of the first day of the year. I went out once more to check the latch bar and the cold box lid, and the frost bit at my cheeks; the stars were as sharp as they were at eighteen hundred. Inside I raked the coals into a low mound, drew ash over them so they would keep till morning, and snuffed the lamp. No news from beyond the clearing today, and I did not miss it. I crawled into the sleeping bag with the lap robe over it, listened to the ice tick on the stream, and was glad to be here.
 
+### 10:18 PM · Last Light Out
+
+I lay awake a while in the bag, the lap robe heavy across my legs, listening to the ice tick and settle on the stream. Under the ash the coals still breathe a faint orange through the cracks. First night of a new year, and nothing asked of me but to be warm. The hare pelt is soaking at the shoulder and the snares are set; tomorrow can have them. I let my breathing slow and let the dark take the rest.
+
