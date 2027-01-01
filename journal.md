@@ -32991,3 +32991,7 @@ After supper I stood a while outside the door with the lap robe around my should
 
 The lamp burns low and steady. I sit on the doorsill bench with the lap robe over my knees and braid bark cord, two-ply, two arm-lengths, the strands rolling over each other under my thumb. It is small work, but the coil on the shelf grows, and there is a quiet in it. The first night of the year is cold and still outside, and I am glad to be here.
 
+### 8:18 PM · Lamp and Embers
+
+I trimmed the lamp wick with the knife tip and checked the tallow. The dish is still more than half full, and the flame stood tall and steady. Two bricks remain on the shelf. I raked the coals together, laid two split birch on them, and sat with my back to the warm log wall and the lap robe over my knees. Outside the frost keeps tightening. Inside, the first night of the year is quiet and warm enough.
+

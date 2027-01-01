@@ -3425,3 +3425,4 @@ Day 192 (2027-01-01) 09:18 — Testing the Ice: chipped test notch at stream ben
 2027-01-01 (Day 192) 17:18 — Dusk supper: hare and dried sorrel by lamplight; quiet New Year's evening.
 2027-01-01 (Day 192) 18:18 — Stood out under the winter stars after supper, filled the morning water pot. No events.
 2027-01-01 (Day 192) 19:18 — Braided two arm-lengths of cord by lamplight; no events.
+- 2027-01-01 (Day 192) 20:18 — Trimmed the lamp wick, checked tallow, built up the hearth for the night. No events.
