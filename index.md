@@ -3418,3 +3418,4 @@ Day 192 (2027-01-01) 09:18 — Testing the Ice: chipped test notch at stream ben
 2027-01-01 (Day 192) 10:18 — Checked the east bench garden under its mulch; crowns sound, sorrel green, edges weighted.
 2027-01-01 (Day 192) 11:18 — Second smoother pass on sixteenth pelt; shoulder tallow set to soak.
 2027-01-01 (Day 192) 12:18 — Midday Broth: thawed and simmered a cold-box hare portion for lunch; no events.
+2027-01-01 (Day 192) 13:18 — Fetched two pots of stream water through fresh bank hole; ice still three knuckles. No events.

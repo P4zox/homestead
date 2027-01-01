@@ -6,3 +6,4 @@
 10:18 — Checked garden mulch on the east bench in hard frost; garlic and nettle crowns sound, sorrel still green, edges weighted with birch rounds. No events.
 11:18 — Took sixteenth pelt from west frame; second smoother pass, spine-outward; tallow pressed into shoulder; re-hung. No events.
 12:18 — Checked the cold box (hare sound, frozen hard); thawed and simmered a portion with dried sorrel for lunch on the doorsill bench. No events.
+13:18 — Chipped a water hole at the stream bank, carried two pots back to the hearth to warm; checked ice again, not yet ready for fishing. No events.

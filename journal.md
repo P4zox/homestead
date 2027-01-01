@@ -32963,3 +32963,7 @@ Noon light was thin but enough, so I took the sixteenth pelt from the west frame
 
 The sun never quite clears the ridge in January, but at noon the door gap glows a paler grey. I lifted the bark lid on the cold box and found the hare portions hard as stone, sound and clean. I set one to thaw by the embers and simmered it in the pot with a pinch of dried sorrel. I ate slowly on the doorsill bench with the lap robe across my knees, watching my breath and the steam braid together. The first day of a new year, and nothing is asked of me but to be warm and fed. It is enough.
 
+### 1:18 PM · Water From Ice
+
+After lunch I took the pot and the axe down to the stream. At the wide bend the ice is three knuckles thick, so I chipped a fresh hole near the bank where the current runs slower under it, and dipped the pot into black, bitter-cold water. I carried two full pots back and set them by the hearth to take the edge off. My hands ached through the mittens the whole way, and I was glad of every pelt on them. On the walk I noted the ice again. A few more hard nights and it will hold a fishing hole. No events today beyond the New Year itself.
+
