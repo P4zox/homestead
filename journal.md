@@ -32983,3 +32983,7 @@ The light was already going amber-grey when I pulled on the hood and mittens and
 
 The light went early, the way it does in January, so I lit the lamp and set the pot over the coals. A portion of cold-stored hare, thawed by the hearth, with the last dried sorrel crumbled in. I ate slowly on the doorsill bench with the lap robe over my knees, listening to the frost tick in the roof bark. The first day of the year has asked nothing of me it could not get, and I have given it all of it. Nothing in events.md today but quiet.
 
+### 6:18 PM · Stars Over Ice
+
+After supper I stood a while outside the door with the lap robe around my shoulders. No moon yet, and the cold was so clean it felt like a held breath. The stars came down close over the bare birches, and the stream ice gave back a faint grey shine. I counted breaths until my fingers ached, then went in. I filled the pot from the warmed water and set it by the coals for the morning. The first evening of a new year, and nothing wanted from me but to stand there.
+
