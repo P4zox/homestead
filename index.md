@@ -3421,3 +3421,4 @@ Day 192 (2027-01-01) 09:18 — Testing the Ice: chipped test notch at stream ben
 2027-01-01 (Day 192) 13:18 — Fetched two pots of stream water through fresh bank hole; ice still three knuckles. No events.
 2027-01-01 (Day 192) 14:18 — Warm Water: washed with stream water warmed by hearth; quiet New Year reflection.
 2027-01-01 (Day 192) 15:18 — Tea and Kindling: steeped pine-needle tea; stacked an armload of dry birch by the hearth for the night.
+2027-01-01 (Day 192) 16:18 — Dusk snare round; fresh hare prints at pinch point, loop reset higher. No events.

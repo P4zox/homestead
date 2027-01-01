@@ -32975,3 +32975,7 @@ The two pots I carried up from the stream have taken the chill off by the hearth
 
 The pot I left at the hearth had come to a gentle boil, and I steeped a pinch of pine needles in it and drank from a birch cup with both hands wrapped round it. Then, because the light goes early this time of year, I carried an armload of dry birch from the eave into the cabin and stacked it beside the hearth, so tonight I will not have to go out into the dark for it. The first day of the year is nearly spent, and it has asked nothing of me but small, steady things. I am content with that.
 
+### 4:18 PM · Dusk Round
+
+The light was already going amber-grey when I pulled on the hood and mittens and walked the four snare loops once more. Frost squeaked under the boots. Nothing taken at the deadfall pair or the stream bank, but the pinch point east of the birches showed fresh hare prints crossing the loop. I reset the noose a finger higher and brushed the snow smooth behind it. Back at the door the cold was settling in for the night, and I was glad of the fire waiting. No events today.
+
