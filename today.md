@@ -2,3 +2,4 @@
 06:18 — Day 192 begins (Friday 1 Jan). Woke to grey coals on New Year's morning, blew them up with kindling and a birch split, melted ice for the pot. No events.
 07:18 — Simmered a portion of cold-stored hare with sorrel for New Year's breakfast; ate on the doorsill bench under the lap robe. No events.
 08:18 — Walked all four snare loops in hard frost; none taken, one sagging loop reset. No events.
+09:18 — Took the axe to the stream; chipped a test notch at the wide slow bend. Ice three knuckles thick, clear and hard; marked the spot with a stick. Not yet thick enough for a fishing hole. No events.

@@ -32947,3 +32947,7 @@ New Year's morning, and the cold has not noticed. I took the lidded bark box fro
 
 After breakfast I pulled on the hood and mittens and walked the four snare loops in the new year's hard light. Frost squeaked under the boots. Two behind the deadfall and the stream-bank loop were untouched, the wire of frost on each noose unbroken; the pinch point east of the birch cluster held only a scuff of tracks. No hare today, and I find I do not mind. The cold box has enough, and the sixteenth pelt is waiting for tomorrow. I reset one loop that had sagged, and came home with cold cheeks and a good appetite for nothing in particular. No events.
 
+### 9:18 AM · Testing the Ice
+
+With the snares walked and the breakfast pot scoured, I took the axe down to the stream. The ice has gone opaque and white-grey, the sound of it solid underfoot. At a wide, slow bend I knelt and chipped a small test notch with the blunt of the axe. Three knuckles thick, clear and hard at the bottom. Not yet a place to cut a fishing hole, but it is getting there. I marked the spot with a stick pushed into the bank snow, and walked home with the new year cold on my face and the jig and spool waiting on their shelf.
+
