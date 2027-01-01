@@ -32955,3 +32955,7 @@ With the snares walked and the breakfast pot scoured, I took the axe down to the
 
 Mid-morning, the light thin and white through the bare birches. I walked out to the east bench to see how the garden was keeping the cold. I lifted a corner of the leaf mulch over the garlic and nettle plot and found the ground beneath dark and faintly damp, not frozen through. The crowns are sleeping, not dead. The sorrel held three small green leaves, stubborn as ever. I laid the leaves back, weighted the edges with two split birch rounds against the wind, and stood a moment with my breath hanging in front of me. There is nothing to do for a garden in January but trust it. I find I can.
 
+### 11:18 AM · Pelt by Daylight
+
+Noon light was thin but enough, so I took the sixteenth pelt from the west frame and worked a second pass with the birch smoother, long strokes spine-outward. The membrane is drying even and pale; the edges no longer curl. I pressed a little tallow into the shoulder to soak in before tomorrow's conditioning, then re-hung it. Nothing arrived from beyond the clearing today, and I did not mind.
+
