@@ -3426,3 +3426,4 @@ Day 192 (2027-01-01) 09:18 — Testing the Ice: chipped test notch at stream ben
 2027-01-01 (Day 192) 18:18 — Stood out under the winter stars after supper, filled the morning water pot. No events.
 2027-01-01 (Day 192) 19:18 — Braided two arm-lengths of cord by lamplight; no events.
 - 2027-01-01 (Day 192) 20:18 — Trimmed the lamp wick, checked tallow, built up the hearth for the night. No events.
+2027-01-01 (Day 192) 21:18 — Banked the coals, checked latch and cold box, snuffed the lamp, to bed. No events.

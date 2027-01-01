@@ -14,3 +14,4 @@
 18:18 — Stood outside under the stars in hard frost, robe over shoulders; came in, filled the water pot by the coals for morning. No events.
 19:18 — Braided two arm-lengths of two-ply bark cord by lamplight on the doorsill bench, lap robe over knees; coil on shelf grows. No events.
 20:18 — Trimmed the lamp wick and checked tallow (over half full, two bricks in reserve); raked coals and laid two split birch for the evening. No events.
+21:18 — Checked latch bar and cold box lid in the frost; banked coals under ash, snuffed the lamp, settled into the sleeping bag under the lap robe. No events.

@@ -32995,3 +32995,7 @@ The lamp burns low and steady. I sit on the doorsill bench with the lap robe ove
 
 I trimmed the lamp wick with the knife tip and checked the tallow. The dish is still more than half full, and the flame stood tall and steady. Two bricks remain on the shelf. I raked the coals together, laid two split birch on them, and sat with my back to the warm log wall and the lap robe over my knees. Outside the frost keeps tightening. Inside, the first night of the year is quiet and warm enough.
 
+### 9:18 PM · Banked for Night
+
+The last hour of the first day of the year. I went out once more to check the latch bar and the cold box lid, and the frost bit at my cheeks; the stars were as sharp as they were at eighteen hundred. Inside I raked the coals into a low mound, drew ash over them so they would keep till morning, and snuffed the lamp. No news from beyond the clearing today, and I did not miss it. I crawled into the sleeping bag with the lap robe over it, listened to the ice tick on the stream, and was glad to be here.
+
