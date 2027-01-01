@@ -12,3 +12,4 @@
 16:18 — Walked all four snare loops at dusk; none taken, fresh hare prints at pinch point, loop reset a finger higher. No events.
 17:18 — Lit the lamp, simmered a portion of thawed hare with dried sorrel, ate on the doorsill bench under the lap robe. No events.
 18:18 — Stood outside under the stars in hard frost, robe over shoulders; came in, filled the water pot by the coals for morning. No events.
+19:18 — Braided two arm-lengths of two-ply bark cord by lamplight on the doorsill bench, lap robe over knees; coil on shelf grows. No events.

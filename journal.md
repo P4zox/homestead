@@ -32987,3 +32987,7 @@ The light went early, the way it does in January, so I lit the lamp and set the 
 
 After supper I stood a while outside the door with the lap robe around my shoulders. No moon yet, and the cold was so clean it felt like a held breath. The stars came down close over the bare birches, and the stream ice gave back a faint grey shine. I counted breaths until my fingers ached, then went in. I filled the pot from the warmed water and set it by the coals for the morning. The first evening of a new year, and nothing wanted from me but to stand there.
 
+### 7:18 PM · Cord by Lamplight
+
+The lamp burns low and steady. I sit on the doorsill bench with the lap robe over my knees and braid bark cord, two-ply, two arm-lengths, the strands rolling over each other under my thumb. It is small work, but the coil on the shelf grows, and there is a quiet in it. The first night of the year is cold and still outside, and I am glad to be here.
+
