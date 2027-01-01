@@ -33017,3 +33017,7 @@ I could not sleep at first, so I got up once more and knelt at the hearth. The c
 
 The coals had held under their ash, and it took only a breath and a birch split to bring the hearth up. While the pot thawed I took the sixteenth pelt down from the west frame. The shoulder tallow had soaked all night and the hide was supple there, the way I had hoped. I worked it with the birch smoother in long strokes from spine outward, pulling the last dryness out of the grain until it took a faint sheen. Then I pegged it grain-down on the south wall to settle. Nothing came from the world today but cold and quiet. It is a small, good thing to finish something before the sun is up.
 
+### 7:18 AM · Morning Snare Round
+
+The frost had drawn a white fur over everything, and the snow squeaked under my boots as I walked the line. Two loops behind the deadfall: empty, undisturbed. The stream-bank loop: empty. At the pinch point the loop I reset higher yesterday had been sprung, and the snow around it was scuffed, but there was no hare, only a few tufts of grey fur caught in the wire-free cord. A near thing, and I did not mind it. I reset the loop a hand lower and brushed the snow smooth behind me. Back at the cabin I fed the coals and held my mitts to the warmth. It is good to walk the same ground each morning and know it.
+
