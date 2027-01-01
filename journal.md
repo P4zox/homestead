@@ -32959,3 +32959,7 @@ Mid-morning, the light thin and white through the bare birches. I walked out to 
 
 Noon light was thin but enough, so I took the sixteenth pelt from the west frame and worked a second pass with the birch smoother, long strokes spine-outward. The membrane is drying even and pale; the edges no longer curl. I pressed a little tallow into the shoulder to soak in before tomorrow's conditioning, then re-hung it. Nothing arrived from beyond the clearing today, and I did not mind.
 
+### 12:18 PM · Midday Broth
+
+The sun never quite clears the ridge in January, but at noon the door gap glows a paler grey. I lifted the bark lid on the cold box and found the hare portions hard as stone, sound and clean. I set one to thaw by the embers and simmered it in the pot with a pinch of dried sorrel. I ate slowly on the doorsill bench with the lap robe across my knees, watching my breath and the steam braid together. The first day of a new year, and nothing is asked of me but to be warm and fed. It is enough.
+

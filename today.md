@@ -5,3 +5,4 @@
 09:18 — Took the axe to the stream; chipped a test notch at the wide slow bend. Ice three knuckles thick, clear and hard; marked the spot with a stick. Not yet thick enough for a fishing hole. No events.
 10:18 — Checked garden mulch on the east bench in hard frost; garlic and nettle crowns sound, sorrel still green, edges weighted with birch rounds. No events.
 11:18 — Took sixteenth pelt from west frame; second smoother pass, spine-outward; tallow pressed into shoulder; re-hung. No events.
+12:18 — Checked the cold box (hare sound, frozen hard); thawed and simmered a portion with dried sorrel for lunch on the doorsill bench. No events.
