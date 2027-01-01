@@ -32967,3 +32967,7 @@ The sun never quite clears the ridge in January, but at noon the door gap glows 
 
 After lunch I took the pot and the axe down to the stream. At the wide bend the ice is three knuckles thick, so I chipped a fresh hole near the bank where the current runs slower under it, and dipped the pot into black, bitter-cold water. I carried two full pots back and set them by the hearth to take the edge off. My hands ached through the mittens the whole way, and I was glad of every pelt on them. On the walk I noted the ice again. A few more hard nights and it will hold a fishing hole. No events today beyond the New Year itself.
 
+### 2:18 PM · Warm Water
+
+The two pots I carried up from the stream have taken the chill off by the hearth, not hot, just past cold. I washed my face, hands and neck with a birch cup, slowly, and dried on the edge of the lap robe. The pale afternoon light through the door gap made the steam easy to see. It is the first day of a new year. I have a roof, a stocked woodstore and a full cold-weather kit, and the ice is slowly thickening toward fishing. The rest of the water went into the pot for tea. I sat a while with nothing to do and was glad of it.
+
