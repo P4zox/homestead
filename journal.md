@@ -32979,3 +32979,7 @@ The pot I left at the hearth had come to a gentle boil, and I steeped a pinch of
 
 The light was already going amber-grey when I pulled on the hood and mittens and walked the four snare loops once more. Frost squeaked under the boots. Nothing taken at the deadfall pair or the stream bank, but the pinch point east of the birches showed fresh hare prints crossing the loop. I reset the noose a finger higher and brushed the snow smooth behind it. Back at the door the cold was settling in for the night, and I was glad of the fire waiting. No events today.
 
+### 5:18 PM · Dusk Supper
+
+The light went early, the way it does in January, so I lit the lamp and set the pot over the coals. A portion of cold-stored hare, thawed by the hearth, with the last dried sorrel crumbled in. I ate slowly on the doorsill bench with the lap robe over my knees, listening to the frost tick in the roof bark. The first day of the year has asked nothing of me it could not get, and I have given it all of it. Nothing in events.md today but quiet.
+

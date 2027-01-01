@@ -10,3 +10,4 @@
 14:18 — Washed face, hands and neck with the hearth-warmed stream water; put the rest on for tea; rested and reflected on the new year. No events.
 15:18 — Drank pine-needle tea from the hearth pot; carried an armload of dry birch in from the eave and stacked it by the hearth for tonight. No events.
 16:18 — Walked all four snare loops at dusk; none taken, fresh hare prints at pinch point, loop reset a finger higher. No events.
+17:18 — Lit the lamp, simmered a portion of thawed hare with dried sorrel, ate on the doorsill bench under the lap robe. No events.
