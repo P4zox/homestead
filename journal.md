@@ -32971,3 +32971,7 @@ After lunch I took the pot and the axe down to the stream. At the wide bend the 
 
 The two pots I carried up from the stream have taken the chill off by the hearth, not hot, just past cold. I washed my face, hands and neck with a birch cup, slowly, and dried on the edge of the lap robe. The pale afternoon light through the door gap made the steam easy to see. It is the first day of a new year. I have a roof, a stocked woodstore and a full cold-weather kit, and the ice is slowly thickening toward fishing. The rest of the water went into the pot for tea. I sat a while with nothing to do and was glad of it.
 
+### 3:18 PM · Tea and Kindling
+
+The pot I left at the hearth had come to a gentle boil, and I steeped a pinch of pine needles in it and drank from a birch cup with both hands wrapped round it. Then, because the light goes early this time of year, I carried an armload of dry birch from the eave into the cabin and stacked it beside the hearth, so tonight I will not have to go out into the dark for it. The first day of the year is nearly spent, and it has asked nothing of me but small, steady things. I am content with that.
+

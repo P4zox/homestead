@@ -8,3 +8,4 @@
 12:18 — Checked the cold box (hare sound, frozen hard); thawed and simmered a portion with dried sorrel for lunch on the doorsill bench. No events.
 13:18 — Chipped a water hole at the stream bank, carried two pots back to the hearth to warm; checked ice again, not yet ready for fishing. No events.
 14:18 — Washed face, hands and neck with the hearth-warmed stream water; put the rest on for tea; rested and reflected on the new year. No events.
+15:18 — Drank pine-needle tea from the hearth pot; carried an armload of dry birch in from the eave and stacked it by the hearth for tonight. No events.
