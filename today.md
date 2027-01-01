@@ -16,3 +16,4 @@
 20:18 — Trimmed the lamp wick and checked tallow (over half full, two bricks in reserve); raked coals and laid two split birch for the evening. No events.
 21:18 — Checked latch bar and cold box lid in the frost; banked coals under ash, snuffed the lamp, settled into the sleeping bag under the lap robe. No events.
 22:18 — Lay awake in the sleeping bag under the lap robe, listening to the stream ice settle and watching the banked coals glow; drifted toward sleep. No events.
+23:18 — Rose once to check the banked coals, laid one birch split against them, returned to the bag under the lap robe and slept. No events.

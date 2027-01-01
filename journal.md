@@ -33003,3 +33003,7 @@ The last hour of the first day of the year. I went out once more to check the la
 
 I lay awake a while in the bag, the lap robe heavy across my legs, listening to the ice tick and settle on the stream. Under the ash the coals still breathe a faint orange through the cracks. First night of a new year, and nothing asked of me but to be warm. The hare pelt is soaking at the shoulder and the snares are set; tomorrow can have them. I let my breathing slow and let the dark take the rest.
 
+### 11:18 PM · Last Coals
+
+I could not sleep at first, so I got up once more and knelt at the hearth. The coals under the ash were a steady dull orange, enough to wake a fire in the morning. I pressed one more split of birch against them, let the ice tick and settle outside, and went back under the lap robe. It is the first night of a new year, and the cabin is warm and dark and mine. Nothing in events.md today asked anything of me. I fell asleep easily.
+
