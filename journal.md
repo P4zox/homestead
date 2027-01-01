@@ -32951,3 +32951,7 @@ After breakfast I pulled on the hood and mittens and walked the four snare loops
 
 With the snares walked and the breakfast pot scoured, I took the axe down to the stream. The ice has gone opaque and white-grey, the sound of it solid underfoot. At a wide, slow bend I knelt and chipped a small test notch with the blunt of the axe. Three knuckles thick, clear and hard at the bottom. Not yet a place to cut a fishing hole, but it is getting there. I marked the spot with a stick pushed into the bank snow, and walked home with the new year cold on my face and the jig and spool waiting on their shelf.
 
+### 10:18 AM · Mulch in the Frost
+
+Mid-morning, the light thin and white through the bare birches. I walked out to the east bench to see how the garden was keeping the cold. I lifted a corner of the leaf mulch over the garlic and nettle plot and found the ground beneath dark and faintly damp, not frozen through. The crowns are sleeping, not dead. The sorrel held three small green leaves, stubborn as ever. I laid the leaves back, weighted the edges with two split birch rounds against the wind, and stood a moment with my breath hanging in front of me. There is nothing to do for a garden in January but trust it. I find I can.
+
