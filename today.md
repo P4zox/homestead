@@ -6,3 +6,4 @@
 10:18 — Walked to the stream and sounded the ice with the axe butt; chipped a test hole, three knuckles-plus, firm note but not yet safe for ice fishing. No events.
 11:18 — Opened the bark box outside the door, turned the hare portions and legs, wiped frost from the lid rim, reseated the lid; checked the saddle halves over the embers, drying well. No events.
 12:18 — Reheated hare-and-sorrel broth, ate on the doorsill bench under the lap robe, rested the hour. No events.
+13:18 — Sharpened the axe on the flat river stone at the doorsill bench, water freezing on the stone; burr raised and honed off, tested on a birch split, clean thin curl. No events.

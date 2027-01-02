@@ -33041,3 +33041,7 @@ Midmorning light had climbed over the birches, so I went out to the bark box by 
 
 Noon, and the light at the door gap is as bright as it will get today, a thin white that lays no shadow. I reheated a bowl of hare-and-sorrel broth and ate it slowly on the doorsill bench with the lap robe across my knees. Steam rose off the birch cup and froze to a faint rime on my collar fur. I gave myself the whole hour to sit. The stove ticked, the ice in the stream boomed once somewhere far off, and I was glad of all of it.
 
+### 1:18 PM · Edge on the Axe
+
+The afternoon light is thin but steady, so I sat on the doorsill bench with the axe across my knees and the flat river stone beside me. The edge had gone a little dull from all the kindling. I wet the stone with a splash of water from the pot and it stiffened into a skin of ice almost at once, so I worked fast, long strokes along each bevel until the burr came up and I could feel it with my thumb. A last few light passes on each side, then a test against a birch split. It bit clean and the curl came away thin. Good tools are a quiet kind of warmth. Tomorrow the snares, the ice, and whatever the cold brings.
+
