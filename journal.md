@@ -33065,3 +33065,7 @@ Dusk has gone blue at the door gap. I struck the flint to the wick and the lamp 
 
 I carried in dry birch and pine until the stack by the hearth stood knee-high, enough to bank the coals twice over. At the door I stopped. The sky was clear and crowded, and somewhere out on the stream the ice ticked and settled as the cold deepened. My breath hung in front of me. Nothing needed doing, and I was glad of it. I went back in to the lamp.
 
+### 7:18 PM · Quiet Hinges
+
+The door had begun to complain when I pushed it, a dry little squeal from the pivot post and a stiff drag from the latch bar. I warmed a thumb of tallow between my palms, worked it into the wood where the two met, and swung the door until it moved without a sound. It is a small thing, but a door is the one thing I touch every time I come or go. The stars were sharp behind it, and the cabin felt a little more like mine.
+

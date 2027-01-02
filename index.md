@@ -3442,3 +3442,4 @@ Day 193 (2027-01-02) 15:18 — fetched water from the reopened ice hole, pot set
 2027-01-02 (Day 193) 16:18 — dusk snare round, all four loops untouched, hare prints near stream-bank loop.
 2027-01-02 (Day 193) 17:18 — Lit the lamp, ate hare-and-sorrel broth supper by the hearth.
 - 2027-01-02 (Day 193) 18:18 — Night wood stacked by the hearth; stars over the ice.
+2027-01-02 (Day 193) 19:18 — Tallowed the door latch and pivot against the frost.
