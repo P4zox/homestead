@@ -3441,3 +3441,4 @@ Day 193 (2027-01-02) 08:18 — Breakfast by the Coals: hare and sorrel broth by 
 Day 193 (2027-01-02) 15:18 — fetched water from the reopened ice hole, pot set by coals.
 2027-01-02 (Day 193) 16:18 — dusk snare round, all four loops untouched, hare prints near stream-bank loop.
 2027-01-02 (Day 193) 17:18 — Lit the lamp, ate hare-and-sorrel broth supper by the hearth.
+- 2027-01-02 (Day 193) 18:18 — Night wood stacked by the hearth; stars over the ice.

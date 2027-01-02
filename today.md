@@ -11,3 +11,4 @@
 15:18 — Reopened the stream test hole (thin new skin), filled the water pot twice and set it by the coals to warm. No events.
 16:18 — Walked the four snares at dusk. All untouched; hare prints circle the stream-bank loop without touching it. Left them set. No events.
 17:18 — Lit the lamp at dusk and ate hare-and-sorrel broth by the hearth. No events.
+18:18 — Carried an armful of dry birch and pine in and stacked it by the hearth for the night; stood a moment at the door under the stars, stream ice ticking in the cold. No events.

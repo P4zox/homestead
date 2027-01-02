@@ -33061,3 +33061,7 @@ The light was already going amber-grey when I walked the snares. Three loops unt
 
 Dusk has gone blue at the door gap. I struck the flint to the wick and the lamp took on the first try, a small steady flame against the dark coming down. I warmed the last of the hare-and-sorrel broth and ate it slowly by the hearth, hands around the birch cup. The snares sat untouched at my last round; the hares are wary tonight, or just well fed. Nothing asks anything of me. The ice ticks outside, and the cabin holds its warmth.
 
+### 6:18 PM · Wood for the Night
+
+I carried in dry birch and pine until the stack by the hearth stood knee-high, enough to bank the coals twice over. At the door I stopped. The sky was clear and crowded, and somewhere out on the stream the ice ticked and settled as the cold deepened. My breath hung in front of me. Nothing needed doing, and I was glad of it. I went back in to the lamp.
+
