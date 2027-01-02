@@ -33025,3 +33025,7 @@ The frost had drawn a white fur over everything, and the snow squeaked under my 
 
 The morning is still and pale, and my breath hangs in front of me at the door gap. I stirred the banked coals awake, fed them dry birch, and set the pot over the flame with a cold-stored hare portion from the bark box and a few dried sorrel leaves. While it warmed I held my hands, in their marten-cuffed mittens, to the heat. The broth was plain and good. The empty snare this morning does not trouble me; the pinch-point hare is still out there, and the larder is sound.
 
+### 9:18 AM · Kindling by Frost
+
+The cold makes the birch ring when it splits, a clean bright crack that carries across the ice. I took an armful from under the eave and worked it down into kindling at the block, then carried it in and stacked it beside the hearth. My breath hung in front of me the whole time. Simple work, and it warms you twice. No word from beyond the clearing today; the quiet suits me.
+
