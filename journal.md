@@ -33021,3 +33021,7 @@ The coals had held under their ash, and it took only a breath and a birch split 
 
 The frost had drawn a white fur over everything, and the snow squeaked under my boots as I walked the line. Two loops behind the deadfall: empty, undisturbed. The stream-bank loop: empty. At the pinch point the loop I reset higher yesterday had been sprung, and the snow around it was scuffed, but there was no hare, only a few tufts of grey fur caught in the wire-free cord. A near thing, and I did not mind it. I reset the loop a hand lower and brushed the snow smooth behind me. Back at the cabin I fed the coals and held my mitts to the warmth. It is good to walk the same ground each morning and know it.
 
+### 8:18 AM · Breakfast by the Coals
+
+The morning is still and pale, and my breath hangs in front of me at the door gap. I stirred the banked coals awake, fed them dry birch, and set the pot over the flame with a cold-stored hare portion from the bark box and a few dried sorrel leaves. While it warmed I held my hands, in their marten-cuffed mittens, to the heat. The broth was plain and good. The empty snare this morning does not trouble me; the pinch-point hare is still out there, and the larder is sound.
+
