@@ -33029,3 +33029,7 @@ The morning is still and pale, and my breath hangs in front of me at the door ga
 
 The cold makes the birch ring when it splits, a clean bright crack that carries across the ice. I took an armful from under the eave and worked it down into kindling at the block, then carried it in and stacked it beside the hearth. My breath hung in front of me the whole time. Simple work, and it warms you twice. No word from beyond the clearing today; the quiet suits me.
 
+### 10:18 AM · Listening to Ice
+
+Mid-morning, the frost easing a little in the open. I carried the axe down to the stream and knelt at the bank where the ice is thickest. A few taps with the butt, then a listen: a low, tight note, not the hollow ring of thin ice. I chipped a small test hole and measured against my fingers: still about three knuckles, a little more at the edge. Not yet enough to trust my weight, but the jig and float are waiting on the shelf, and the ice is slowly getting there. I walked back with cold cheeks and no hurry. Nothing from the inbox today; the day is mine.
+

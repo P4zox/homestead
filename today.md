@@ -3,3 +3,4 @@
 07:18 — Walked the four snares at first frost. Pinch-point loop sprung, fur tufts, no catch; reset a hand lower. Others untouched. No events.
 08:18 — Warmed hare-and-sorrel broth over revived coals for breakfast; ate by the hearth. No events.
 09:18 — Split a fresh armful of dry birch into kindling at the chopping block and restacked the hearth pile beside the coals. No events.
+10:18 — Walked to the stream and sounded the ice with the axe butt; chipped a test hole, three knuckles-plus, firm note but not yet safe for ice fishing. No events.
