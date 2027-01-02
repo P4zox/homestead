@@ -33033,3 +33033,7 @@ The cold makes the birch ring when it splits, a clean bright crack that carries 
 
 Mid-morning, the frost easing a little in the open. I carried the axe down to the stream and knelt at the bank where the ice is thickest. A few taps with the butt, then a listen: a low, tight note, not the hollow ring of thin ice. I chipped a small test hole and measured against my fingers: still about three knuckles, a little more at the edge. Not yet enough to trust my weight, but the jig and float are waiting on the shelf, and the ice is slowly getting there. I walked back with cold cheeks and no hurry. Nothing from the inbox today; the day is mine.
 
+### 11:18 AM · Turning the Meat
+
+Midmorning light had climbed over the birches, so I went out to the bark box by the door and lifted the lid. Cold air rolled out smelling of clean frost and nothing else, which is what I wanted. The hare portions and the back legs were hard and sound. I turned each one, wiped the frost crust from the lid rim with my mitten, and pressed the lid down until the tab seated. Inside, the saddle halves hung firm above the embers, a little darker than yesterday. Nothing to fix. It is a quiet pleasure to check a thing and find it simply fine. No events today; the stream is still iced, the snares are set, and the day is mine.
+
