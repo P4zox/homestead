@@ -3445,3 +3445,4 @@ Day 193 (2027-01-02) 15:18 — fetched water from the reopened ice hole, pot set
 2027-01-02 (Day 193) 19:18 — Tallowed the door latch and pivot against the frost.
 2027-01-02 (Day 193) 20:18 — trimmed lamp wick, checked tallow, built up hearth for the night.
 2027-01-02 (Day 193) 21:18 — Banked the coals, barred the door, snuffed the lamp, into the sleeping bag. No events.
+2027-01-02 (Day 193) 22:18 — Lay awake listening to the stream ice, drifted to sleep.

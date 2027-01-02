@@ -15,3 +15,4 @@
 19:18 — Rubbed a thumb of tallow into the door latch bar and pivot post where the cold had stiffened them; worked the door open and shut until it swung quiet. No events.
 20:18 — Trimmed the lamp wick, checked the tallow, and built the hearth up with two thick birch splits for the night. No events.
 21:18 — Checked the latch bar, banked the coals under ash with one birch split, snuffed the lamp, and slid into the bag wearing the sleeping mitts. No events.
+22:18 — Lay awake in the bag listening to the ice tick and settle, coals glowing under ash; drifted to sleep. No events.

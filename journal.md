@@ -33077,3 +33077,7 @@ The lamp was guttering a little, so I pinched the charred tip off the wick and t
 
 The latch swings quiet now, and I dropped the bar across it and leaned on the door once to be sure. I raked the coals together, laid a thin birch split across them, and drew the ash over until only a dull red eye showed. Then I pinched the lamp out and crawled into the bag with the sleeping mitts already on. The ice on the stream ticked somewhere out in the dark, and I listened to it until my breathing slowed. Sixteen pelts, a full larder, a warm floor. It is enough, and more than enough.
 
+### 10:18 PM · Listening to Ice
+
+I lay awake a while in the bag, sleeping mitts warm on my hands, and listened to the stream ice ticking and settling in the dark. The coals glowed dull red through the ash. Three knuckles thick and growing; a few more nights of this and the jig can go down. Somewhere past the door a hare crossed the frost, and I let the thought of it go. Sleep came slowly, and easily.
+
