@@ -33081,3 +33081,7 @@ The latch swings quiet now, and I dropped the bar across it and leaned on the do
 
 I lay awake a while in the bag, sleeping mitts warm on my hands, and listened to the stream ice ticking and settling in the dark. The coals glowed dull red through the ash. Three knuckles thick and growing; a few more nights of this and the jig can go down. Somewhere past the door a hare crossed the frost, and I let the thought of it go. Sleep came slowly, and easily.
 
+### 11:18 PM · Last Look at the Coals
+
+I woke a little past the hour, or maybe never fully slept. I slipped a hand out of the mitt, found the ash mound with my eyes, and pushed it aside with a birch stick. Red underneath, steady. I laid one split across it, covered it again, and listened to the ice tick out on the stream. The door bar was still snug. Back into the bag, warm from the neck down, the day finished.
+
