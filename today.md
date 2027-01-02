@@ -10,3 +10,4 @@
 14:18 — Braided two arm-lengths of two-ply bark cord on the doorsill bench in grey afternoon light; coil added to shelf. No events.
 15:18 — Reopened the stream test hole (thin new skin), filled the water pot twice and set it by the coals to warm. No events.
 16:18 — Walked the four snares at dusk. All untouched; hare prints circle the stream-bank loop without touching it. Left them set. No events.
+17:18 — Lit the lamp at dusk and ate hare-and-sorrel broth by the hearth. No events.

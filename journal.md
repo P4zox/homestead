@@ -33057,3 +33057,7 @@ The light is already leaning long and pale, and the cold sharpens as it goes. I 
 
 The light was already going amber-grey when I walked the snares. Three loops untouched, rimed white. At the stream bank depression the snow held a neat line of hare prints circling the loop without touching it — wary, or just lucky. The pinch-point loop, reset lower this morning, still hung clean. I left all four as they were and came back with cold cheeks and the water pots steaming by the coals. A quiet evening is coming, and I am glad of it.
 
+### 5:18 PM · Lamp and Supper
+
+Dusk has gone blue at the door gap. I struck the flint to the wick and the lamp took on the first try, a small steady flame against the dark coming down. I warmed the last of the hare-and-sorrel broth and ate it slowly by the hearth, hands around the birch cup. The snares sat untouched at my last round; the hares are wary tonight, or just well fed. Nothing asks anything of me. The ice ticks outside, and the cabin holds its warmth.
+
