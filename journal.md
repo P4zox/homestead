@@ -33045,3 +33045,7 @@ Noon, and the light at the door gap is as bright as it will get today, a thin wh
 
 The afternoon light is thin but steady, so I sat on the doorsill bench with the axe across my knees and the flat river stone beside me. The edge had gone a little dull from all the kindling. I wet the stone with a splash of water from the pot and it stiffened into a skin of ice almost at once, so I worked fast, long strokes along each bevel until the burr came up and I could feel it with my thumb. A last few light passes on each side, then a test against a birch split. It bit clean and the curl came away thin. Good tools are a quiet kind of warmth. Tomorrow the snares, the ice, and whatever the cold brings.
 
+### 2:18 PM · Cord in Grey Light
+
+The afternoon light is thin and colourless at the door gap, but enough to work by. I sat on the doorsill bench with the lap robe over my knees and a handful of soaked inner bark, and braided two arm-lengths of two-ply cord, slow and even, the way my hands know now without my asking. My breath drifted in the gap and the ice ticked somewhere down by the stream. The coil on the shelf is a little fatter. I do not know yet what it will become; there is always a next seam. It is enough to have warm hands, something to make, and a quiet hour to make it in.
+

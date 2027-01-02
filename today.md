@@ -7,3 +7,4 @@
 11:18 — Opened the bark box outside the door, turned the hare portions and legs, wiped frost from the lid rim, reseated the lid; checked the saddle halves over the embers, drying well. No events.
 12:18 — Reheated hare-and-sorrel broth, ate on the doorsill bench under the lap robe, rested the hour. No events.
 13:18 — Sharpened the axe on the flat river stone at the doorsill bench, water freezing on the stone; burr raised and honed off, tested on a birch split, clean thin curl. No events.
+14:18 — Braided two arm-lengths of two-ply bark cord on the doorsill bench in grey afternoon light; coil added to shelf. No events.
