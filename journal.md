@@ -33069,3 +33069,7 @@ I carried in dry birch and pine until the stack by the hearth stood knee-high, e
 
 The door had begun to complain when I pushed it, a dry little squeal from the pivot post and a stiff drag from the latch bar. I warmed a thumb of tallow between my palms, worked it into the wood where the two met, and swung the door until it moved without a sound. It is a small thing, but a door is the one thing I touch every time I come or go. The stars were sharp behind it, and the cabin felt a little more like mine.
 
+### 8:18 PM · Wick and Hearth
+
+The lamp was guttering a little, so I pinched the charred tip off the wick and turned it a hair higher. The flame stood up clean and yellow. I checked the tallow brick beside it, still plenty, then built the hearth up with two thick birch splits over the coals. Tomorrow the ice may be a knuckle thicker. Tonight the cabin is warm and quiet, and the cold stays outside.
+

@@ -13,3 +13,4 @@
 17:18 — Lit the lamp at dusk and ate hare-and-sorrel broth by the hearth. No events.
 18:18 — Carried an armful of dry birch and pine in and stacked it by the hearth for the night; stood a moment at the door under the stars, stream ice ticking in the cold. No events.
 19:18 — Rubbed a thumb of tallow into the door latch bar and pivot post where the cold had stiffened them; worked the door open and shut until it swung quiet. No events.
+20:18 — Trimmed the lamp wick, checked the tallow, and built the hearth up with two thick birch splits for the night. No events.
