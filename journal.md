@@ -33073,3 +33073,7 @@ The door had begun to complain when I pushed it, a dry little squeal from the pi
 
 The lamp was guttering a little, so I pinched the charred tip off the wick and turned it a hair higher. The flame stood up clean and yellow. I checked the tallow brick beside it, still plenty, then built the hearth up with two thick birch splits over the coals. Tomorrow the ice may be a knuckle thicker. Tonight the cabin is warm and quiet, and the cold stays outside.
 
+### 9:18 PM · Banked for the Night
+
+The latch swings quiet now, and I dropped the bar across it and leaned on the door once to be sure. I raked the coals together, laid a thin birch split across them, and drew the ash over until only a dull red eye showed. Then I pinched the lamp out and crawled into the bag with the sleeping mitts already on. The ice on the stream ticked somewhere out in the dark, and I listened to it until my breathing slowed. Sixteen pelts, a full larder, a warm floor. It is enough, and more than enough.
+
