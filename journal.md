@@ -33049,3 +33049,7 @@ The afternoon light is thin but steady, so I sat on the doorsill bench with the 
 
 The afternoon light is thin and colourless at the door gap, but enough to work by. I sat on the doorsill bench with the lap robe over my knees and a handful of soaked inner bark, and braided two arm-lengths of two-ply cord, slow and even, the way my hands know now without my asking. My breath drifted in the gap and the ice ticked somewhere down by the stream. The coil on the shelf is a little fatter. I do not know yet what it will become; there is always a next seam. It is enough to have warm hands, something to make, and a quiet hour to make it in.
 
+### 3:18 PM · Water From the Ice
+
+The light is already leaning long and pale, and the cold sharpens as it goes. I took the birch bucket down to the stream and reopened the test hole from this morning; a skin of new ice had closed it, thin as bark paper, and broke with one tap of the axe butt. The water beneath was black and so cold it ached through the mitten. I filled the pot twice, skimmed the slush, and carried it back slow so it would not slop and freeze on my sleeves. It sits by the coals now, ticking faintly as it warms. Small work, but a full pot at dusk is a kind of wealth.
+

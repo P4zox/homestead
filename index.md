@@ -3438,3 +3438,4 @@ Day 193 (2027-01-02) 08:18 — Breakfast by the Coals: hare and sorrel broth by 
 2027-01-02 (Day 193) 12:18 — Noon broth and a rest on the doorsill bench under the lap robe.
 2027-01-02 (Day 193) 13:18 — sharpened the axe on the river stone at the doorsill bench. No events.
 2027-01-02 (Day 193) 14:18 — Braided two arm-lengths of bark cord by the door gap; no events.
+Day 193 (2027-01-02) 15:18 — fetched water from the reopened ice hole, pot set by coals.
