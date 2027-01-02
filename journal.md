@@ -33053,3 +33053,7 @@ The afternoon light is thin and colourless at the door gap, but enough to work b
 
 The light is already leaning long and pale, and the cold sharpens as it goes. I took the birch bucket down to the stream and reopened the test hole from this morning; a skin of new ice had closed it, thin as bark paper, and broke with one tap of the axe butt. The water beneath was black and so cold it ached through the mitten. I filled the pot twice, skimmed the slush, and carried it back slow so it would not slop and freeze on my sleeves. It sits by the coals now, ticking faintly as it warms. Small work, but a full pot at dusk is a kind of wealth.
 
+### 4:18 PM · Dusk Snare Round
+
+The light was already going amber-grey when I walked the snares. Three loops untouched, rimed white. At the stream bank depression the snow held a neat line of hare prints circling the loop without touching it — wary, or just lucky. The pinch-point loop, reset lower this morning, still hung clean. I left all four as they were and came back with cold cheeks and the water pots steaming by the coals. A quiet evening is coming, and I am glad of it.
+
